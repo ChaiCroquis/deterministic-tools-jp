@@ -1,0 +1,440 @@
+{
+ "article": "68_tie_side.md",
+ "numbers": [
+  {
+   "value": "7050",
+   "what": "健保の率・介護を含む率の行の表の行数(3 つの年度 × 47 支部 × 50 等級)/ 記録の再計算の件数",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_ryougaku_table_size) / STATUS_2026-09-20.md L84(7,050 / 7,050 一致)"
+  },
+  {
+   "value": "1848",
+   "what": "健保の率で、正確な値の端数がちょうど半分の行数",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_ryougaku_half_rows)"
+  },
+  {
+   "value": "1540",
+   "what": "介護を含む率で、端数がちょうど半分の行数",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_ryougaku_half_rows)"
+  },
+  {
+   "value": "5202",
+   "what": "健保の率で、端数が半分でない行数(7,050 − 1,848)",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_ryougaku_half_rows)"
+  },
+  {
+   "value": "96",
+   "what": "厚年の率の行数(3 つの年度 × 厚年の等級 32)",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_ryougaku_table_size, test_measure_kounen_all_same)"
+  },
+  {
+   "value": "32",
+   "what": "厚年の等級の数",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_ryougaku_table_size)"
+  },
+  {
+   "value": "47",
+   "what": "支部の数",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_ryougaku_table_size)"
+  },
+  {
+   "value": "50",
+   "what": "等級の数 / 規則の原文と記録の「50 銭」",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_ryougaku_table_size) / extracted.json files[0].notes.端数処理_給与控除・端数処理_現金支払 / STATUS_2026-09-20.md L88"
+  },
+  {
+   "value": "1792",
+   "what": "健保 J1〜J3: 半分の行で浮動小数点の値が正確な値と同じ行数",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_kenpo_by_order)"
+  },
+  {
+   "value": "30",
+   "what": "健保 J1〜J3: 半分の行で下へずれた行数 = 現金で支払う規則で 1 少ない行数",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_kenpo_by_order, test_measure_kenpo_breakdown)"
+  },
+  {
+   "value": "26",
+   "what": "健保 J1〜J3: 半分の行で上へずれた行数 = 給与から引く規則で 1 多い行数",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_kenpo_by_order, test_measure_kenpo_breakdown)"
+  },
+  {
+   "value": "56",
+   "what": "健保 J1: ずれた半分の行(30 + 26)",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_kenpo_by_order)"
+  },
+  {
+   "value": "5707",
+   "what": "健保 J1: 全体の区分 A の行数",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_kenpo_by_order, test_measure_render_excerpt)"
+  },
+  {
+   "value": "772",
+   "what": "健保 J1: 全体の区分 B の行数",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_kenpo_by_order)"
+  },
+  {
+   "value": "571",
+   "what": "健保 J1: 全体の区分 C の行数",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_kenpo_by_order)"
+  },
+  {
+   "value": "1343",
+   "what": "健保 J1: 誤差の在る行数(772 + 571)",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_kenpo_by_order)"
+  },
+  {
+   "value": "7024",
+   "what": "健保 J1: 給与から引く規則で替わらない行数",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_kenpo_by_order)"
+  },
+  {
+   "value": "7020",
+   "what": "健保 J1: 現金で支払う規則で替わらない行数",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_kenpo_by_order)"
+  },
+  {
+   "value": "1565",
+   "what": "健保 J4・J6: 半分の行で同じ",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_kenpo_by_order)"
+  },
+  {
+   "value": "59",
+   "what": "健保 J4・J6: 半分の行で下 = 現金で支払う規則で 1 少ない",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_kenpo_by_order)"
+  },
+  {
+   "value": "224",
+   "what": "健保 J4・J6: 半分の行で上 = 給与から引く規則で 1 多い",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_kenpo_by_order)"
+  },
+  {
+   "value": "1317",
+   "what": "健保 J5・J7: 半分の行で同じ",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_kenpo_by_order)"
+  },
+  {
+   "value": "261",
+   "what": "健保 J5・J7: 半分の行で下 = 現金で支払う規則で 1 少ない",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_kenpo_by_order)"
+  },
+  {
+   "value": "270",
+   "what": "健保 J5・J7: 半分の行で上 = 給与から引く規則で 1 多い",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_kenpo_by_order)"
+  },
+  {
+   "value": "4192",
+   "what": "健保 J7: 全体の区分 A",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_kenpo_by_order)"
+  },
+  {
+   "value": "1605",
+   "what": "健保 J7: 全体の区分 B",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_kenpo_by_order)"
+  },
+  {
+   "value": "1253",
+   "what": "健保 J7: 全体の区分 C",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_kenpo_by_order)"
+  },
+  {
+   "value": "6780",
+   "what": "健保 J7: 給与から引く規則で替わらない行数",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_kenpo_by_order)"
+  },
+  {
+   "value": "6789",
+   "what": "健保 J7: 現金で支払う規則で替わらない行数",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_kenpo_by_order)"
+  },
+  {
+   "value": "1412",
+   "what": "健保 J8: 半分の行で同じ",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_kenpo_by_order)"
+  },
+  {
+   "value": "157",
+   "what": "健保 J8: 半分の行で下 = 現金で支払う規則で 1 少ない",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_kenpo_by_order)"
+  },
+  {
+   "value": "279",
+   "what": "健保 J8: 半分の行で上 = 給与から引く規則で 1 多い",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_kenpo_by_order)"
+  },
+  {
+   "value": "1532",
+   "what": "介護を含む J1〜J3: 半分の行で同じ",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_kaigo_by_order)"
+  },
+  {
+   "value": "1400",
+   "what": "介護を含む J4・J6: 半分の行で同じ",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_kaigo_by_order)"
+  },
+  {
+   "value": "67",
+   "what": "介護を含む J4・J6: 半分の行で下 = 現金で支払う規則で 1 少ない",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_kaigo_by_order)"
+  },
+  {
+   "value": "73",
+   "what": "介護を含む J4・J6: 半分の行で上 = 給与から引く規則で 1 多い",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_kaigo_by_order)"
+  },
+  {
+   "value": "1241",
+   "what": "介護を含む J5・J7: 半分の行で同じ",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_kaigo_by_order)"
+  },
+  {
+   "value": "145",
+   "what": "介護を含む J5・J7: 半分の行で下 = 現金で支払う規則で 1 少ない",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_kaigo_by_order)"
+  },
+  {
+   "value": "154",
+   "what": "介護を含む J5・J7: 半分の行で上 = 給与から引く規則で 1 多い",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_kaigo_by_order)"
+  },
+  {
+   "value": "1274",
+   "what": "介護を含む J8: 半分の行で同じ",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_kaigo_by_order)"
+  },
+  {
+   "value": "122",
+   "what": "介護を含む J8: 半分の行で下 = 現金で支払う規則で 1 少ない",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_kaigo_by_order)"
+  },
+  {
+   "value": "144",
+   "what": "介護を含む J8: 半分の行で上 = 給与から引く規則で 1 多い",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_kaigo_by_order)"
+  },
+  {
+   "value": "19",
+   "what": "健保 J1 で上へずれた行のうち令和 8 年度の行数 / 健保 J7 で上へずれた行の年度と支部の組の数",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_kenpo_breakdown)"
+  },
+  {
+   "value": "10",
+   "what": "健保 J1 で上へずれた行のうち、令和 8 年度の 1 つの支部の行数",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_kenpo_breakdown)"
+  },
+  {
+   "value": "16",
+   "what": "健保 J7 で下へずれた行の年度と支部の組の数",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_kenpo_breakdown)"
+  },
+  {
+   "value": "58000",
+   "what": "文書の例の数の月額(例の印の行の金額)",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_example_row, test_measure_render_excerpt)"
+  },
+  {
+   "value": "0.0985",
+   "what": "文書の例の数の率(例の印の行の率)",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_render_excerpt)"
+  },
+  {
+   "value": "9.85",
+   "what": "率 0.0985 を百分率の字にしたもの",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_every_form_is_computed)"
+  },
+  {
+   "value": "2856.5",
+   "what": "例の行の正確な値 / 6 つの順での浮動小数点の値 / 記録の例の数(2,856.5)",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_example_row) / STATUS_2026-09-20.md L43, L88"
+  },
+  {
+   "value": "2856.4999999999995",
+   "what": "例の行の J5・J7 での浮動小数点の値",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_example_row)"
+  },
+  {
+   "value": "2,856.4999",
+   "what": "記録の一文に書かれた数(2,856.4999…)",
+   "source": "STATUS_2026-09-20.md L43"
+  },
+  {
+   "value": "2,856.51",
+   "what": "記録の境目の例の数",
+   "source": "STATUS_2026-09-20.md L88"
+  },
+  {
+   "value": "2856",
+   "what": "例の行を丸めた結果(給与から引く規則 / J7 の現金で支払う規則)/ 記録の境目の結果(2,856)",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_example_row) / STATUS_2026-09-20.md L88"
+  },
+  {
+   "value": "2857",
+   "what": "例の行の正確な値を現金で支払う規則で丸めた結果 / 記録の境目の結果(2,857)",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_example_row) / STATUS_2026-09-20.md L88"
+  },
+  {
+   "value": "43",
+   "what": "記録の行番号(理由の文)",
+   "source": "STATUS_2026-09-20.md L43"
+  },
+  {
+   "value": "88",
+   "what": "記録の行番号(端数処理境界)",
+   "source": "STATUS_2026-09-20.md L88"
+  },
+  {
+   "value": "84",
+   "what": "記録の行番号(折半額の再計算)",
+   "source": "STATUS_2026-09-20.md L84"
+  },
+  {
+   "value": "100",
+   "what": "式の形に出てくる定数(百分率を小数へ直す 100)",
+   "source": "tools/tie_side/tie_side.py FORMS"
+  },
+  {
+   "value": "200",
+   "what": "割る数 2 × 100(百分率を先に割る順の説明)",
+   "source": "tools/tie_side/fixtures/ryougaku/orders.csv の理由の欄"
+  },
+  {
+   "value": "150000",
+   "what": "抜き出した行 R6/岐阜/12 の月額",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_render_excerpt)"
+  },
+  {
+   "value": "0.0991",
+   "what": "抜き出した行 R6/岐阜/12 の率",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_render_excerpt)"
+  },
+  {
+   "value": "78000",
+   "what": "抜き出した行 R8/山口/03 の月額",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_render_excerpt)"
+  },
+  {
+   "value": "0.1015",
+   "what": "抜き出した行 R8/山口/03 の率",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_render_excerpt)"
+  },
+  {
+   "value": "7432.5",
+   "what": "R6/岐阜/12 の正確な値",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_render_excerpt)"
+  },
+  {
+   "value": "7432.499999999999",
+   "what": "R6/岐阜/12 の J1 での浮動小数点の値",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_render_excerpt)"
+  },
+  {
+   "value": "7432",
+   "what": "R6/岐阜/12 を丸めた結果",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_render_excerpt)"
+  },
+  {
+   "value": "7433",
+   "what": "R6/岐阜/12 の正確な値を現金で支払う規則で丸めた結果",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_render_excerpt)"
+  },
+  {
+   "value": "3958.5",
+   "what": "R8/山口/03 の正確な値",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_render_excerpt)"
+  },
+  {
+   "value": "3958.5000000000005",
+   "what": "R8/山口/03 の J1 での浮動小数点の値",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_render_excerpt)"
+  },
+  {
+   "value": "3958",
+   "what": "R8/山口/03 の正確な値を給与から引く規則で丸めた結果",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_render_excerpt)"
+  },
+  {
+   "value": "3959",
+   "what": "R8/山口/03 を丸めた結果",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_render_excerpt)"
+  },
+  {
+   "value": "2305",
+   "what": "健保の率の表の文字の出力の行数(検算の行を除く)",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_render_excerpt)"
+  },
+  {
+   "value": "23",
+   "what": "通ったテストの数",
+   "source": "python -m pytest tools/tie_side -q の実走出力 2026-11-29(23 passed)"
+  },
+  {
+   "value": "300",
+   "what": "性質テストの通り数(max_examples)",
+   "source": "tools/tie_side/tests/test_tie_side_property.py の @settings / テスト実走 2026-11-29"
+  },
+  {
+   "value": "90000",
+   "what": "合成の表の行 G02 の金額(架空)",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_gousei) / fixtures/make_fixtures.py"
+  },
+  {
+   "value": "0.0423",
+   "what": "合成の表の行 G02 の率(架空)",
+   "source": "tools/tie_side/fixtures/make_fixtures.py"
+  },
+  {
+   "value": "1903.5",
+   "what": "合成の行 G02 の正確な値",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_gousei)"
+  },
+  {
+   "value": "1903.4999999999998",
+   "what": "合成の行 G02 の、掛けてから割る順での浮動小数点の値",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_gousei)"
+  },
+  {
+   "value": "1903.5000000000002",
+   "what": "合成の行 G02 の、百分率を先に割る順での浮動小数点の値",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_gousei)"
+  },
+  {
+   "value": "17",
+   "what": "崩した表の別枠の件数",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_kowashita)"
+  },
+  {
+   "value": "3.13.9",
+   "what": "数えた環境の Python の版",
+   "source": "tools/tie_side/tie_side.py --verify の実走出力 2026-11-29(環境の行)"
+  },
+  {
+   "value": "53",
+   "what": "浮動小数点の仮数の桁数(sys.float_info.mant_dig)",
+   "source": "tools/tie_side/tie_side.py --verify の実走出力 2026-11-29(環境の行)"
+  },
+  {
+   "value": "15",
+   "what": "浮動小数点の十進の桁数(sys.float_info.dig)",
+   "source": "tools/tie_side/tie_side.py --verify の実走出力 2026-11-29(環境の行)"
+  },
+  {
+   "value": "baec3641aa9a7d70b0089eb982b89436bbd63a4c949493ee794dd18c00c0c21e",
+   "what": "健保の率の表の判定部分の sha256",
+   "source": "テスト実走 2026-11-29(tools/tie_side、test_measure_render_excerpt)"
+  },
+  {
+   "value": "256",
+   "what": "sha256 という名前の一部(測定値ではない)",
+   "source": "hashlib.sha256"
+  },
+  {
+   "value": "11",
+   "what": "抜き出した行の出典の欄の添字(grades[11] = 等級 12)",
+   "source": "tools/tie_side/fixtures/ryougaku/rows_kenpo.csv"
+  },
+  {
+   "value": "12",
+   "what": "抜き出した行 R6/岐阜/12 の等級",
+   "source": "tools/tie_side/fixtures/ryougaku/rows_kenpo.csv"
+  }
+ ]
+}
