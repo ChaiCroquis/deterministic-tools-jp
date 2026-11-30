@@ -1,0 +1,1682 @@
+id,文字列,日付,出典
+0000:健保料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[0].source / rows[0].valid_from
+0001:介護保険料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[1].source / rows[1].valid_from
+0002:健保料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[2].source / rows[2].valid_from
+0003:介護保険料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[3].source / rows[3].valid_from
+0004:健保料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[4].source / rows[4].valid_from
+0005:介護保険料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[5].source / rows[5].valid_from
+0006:健保料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[6].source / rows[6].valid_from
+0007:介護保険料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[7].source / rows[7].valid_from
+0008:健保料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[8].source / rows[8].valid_from
+0009:介護保険料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[9].source / rows[9].valid_from
+0010:健保料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[10].source / rows[10].valid_from
+0011:介護保険料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[11].source / rows[11].valid_from
+0012:健保料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[12].source / rows[12].valid_from
+0013:介護保険料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[13].source / rows[13].valid_from
+0014:健保料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[14].source / rows[14].valid_from
+0015:介護保険料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[15].source / rows[15].valid_from
+0016:健保料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[16].source / rows[16].valid_from
+0017:介護保険料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[17].source / rows[17].valid_from
+0018:健保料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[18].source / rows[18].valid_from
+0019:介護保険料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[19].source / rows[19].valid_from
+0020:健保料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[20].source / rows[20].valid_from
+0021:介護保険料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[21].source / rows[21].valid_from
+0022:健保料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[22].source / rows[22].valid_from
+0023:介護保険料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[23].source / rows[23].valid_from
+0024:健保料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[24].source / rows[24].valid_from
+0025:介護保険料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[25].source / rows[25].valid_from
+0026:健保料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[26].source / rows[26].valid_from
+0027:介護保険料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[27].source / rows[27].valid_from
+0028:健保料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[28].source / rows[28].valid_from
+0029:介護保険料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[29].source / rows[29].valid_from
+0030:健保料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[30].source / rows[30].valid_from
+0031:介護保険料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[31].source / rows[31].valid_from
+0032:健保料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[32].source / rows[32].valid_from
+0033:介護保険料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[33].source / rows[33].valid_from
+0034:健保料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[34].source / rows[34].valid_from
+0035:介護保険料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[35].source / rows[35].valid_from
+0036:健保料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[36].source / rows[36].valid_from
+0037:介護保険料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[37].source / rows[37].valid_from
+0038:健保料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[38].source / rows[38].valid_from
+0039:介護保険料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[39].source / rows[39].valid_from
+0040:健保料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[40].source / rows[40].valid_from
+0041:介護保険料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[41].source / rows[41].valid_from
+0042:健保料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[42].source / rows[42].valid_from
+0043:介護保険料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[43].source / rows[43].valid_from
+0044:健保料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[44].source / rows[44].valid_from
+0045:介護保険料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[45].source / rows[45].valid_from
+0046:健保料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[46].source / rows[46].valid_from
+0047:介護保険料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[47].source / rows[47].valid_from
+0048:健保料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[48].source / rows[48].valid_from
+0049:介護保険料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[49].source / rows[49].valid_from
+0050:健保料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[50].source / rows[50].valid_from
+0051:介護保険料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[51].source / rows[51].valid_from
+0052:健保料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[52].source / rows[52].valid_from
+0053:介護保険料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[53].source / rows[53].valid_from
+0054:健保料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[54].source / rows[54].valid_from
+0055:介護保険料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[55].source / rows[55].valid_from
+0056:健保料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[56].source / rows[56].valid_from
+0057:介護保険料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[57].source / rows[57].valid_from
+0058:健保料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[58].source / rows[58].valid_from
+0059:介護保険料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[59].source / rows[59].valid_from
+0060:健保料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[60].source / rows[60].valid_from
+0061:介護保険料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[61].source / rows[61].valid_from
+0062:健保料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[62].source / rows[62].valid_from
+0063:介護保険料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[63].source / rows[63].valid_from
+0064:健保料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[64].source / rows[64].valid_from
+0065:介護保険料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[65].source / rows[65].valid_from
+0066:健保料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[66].source / rows[66].valid_from
+0067:介護保険料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[67].source / rows[67].valid_from
+0068:健保料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[68].source / rows[68].valid_from
+0069:介護保険料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[69].source / rows[69].valid_from
+0070:健保料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[70].source / rows[70].valid_from
+0071:介護保険料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[71].source / rows[71].valid_from
+0072:健保料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[72].source / rows[72].valid_from
+0073:介護保険料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[73].source / rows[73].valid_from
+0074:健保料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[74].source / rows[74].valid_from
+0075:介護保険料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[75].source / rows[75].valid_from
+0076:健保料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[76].source / rows[76].valid_from
+0077:介護保険料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[77].source / rows[77].valid_from
+0078:健保料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[78].source / rows[78].valid_from
+0079:介護保険料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[79].source / rows[79].valid_from
+0080:健保料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[80].source / rows[80].valid_from
+0081:介護保険料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[81].source / rows[81].valid_from
+0082:健保料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[82].source / rows[82].valid_from
+0083:介護保険料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[83].source / rows[83].valid_from
+0084:健保料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[84].source / rows[84].valid_from
+0085:介護保険料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[85].source / rows[85].valid_from
+0086:健保料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[86].source / rows[86].valid_from
+0087:介護保険料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[87].source / rows[87].valid_from
+0088:健保料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[88].source / rows[88].valid_from
+0089:介護保険料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[89].source / rows[89].valid_from
+0090:健保料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[90].source / rows[90].valid_from
+0091:介護保険料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[91].source / rows[91].valid_from
+0092:健保料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[92].source / rows[92].valid_from
+0093:介護保険料率_協会けんぽ,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[93].source / rows[93].valid_from
+0094:厚年保険料率,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[94].source / rows[94].valid_from
+0095:標準報酬月額等級表_健保,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2024-03-01,rules_unified.json rows[95].source / rows[95].valid_from
+0096:標準賞与額上限_健保,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表 注記,2024-03-01,rules_unified.json rows[96].source / rows[96].valid_from
+0097:標準賞与額上限_厚年,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表 注記,2024-03-01,rules_unified.json rows[97].source / rows[97].valid_from
+0098:保険料_端数処理,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表 注記,2024-03-01,rules_unified.json rows[98].source / rows[98].valid_from
+0099:健保料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[99].source / rows[99].valid_from
+0100:介護保険料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[100].source / rows[100].valid_from
+0101:健保料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[101].source / rows[101].valid_from
+0102:介護保険料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[102].source / rows[102].valid_from
+0103:健保料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[103].source / rows[103].valid_from
+0104:介護保険料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[104].source / rows[104].valid_from
+0105:健保料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[105].source / rows[105].valid_from
+0106:介護保険料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[106].source / rows[106].valid_from
+0107:健保料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[107].source / rows[107].valid_from
+0108:介護保険料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[108].source / rows[108].valid_from
+0109:健保料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[109].source / rows[109].valid_from
+0110:介護保険料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[110].source / rows[110].valid_from
+0111:健保料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[111].source / rows[111].valid_from
+0112:介護保険料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[112].source / rows[112].valid_from
+0113:健保料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[113].source / rows[113].valid_from
+0114:介護保険料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[114].source / rows[114].valid_from
+0115:健保料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[115].source / rows[115].valid_from
+0116:介護保険料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[116].source / rows[116].valid_from
+0117:健保料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[117].source / rows[117].valid_from
+0118:介護保険料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[118].source / rows[118].valid_from
+0119:健保料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[119].source / rows[119].valid_from
+0120:介護保険料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[120].source / rows[120].valid_from
+0121:健保料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[121].source / rows[121].valid_from
+0122:介護保険料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[122].source / rows[122].valid_from
+0123:健保料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[123].source / rows[123].valid_from
+0124:介護保険料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[124].source / rows[124].valid_from
+0125:健保料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[125].source / rows[125].valid_from
+0126:介護保険料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[126].source / rows[126].valid_from
+0127:健保料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[127].source / rows[127].valid_from
+0128:介護保険料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[128].source / rows[128].valid_from
+0129:健保料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[129].source / rows[129].valid_from
+0130:介護保険料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[130].source / rows[130].valid_from
+0131:健保料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[131].source / rows[131].valid_from
+0132:介護保険料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[132].source / rows[132].valid_from
+0133:健保料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[133].source / rows[133].valid_from
+0134:介護保険料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[134].source / rows[134].valid_from
+0135:健保料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[135].source / rows[135].valid_from
+0136:介護保険料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[136].source / rows[136].valid_from
+0137:健保料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[137].source / rows[137].valid_from
+0138:介護保険料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[138].source / rows[138].valid_from
+0139:健保料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[139].source / rows[139].valid_from
+0140:介護保険料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[140].source / rows[140].valid_from
+0141:健保料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[141].source / rows[141].valid_from
+0142:介護保険料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[142].source / rows[142].valid_from
+0143:健保料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[143].source / rows[143].valid_from
+0144:介護保険料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[144].source / rows[144].valid_from
+0145:健保料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[145].source / rows[145].valid_from
+0146:介護保険料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[146].source / rows[146].valid_from
+0147:健保料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[147].source / rows[147].valid_from
+0148:介護保険料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[148].source / rows[148].valid_from
+0149:健保料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[149].source / rows[149].valid_from
+0150:介護保険料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[150].source / rows[150].valid_from
+0151:健保料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[151].source / rows[151].valid_from
+0152:介護保険料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[152].source / rows[152].valid_from
+0153:健保料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[153].source / rows[153].valid_from
+0154:介護保険料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[154].source / rows[154].valid_from
+0155:健保料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[155].source / rows[155].valid_from
+0156:介護保険料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[156].source / rows[156].valid_from
+0157:健保料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[157].source / rows[157].valid_from
+0158:介護保険料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[158].source / rows[158].valid_from
+0159:健保料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[159].source / rows[159].valid_from
+0160:介護保険料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[160].source / rows[160].valid_from
+0161:健保料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[161].source / rows[161].valid_from
+0162:介護保険料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[162].source / rows[162].valid_from
+0163:健保料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[163].source / rows[163].valid_from
+0164:介護保険料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[164].source / rows[164].valid_from
+0165:健保料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[165].source / rows[165].valid_from
+0166:介護保険料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[166].source / rows[166].valid_from
+0167:健保料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[167].source / rows[167].valid_from
+0168:介護保険料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[168].source / rows[168].valid_from
+0169:健保料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[169].source / rows[169].valid_from
+0170:介護保険料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[170].source / rows[170].valid_from
+0171:健保料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[171].source / rows[171].valid_from
+0172:介護保険料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[172].source / rows[172].valid_from
+0173:健保料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[173].source / rows[173].valid_from
+0174:介護保険料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[174].source / rows[174].valid_from
+0175:健保料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[175].source / rows[175].valid_from
+0176:介護保険料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[176].source / rows[176].valid_from
+0177:健保料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[177].source / rows[177].valid_from
+0178:介護保険料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[178].source / rows[178].valid_from
+0179:健保料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[179].source / rows[179].valid_from
+0180:介護保険料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[180].source / rows[180].valid_from
+0181:健保料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[181].source / rows[181].valid_from
+0182:介護保険料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[182].source / rows[182].valid_from
+0183:健保料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[183].source / rows[183].valid_from
+0184:介護保険料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[184].source / rows[184].valid_from
+0185:健保料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[185].source / rows[185].valid_from
+0186:介護保険料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[186].source / rows[186].valid_from
+0187:健保料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[187].source / rows[187].valid_from
+0188:介護保険料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[188].source / rows[188].valid_from
+0189:健保料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[189].source / rows[189].valid_from
+0190:介護保険料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[190].source / rows[190].valid_from
+0191:健保料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[191].source / rows[191].valid_from
+0192:介護保険料率_協会けんぽ,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[192].source / rows[192].valid_from
+0193:厚年保険料率,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[193].source / rows[193].valid_from
+0194:標準報酬月額等級表_健保,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2025-03-01,rules_unified.json rows[194].source / rows[194].valid_from
+0195:標準賞与額上限_健保,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表 注記,2025-03-01,rules_unified.json rows[195].source / rows[195].valid_from
+0196:標準賞与額上限_厚年,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表 注記,2025-03-01,rules_unified.json rows[196].source / rows[196].valid_from
+0197:保険料_端数処理,協会けんぽ 令和７年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表 注記,2025-03-01,rules_unified.json rows[197].source / rows[197].valid_from
+0198:健保料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[198].source / rows[198].valid_from
+0199:介護保険料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[199].source / rows[199].valid_from
+0200:子ども子育て支援金率,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-04-01,rules_unified.json rows[200].source / rows[200].valid_from
+0201:健保料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[201].source / rows[201].valid_from
+0202:介護保険料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[202].source / rows[202].valid_from
+0203:子ども子育て支援金率,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-04-01,rules_unified.json rows[203].source / rows[203].valid_from
+0204:健保料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[204].source / rows[204].valid_from
+0205:介護保険料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[205].source / rows[205].valid_from
+0206:子ども子育て支援金率,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-04-01,rules_unified.json rows[206].source / rows[206].valid_from
+0207:健保料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[207].source / rows[207].valid_from
+0208:介護保険料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[208].source / rows[208].valid_from
+0209:子ども子育て支援金率,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-04-01,rules_unified.json rows[209].source / rows[209].valid_from
+0210:健保料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[210].source / rows[210].valid_from
+0211:介護保険料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[211].source / rows[211].valid_from
+0212:子ども子育て支援金率,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-04-01,rules_unified.json rows[212].source / rows[212].valid_from
+0213:健保料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[213].source / rows[213].valid_from
+0214:介護保険料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[214].source / rows[214].valid_from
+0215:子ども子育て支援金率,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-04-01,rules_unified.json rows[215].source / rows[215].valid_from
+0216:健保料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[216].source / rows[216].valid_from
+0217:介護保険料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[217].source / rows[217].valid_from
+0218:子ども子育て支援金率,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-04-01,rules_unified.json rows[218].source / rows[218].valid_from
+0219:健保料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[219].source / rows[219].valid_from
+0220:介護保険料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[220].source / rows[220].valid_from
+0221:子ども子育て支援金率,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-04-01,rules_unified.json rows[221].source / rows[221].valid_from
+0222:健保料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[222].source / rows[222].valid_from
+0223:介護保険料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[223].source / rows[223].valid_from
+0224:子ども子育て支援金率,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-04-01,rules_unified.json rows[224].source / rows[224].valid_from
+0225:健保料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[225].source / rows[225].valid_from
+0226:介護保険料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[226].source / rows[226].valid_from
+0227:子ども子育て支援金率,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-04-01,rules_unified.json rows[227].source / rows[227].valid_from
+0228:健保料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[228].source / rows[228].valid_from
+0229:介護保険料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[229].source / rows[229].valid_from
+0230:子ども子育て支援金率,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-04-01,rules_unified.json rows[230].source / rows[230].valid_from
+0231:健保料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[231].source / rows[231].valid_from
+0232:介護保険料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[232].source / rows[232].valid_from
+0233:子ども子育て支援金率,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-04-01,rules_unified.json rows[233].source / rows[233].valid_from
+0234:健保料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[234].source / rows[234].valid_from
+0235:介護保険料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[235].source / rows[235].valid_from
+0236:子ども子育て支援金率,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-04-01,rules_unified.json rows[236].source / rows[236].valid_from
+0237:健保料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[237].source / rows[237].valid_from
+0238:介護保険料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[238].source / rows[238].valid_from
+0239:子ども子育て支援金率,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-04-01,rules_unified.json rows[239].source / rows[239].valid_from
+0240:健保料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[240].source / rows[240].valid_from
+0241:介護保険料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[241].source / rows[241].valid_from
+0242:子ども子育て支援金率,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-04-01,rules_unified.json rows[242].source / rows[242].valid_from
+0243:健保料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[243].source / rows[243].valid_from
+0244:介護保険料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[244].source / rows[244].valid_from
+0245:子ども子育て支援金率,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-04-01,rules_unified.json rows[245].source / rows[245].valid_from
+0246:健保料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[246].source / rows[246].valid_from
+0247:介護保険料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[247].source / rows[247].valid_from
+0248:子ども子育て支援金率,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-04-01,rules_unified.json rows[248].source / rows[248].valid_from
+0249:健保料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[249].source / rows[249].valid_from
+0250:介護保険料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[250].source / rows[250].valid_from
+0251:子ども子育て支援金率,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-04-01,rules_unified.json rows[251].source / rows[251].valid_from
+0252:健保料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[252].source / rows[252].valid_from
+0253:介護保険料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[253].source / rows[253].valid_from
+0254:子ども子育て支援金率,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-04-01,rules_unified.json rows[254].source / rows[254].valid_from
+0255:健保料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[255].source / rows[255].valid_from
+0256:介護保険料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[256].source / rows[256].valid_from
+0257:子ども子育て支援金率,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-04-01,rules_unified.json rows[257].source / rows[257].valid_from
+0258:健保料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[258].source / rows[258].valid_from
+0259:介護保険料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[259].source / rows[259].valid_from
+0260:子ども子育て支援金率,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-04-01,rules_unified.json rows[260].source / rows[260].valid_from
+0261:健保料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[261].source / rows[261].valid_from
+0262:介護保険料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[262].source / rows[262].valid_from
+0263:子ども子育て支援金率,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-04-01,rules_unified.json rows[263].source / rows[263].valid_from
+0264:健保料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[264].source / rows[264].valid_from
+0265:介護保険料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[265].source / rows[265].valid_from
+0266:子ども子育て支援金率,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-04-01,rules_unified.json rows[266].source / rows[266].valid_from
+0267:健保料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[267].source / rows[267].valid_from
+0268:介護保険料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[268].source / rows[268].valid_from
+0269:子ども子育て支援金率,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-04-01,rules_unified.json rows[269].source / rows[269].valid_from
+0270:健保料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[270].source / rows[270].valid_from
+0271:介護保険料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[271].source / rows[271].valid_from
+0272:子ども子育て支援金率,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-04-01,rules_unified.json rows[272].source / rows[272].valid_from
+0273:健保料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[273].source / rows[273].valid_from
+0274:介護保険料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[274].source / rows[274].valid_from
+0275:子ども子育て支援金率,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-04-01,rules_unified.json rows[275].source / rows[275].valid_from
+0276:健保料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[276].source / rows[276].valid_from
+0277:介護保険料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[277].source / rows[277].valid_from
+0278:子ども子育て支援金率,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-04-01,rules_unified.json rows[278].source / rows[278].valid_from
+0279:健保料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[279].source / rows[279].valid_from
+0280:介護保険料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[280].source / rows[280].valid_from
+0281:子ども子育て支援金率,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-04-01,rules_unified.json rows[281].source / rows[281].valid_from
+0282:健保料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[282].source / rows[282].valid_from
+0283:介護保険料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[283].source / rows[283].valid_from
+0284:子ども子育て支援金率,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-04-01,rules_unified.json rows[284].source / rows[284].valid_from
+0285:健保料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[285].source / rows[285].valid_from
+0286:介護保険料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[286].source / rows[286].valid_from
+0287:子ども子育て支援金率,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-04-01,rules_unified.json rows[287].source / rows[287].valid_from
+0288:健保料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[288].source / rows[288].valid_from
+0289:介護保険料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[289].source / rows[289].valid_from
+0290:子ども子育て支援金率,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-04-01,rules_unified.json rows[290].source / rows[290].valid_from
+0291:健保料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[291].source / rows[291].valid_from
+0292:介護保険料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[292].source / rows[292].valid_from
+0293:子ども子育て支援金率,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-04-01,rules_unified.json rows[293].source / rows[293].valid_from
+0294:健保料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[294].source / rows[294].valid_from
+0295:介護保険料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[295].source / rows[295].valid_from
+0296:子ども子育て支援金率,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-04-01,rules_unified.json rows[296].source / rows[296].valid_from
+0297:健保料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[297].source / rows[297].valid_from
+0298:介護保険料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[298].source / rows[298].valid_from
+0299:子ども子育て支援金率,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-04-01,rules_unified.json rows[299].source / rows[299].valid_from
+0300:健保料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[300].source / rows[300].valid_from
+0301:介護保険料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[301].source / rows[301].valid_from
+0302:子ども子育て支援金率,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-04-01,rules_unified.json rows[302].source / rows[302].valid_from
+0303:健保料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[303].source / rows[303].valid_from
+0304:介護保険料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[304].source / rows[304].valid_from
+0305:子ども子育て支援金率,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-04-01,rules_unified.json rows[305].source / rows[305].valid_from
+0306:健保料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[306].source / rows[306].valid_from
+0307:介護保険料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[307].source / rows[307].valid_from
+0308:子ども子育て支援金率,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-04-01,rules_unified.json rows[308].source / rows[308].valid_from
+0309:健保料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[309].source / rows[309].valid_from
+0310:介護保険料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[310].source / rows[310].valid_from
+0311:子ども子育て支援金率,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-04-01,rules_unified.json rows[311].source / rows[311].valid_from
+0312:健保料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[312].source / rows[312].valid_from
+0313:介護保険料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[313].source / rows[313].valid_from
+0314:子ども子育て支援金率,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-04-01,rules_unified.json rows[314].source / rows[314].valid_from
+0315:健保料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[315].source / rows[315].valid_from
+0316:介護保険料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[316].source / rows[316].valid_from
+0317:子ども子育て支援金率,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-04-01,rules_unified.json rows[317].source / rows[317].valid_from
+0318:健保料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[318].source / rows[318].valid_from
+0319:介護保険料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[319].source / rows[319].valid_from
+0320:子ども子育て支援金率,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-04-01,rules_unified.json rows[320].source / rows[320].valid_from
+0321:健保料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[321].source / rows[321].valid_from
+0322:介護保険料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[322].source / rows[322].valid_from
+0323:子ども子育て支援金率,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-04-01,rules_unified.json rows[323].source / rows[323].valid_from
+0324:健保料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[324].source / rows[324].valid_from
+0325:介護保険料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[325].source / rows[325].valid_from
+0326:子ども子育て支援金率,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-04-01,rules_unified.json rows[326].source / rows[326].valid_from
+0327:健保料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[327].source / rows[327].valid_from
+0328:介護保険料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[328].source / rows[328].valid_from
+0329:子ども子育て支援金率,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-04-01,rules_unified.json rows[329].source / rows[329].valid_from
+0330:健保料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[330].source / rows[330].valid_from
+0331:介護保険料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[331].source / rows[331].valid_from
+0332:子ども子育て支援金率,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-04-01,rules_unified.json rows[332].source / rows[332].valid_from
+0333:健保料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[333].source / rows[333].valid_from
+0334:介護保険料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[334].source / rows[334].valid_from
+0335:子ども子育て支援金率,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-04-01,rules_unified.json rows[335].source / rows[335].valid_from
+0336:健保料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[336].source / rows[336].valid_from
+0337:介護保険料率_協会けんぽ,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[337].source / rows[337].valid_from
+0338:子ども子育て支援金率,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-04-01,rules_unified.json rows[338].source / rows[338].valid_from
+0339:厚年保険料率,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[339].source / rows[339].valid_from
+0340:標準報酬月額等級表_健保,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表,2026-03-01,rules_unified.json rows[340].source / rows[340].valid_from
+0341:標準賞与額上限_健保,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表 注記,2026-03-01,rules_unified.json rows[341].source / rows[341].valid_from
+0342:標準賞与額上限_厚年,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表 注記,2026-03-01,rules_unified.json rows[342].source / rows[342].valid_from
+0343:保険料_端数処理,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表 注記,2026-03-01,rules_unified.json rows[343].source / rows[343].valid_from
+0344:任意継続_標準報酬月額上限,協会けんぽ 令和８年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表 注記,2026-03-01,rules_unified.json rows[344].source / rows[344].valid_from
+0345:子ども子育て拠出金率,協会けんぽ 令和６年３月分（４月納付分）からの健康保険・厚生年金保険の保険料額表 注記 (令和2年4月分〜),2020-04-01,rules_unified.json rows[345].source / rows[345].valid_from
+0346:標準報酬月額等級表_厚年,令和2年政令第246号 (等級は協会けんぽ表の括弧内),2020-09-01,rules_unified.json rows[346].source / rows[346].valid_from
+0347:標準報酬月額等級表_厚年,令和7年法律第74号 (freshness.pension_grade_table.note から起票、政令未照合),2027-09-01,rules_unified.json rows[347].source / rows[347].valid_from
+0348:標準報酬月額等級表_厚年,令和7年法律第74号 (freshness.pension_grade_table.note から起票、政令未照合),2028-09-01,rules_unified.json rows[348].source / rows[348].valid_from
+0349:標準報酬月額等級表_厚年,令和7年法律第74号 (freshness.pension_grade_table.note から起票、政令未照合),2029-09-01,rules_unified.json rows[349].source / rows[349].valid_from
+0350:雇用保険料率_労働者,厚生労働省 令和7年度の雇用保険料率について,2025-04-01,rules_unified.json rows[350].source / rows[350].valid_from
+0351:雇用保険料率_事業主,厚生労働省 令和7年度の雇用保険料率について,2025-04-01,rules_unified.json rows[351].source / rows[351].valid_from
+0352:雇用保険料率_労働者,厚生労働省 令和7年度の雇用保険料率について,2025-04-01,rules_unified.json rows[352].source / rows[352].valid_from
+0353:雇用保険料率_事業主,厚生労働省 令和7年度の雇用保険料率について,2025-04-01,rules_unified.json rows[353].source / rows[353].valid_from
+0354:雇用保険料率_労働者,厚生労働省 令和7年度の雇用保険料率について,2025-04-01,rules_unified.json rows[354].source / rows[354].valid_from
+0355:雇用保険料率_事業主,厚生労働省 令和7年度の雇用保険料率について,2025-04-01,rules_unified.json rows[355].source / rows[355].valid_from
+0356:雇用保険料率_労働者,厚生労働省 令和8年度の雇用保険料率について,2026-04-01,rules_unified.json rows[356].source / rows[356].valid_from
+0357:雇用保険料率_事業主,厚生労働省 令和8年度の雇用保険料率について,2026-04-01,rules_unified.json rows[357].source / rows[357].valid_from
+0358:雇用保険料率_労働者,厚生労働省 令和8年度の雇用保険料率について,2026-04-01,rules_unified.json rows[358].source / rows[358].valid_from
+0359:雇用保険料率_事業主,厚生労働省 令和8年度の雇用保険料率について,2026-04-01,rules_unified.json rows[359].source / rows[359].valid_from
+0360:雇用保険料率_労働者,厚生労働省 令和8年度の雇用保険料率について,2026-04-01,rules_unified.json rows[360].source / rows[360].valid_from
+0361:雇用保険料率_事業主,厚生労働省 令和8年度の雇用保険料率について,2026-04-01,rules_unified.json rows[361].source / rows[361].valid_from
+0362:地域別最低賃金,厚労省 地域別最低賃金 H14,2002-10-01,rules_unified.json rows[362].source / rows[362].valid_from
+0363:地域別最低賃金,厚労省 地域別最低賃金 H16,2004-10-01,rules_unified.json rows[363].source / rows[363].valid_from
+0364:地域別最低賃金,厚労省 地域別最低賃金 H17,2005-10-01,rules_unified.json rows[364].source / rows[364].valid_from
+0365:地域別最低賃金,厚労省 地域別最低賃金 H18,2006-10-01,rules_unified.json rows[365].source / rows[365].valid_from
+0366:地域別最低賃金,厚労省 地域別最低賃金 H19,2007-10-19,rules_unified.json rows[366].source / rows[366].valid_from
+0367:地域別最低賃金,厚労省 地域別最低賃金 H20,2008-10-19,rules_unified.json rows[367].source / rows[367].valid_from
+0368:地域別最低賃金,厚労省 地域別最低賃金 H21,2009-10-10,rules_unified.json rows[368].source / rows[368].valid_from
+0369:地域別最低賃金,厚労省 地域別最低賃金 H22,2010-10-15,rules_unified.json rows[369].source / rows[369].valid_from
+0370:地域別最低賃金,厚労省 地域別最低賃金 H23,2011-10-06,rules_unified.json rows[370].source / rows[370].valid_from
+0371:地域別最低賃金,厚労省 地域別最低賃金 H24,2012-10-18,rules_unified.json rows[371].source / rows[371].valid_from
+0372:地域別最低賃金,厚労省 地域別最低賃金 H25,2013-10-18,rules_unified.json rows[372].source / rows[372].valid_from
+0373:地域別最低賃金,厚労省 地域別最低賃金 H26,2014-10-08,rules_unified.json rows[373].source / rows[373].valid_from
+0374:地域別最低賃金,厚労省 地域別最低賃金 H27,2015-10-08,rules_unified.json rows[374].source / rows[374].valid_from
+0375:地域別最低賃金,厚労省 地域別最低賃金 H28,2016-10-01,rules_unified.json rows[375].source / rows[375].valid_from
+0376:地域別最低賃金,厚労省 地域別最低賃金 H29,2017-10-01,rules_unified.json rows[376].source / rows[376].valid_from
+0377:地域別最低賃金,厚労省 地域別最低賃金 H30,2018-10-01,rules_unified.json rows[377].source / rows[377].valid_from
+0378:地域別最低賃金,厚労省 地域別最低賃金 R1,2019-10-03,rules_unified.json rows[378].source / rows[378].valid_from
+0379:地域別最低賃金,厚労省 地域別最低賃金 R3,2021-10-01,rules_unified.json rows[379].source / rows[379].valid_from
+0380:地域別最低賃金,厚労省 地域別最低賃金 R4,2022-10-02,rules_unified.json rows[380].source / rows[380].valid_from
+0381:地域別最低賃金,厚労省 地域別最低賃金 R5,2023-10-01,rules_unified.json rows[381].source / rows[381].valid_from
+0382:地域別最低賃金,厚労省 地域別最低賃金 R6,2024-10-01,rules_unified.json rows[382].source / rows[382].valid_from
+0383:地域別最低賃金,厚労省 地域別最低賃金 R7,2025-10-04,rules_unified.json rows[383].source / rows[383].valid_from
+0384:地域別最低賃金,厚労省 地域別最低賃金 H14,2002-10-01,rules_unified.json rows[384].source / rows[384].valid_from
+0385:地域別最低賃金,厚労省 地域別最低賃金 H16,2004-10-01,rules_unified.json rows[385].source / rows[385].valid_from
+0386:地域別最低賃金,厚労省 地域別最低賃金 H17,2005-10-01,rules_unified.json rows[386].source / rows[386].valid_from
+0387:地域別最低賃金,厚労省 地域別最低賃金 H18,2006-10-01,rules_unified.json rows[387].source / rows[387].valid_from
+0388:地域別最低賃金,厚労省 地域別最低賃金 H19,2007-10-31,rules_unified.json rows[388].source / rows[388].valid_from
+0389:地域別最低賃金,厚労省 地域別最低賃金 H20,2008-10-29,rules_unified.json rows[389].source / rows[389].valid_from
+0390:地域別最低賃金,厚労省 地域別最低賃金 H21,2009-10-01,rules_unified.json rows[390].source / rows[390].valid_from
+0391:地域別最低賃金,厚労省 地域別最低賃金 H22,2010-10-29,rules_unified.json rows[391].source / rows[391].valid_from
+0392:地域別最低賃金,厚労省 地域別最低賃金 H23,2011-10-16,rules_unified.json rows[392].source / rows[392].valid_from
+0393:地域別最低賃金,厚労省 地域別最低賃金 H24,2012-10-12,rules_unified.json rows[393].source / rows[393].valid_from
+0394:地域別最低賃金,厚労省 地域別最低賃金 H25,2013-10-24,rules_unified.json rows[394].source / rows[394].valid_from
+0395:地域別最低賃金,厚労省 地域別最低賃金 H26,2014-10-24,rules_unified.json rows[395].source / rows[395].valid_from
+0396:地域別最低賃金,厚労省 地域別最低賃金 H27,2015-10-18,rules_unified.json rows[396].source / rows[396].valid_from
+0397:地域別最低賃金,厚労省 地域別最低賃金 H28,2016-10-20,rules_unified.json rows[397].source / rows[397].valid_from
+0398:地域別最低賃金,厚労省 地域別最低賃金 H29,2017-10-06,rules_unified.json rows[398].source / rows[398].valid_from
+0399:地域別最低賃金,厚労省 地域別最低賃金 H30,2018-10-04,rules_unified.json rows[399].source / rows[399].valid_from
+0400:地域別最低賃金,厚労省 地域別最低賃金 R1,2019-10-04,rules_unified.json rows[400].source / rows[400].valid_from
+0401:地域別最低賃金,厚労省 地域別最低賃金 R2,2020-10-03,rules_unified.json rows[401].source / rows[401].valid_from
+0402:地域別最低賃金,厚労省 地域別最低賃金 R3,2021-10-06,rules_unified.json rows[402].source / rows[402].valid_from
+0403:地域別最低賃金,厚労省 地域別最低賃金 R4,2022-10-05,rules_unified.json rows[403].source / rows[403].valid_from
+0404:地域別最低賃金,厚労省 地域別最低賃金 R5,2023-10-07,rules_unified.json rows[404].source / rows[404].valid_from
+0405:地域別最低賃金,厚労省 地域別最低賃金 R6,2024-10-05,rules_unified.json rows[405].source / rows[405].valid_from
+0406:地域別最低賃金,厚労省 地域別最低賃金 R7,2025-11-21,rules_unified.json rows[406].source / rows[406].valid_from
+0407:地域別最低賃金,厚労省 地域別最低賃金 H14,2002-10-01,rules_unified.json rows[407].source / rows[407].valid_from
+0408:地域別最低賃金,厚労省 地域別最低賃金 H16,2004-10-01,rules_unified.json rows[408].source / rows[408].valid_from
+0409:地域別最低賃金,厚労省 地域別最低賃金 H17,2005-10-01,rules_unified.json rows[409].source / rows[409].valid_from
+0410:地域別最低賃金,厚労省 地域別最低賃金 H18,2006-10-01,rules_unified.json rows[410].source / rows[410].valid_from
+0411:地域別最低賃金,厚労省 地域別最低賃金 H19,2007-10-28,rules_unified.json rows[411].source / rows[411].valid_from
+0412:地域別最低賃金,厚労省 地域別最低賃金 H20,2008-10-30,rules_unified.json rows[412].source / rows[412].valid_from
+0413:地域別最低賃金,厚労省 地域別最低賃金 H21,2009-10-04,rules_unified.json rows[413].source / rows[413].valid_from
+0414:地域別最低賃金,厚労省 地域別最低賃金 H22,2010-10-30,rules_unified.json rows[414].source / rows[414].valid_from
+0415:地域別最低賃金,厚労省 地域別最低賃金 H23,2011-11-11,rules_unified.json rows[415].source / rows[415].valid_from
+0416:地域別最低賃金,厚労省 地域別最低賃金 H24,2012-10-20,rules_unified.json rows[416].source / rows[416].valid_from
+0417:地域別最低賃金,厚労省 地域別最低賃金 H25,2013-10-27,rules_unified.json rows[417].source / rows[417].valid_from
+0418:地域別最低賃金,厚労省 地域別最低賃金 H26,2014-10-04,rules_unified.json rows[418].source / rows[418].valid_from
+0419:地域別最低賃金,厚労省 地域別最低賃金 H27,2015-10-16,rules_unified.json rows[419].source / rows[419].valid_from
+0420:地域別最低賃金,厚労省 地域別最低賃金 H28,2016-10-05,rules_unified.json rows[420].source / rows[420].valid_from
+0421:地域別最低賃金,厚労省 地域別最低賃金 H29,2017-10-01,rules_unified.json rows[421].source / rows[421].valid_from
+0422:地域別最低賃金,厚労省 地域別最低賃金 H30,2018-10-01,rules_unified.json rows[422].source / rows[422].valid_from
+0423:地域別最低賃金,厚労省 地域別最低賃金 R1,2019-10-04,rules_unified.json rows[423].source / rows[423].valid_from
+0424:地域別最低賃金,厚労省 地域別最低賃金 R2,2020-10-03,rules_unified.json rows[424].source / rows[424].valid_from
+0425:地域別最低賃金,厚労省 地域別最低賃金 R3,2021-10-02,rules_unified.json rows[425].source / rows[425].valid_from
+0426:地域別最低賃金,厚労省 地域別最低賃金 R4,2022-10-20,rules_unified.json rows[426].source / rows[426].valid_from
+0427:地域別最低賃金,厚労省 地域別最低賃金 R5,2023-10-04,rules_unified.json rows[427].source / rows[427].valid_from
+0428:地域別最低賃金,厚労省 地域別最低賃金 R6,2024-10-27,rules_unified.json rows[428].source / rows[428].valid_from
+0429:地域別最低賃金,厚労省 地域別最低賃金 R7,2025-12-01,rules_unified.json rows[429].source / rows[429].valid_from
+0430:地域別最低賃金,厚労省 地域別最低賃金 H14,2002-10-02,rules_unified.json rows[430].source / rows[430].valid_from
+0431:地域別最低賃金,厚労省 地域別最低賃金 H16,2004-10-01,rules_unified.json rows[431].source / rows[431].valid_from
+0432:地域別最低賃金,厚労省 地域別最低賃金 H17,2005-10-01,rules_unified.json rows[432].source / rows[432].valid_from
+0433:地域別最低賃金,厚労省 地域別最低賃金 H18,2006-10-01,rules_unified.json rows[433].source / rows[433].valid_from
+0434:地域別最低賃金,厚労省 地域別最低賃金 H19,2007-10-20,rules_unified.json rows[434].source / rows[434].valid_from
+0435:地域別最低賃金,厚労省 地域別最低賃金 H20,2008-10-24,rules_unified.json rows[435].source / rows[435].valid_from
+0436:地域別最低賃金,厚労省 地域別最低賃金 H21,2009-10-24,rules_unified.json rows[436].source / rows[436].valid_from
+0437:地域別最低賃金,厚労省 地域別最低賃金 H22,2010-10-24,rules_unified.json rows[437].source / rows[437].valid_from
+0438:地域別最低賃金,厚労省 地域別最低賃金 H23,2011-10-29,rules_unified.json rows[438].source / rows[438].valid_from
+0439:地域別最低賃金,厚労省 地域別最低賃金 H24,2012-10-19,rules_unified.json rows[439].source / rows[439].valid_from
+0440:地域別最低賃金,厚労省 地域別最低賃金 H25,2013-10-31,rules_unified.json rows[440].source / rows[440].valid_from
+0441:地域別最低賃金,厚労省 地域別最低賃金 H26,2014-10-16,rules_unified.json rows[441].source / rows[441].valid_from
+0442:地域別最低賃金,厚労省 地域別最低賃金 H27,2015-10-03,rules_unified.json rows[442].source / rows[442].valid_from
+0443:地域別最低賃金,厚労省 地域別最低賃金 H28,2016-10-05,rules_unified.json rows[443].source / rows[443].valid_from
+0444:地域別最低賃金,厚労省 地域別最低賃金 H29,2017-10-01,rules_unified.json rows[444].source / rows[444].valid_from
+0445:地域別最低賃金,厚労省 地域別最低賃金 H30,2018-10-01,rules_unified.json rows[445].source / rows[445].valid_from
+0446:地域別最低賃金,厚労省 地域別最低賃金 R1,2019-10-01,rules_unified.json rows[446].source / rows[446].valid_from
+0447:地域別最低賃金,厚労省 地域別最低賃金 R2,2020-10-01,rules_unified.json rows[447].source / rows[447].valid_from
+0448:地域別最低賃金,厚労省 地域別最低賃金 R3,2021-10-01,rules_unified.json rows[448].source / rows[448].valid_from
+0449:地域別最低賃金,厚労省 地域別最低賃金 R4,2022-10-01,rules_unified.json rows[449].source / rows[449].valid_from
+0450:地域別最低賃金,厚労省 地域別最低賃金 R5,2023-10-01,rules_unified.json rows[450].source / rows[450].valid_from
+0451:地域別最低賃金,厚労省 地域別最低賃金 R6,2024-10-01,rules_unified.json rows[451].source / rows[451].valid_from
+0452:地域別最低賃金,厚労省 地域別最低賃金 R7,2025-10-04,rules_unified.json rows[452].source / rows[452].valid_from
+0453:地域別最低賃金,厚労省 地域別最低賃金 H14,2002-09-30,rules_unified.json rows[453].source / rows[453].valid_from
+0454:地域別最低賃金,厚労省 地域別最低賃金 H16,2004-09-30,rules_unified.json rows[454].source / rows[454].valid_from
+0455:地域別最低賃金,厚労省 地域別最低賃金 H17,2005-09-30,rules_unified.json rows[455].source / rows[455].valid_from
+0456:地域別最低賃金,厚労省 地域別最低賃金 H18,2006-10-01,rules_unified.json rows[456].source / rows[456].valid_from
+0457:地域別最低賃金,厚労省 地域別最低賃金 H19,2007-10-28,rules_unified.json rows[457].source / rows[457].valid_from
+0458:地域別最低賃金,厚労省 地域別最低賃金 H20,2008-11-02,rules_unified.json rows[458].source / rows[458].valid_from
+0459:地域別最低賃金,厚労省 地域別最低賃金 H21,2009-10-01,rules_unified.json rows[459].source / rows[459].valid_from
+0460:地域別最低賃金,厚労省 地域別最低賃金 H22,2010-11-03,rules_unified.json rows[460].source / rows[460].valid_from
+0461:地域別最低賃金,厚労省 地域別最低賃金 H23,2011-10-30,rules_unified.json rows[461].source / rows[461].valid_from
+0462:地域別最低賃金,厚労省 地域別最低賃金 H24,2012-10-13,rules_unified.json rows[462].source / rows[462].valid_from
+0463:地域別最低賃金,厚労省 地域別最低賃金 H25,2013-10-26,rules_unified.json rows[463].source / rows[463].valid_from
+0464:地域別最低賃金,厚労省 地域別最低賃金 H26,2014-10-05,rules_unified.json rows[464].source / rows[464].valid_from
+0465:地域別最低賃金,厚労省 地域別最低賃金 H27,2015-10-07,rules_unified.json rows[465].source / rows[465].valid_from
+0466:地域別最低賃金,厚労省 地域別最低賃金 H28,2016-10-06,rules_unified.json rows[466].source / rows[466].valid_from
+0467:地域別最低賃金,厚労省 地域別最低賃金 H29,2017-10-01,rules_unified.json rows[467].source / rows[467].valid_from
+0468:地域別最低賃金,厚労省 地域別最低賃金 H30,2018-10-01,rules_unified.json rows[468].source / rows[468].valid_from
+0469:地域別最低賃金,厚労省 地域別最低賃金 R1,2019-10-03,rules_unified.json rows[469].source / rows[469].valid_from
+0470:地域別最低賃金,厚労省 地域別最低賃金 R2,2020-10-01,rules_unified.json rows[470].source / rows[470].valid_from
+0471:地域別最低賃金,厚労省 地域別最低賃金 R3,2021-10-01,rules_unified.json rows[471].source / rows[471].valid_from
+0472:地域別最低賃金,厚労省 地域別最低賃金 R4,2022-10-01,rules_unified.json rows[472].source / rows[472].valid_from
+0473:地域別最低賃金,厚労省 地域別最低賃金 R5,2023-10-01,rules_unified.json rows[473].source / rows[473].valid_from
+0474:地域別最低賃金,厚労省 地域別最低賃金 R6,2024-10-01,rules_unified.json rows[474].source / rows[474].valid_from
+0475:地域別最低賃金,厚労省 地域別最低賃金 R7,2026-03-31,rules_unified.json rows[475].source / rows[475].valid_from
+0476:地域別最低賃金,厚労省 地域別最低賃金 H14,2002-10-01,rules_unified.json rows[476].source / rows[476].valid_from
+0477:地域別最低賃金,厚労省 地域別最低賃金 H15,2003-10-01,rules_unified.json rows[477].source / rows[477].valid_from
+0478:地域別最低賃金,厚労省 地域別最低賃金 H16,2004-10-01,rules_unified.json rows[478].source / rows[478].valid_from
+0479:地域別最低賃金,厚労省 地域別最低賃金 H17,2005-10-01,rules_unified.json rows[479].source / rows[479].valid_from
+0480:地域別最低賃金,厚労省 地域別最低賃金 H18,2006-10-01,rules_unified.json rows[480].source / rows[480].valid_from
+0481:地域別最低賃金,厚労省 地域別最低賃金 H19,2007-10-25,rules_unified.json rows[481].source / rows[481].valid_from
+0482:地域別最低賃金,厚労省 地域別最低賃金 H20,2008-10-30,rules_unified.json rows[482].source / rows[482].valid_from
+0483:地域別最低賃金,厚労省 地域別最低賃金 H21,2009-10-18,rules_unified.json rows[483].source / rows[483].valid_from
+0484:地域別最低賃金,厚労省 地域別最低賃金 H22,2010-10-29,rules_unified.json rows[484].source / rows[484].valid_from
+0485:地域別最低賃金,厚労省 地域別最低賃金 H23,2011-10-29,rules_unified.json rows[485].source / rows[485].valid_from
+0486:地域別最低賃金,厚労省 地域別最低賃金 H24,2012-10-24,rules_unified.json rows[486].source / rows[486].valid_from
+0487:地域別最低賃金,厚労省 地域別最低賃金 H25,2013-10-24,rules_unified.json rows[487].source / rows[487].valid_from
+0488:地域別最低賃金,厚労省 地域別最低賃金 H26,2014-10-17,rules_unified.json rows[488].source / rows[488].valid_from
+0489:地域別最低賃金,厚労省 地域別最低賃金 H27,2015-10-16,rules_unified.json rows[489].source / rows[489].valid_from
+0490:地域別最低賃金,厚労省 地域別最低賃金 H28,2016-10-07,rules_unified.json rows[490].source / rows[490].valid_from
+0491:地域別最低賃金,厚労省 地域別最低賃金 H29,2017-10-06,rules_unified.json rows[491].source / rows[491].valid_from
+0492:地域別最低賃金,厚労省 地域別最低賃金 H30,2018-10-01,rules_unified.json rows[492].source / rows[492].valid_from
+0493:地域別最低賃金,厚労省 地域別最低賃金 R1,2019-10-01,rules_unified.json rows[493].source / rows[493].valid_from
+0494:地域別最低賃金,厚労省 地域別最低賃金 R2,2020-10-03,rules_unified.json rows[494].source / rows[494].valid_from
+0495:地域別最低賃金,厚労省 地域別最低賃金 R3,2021-10-02,rules_unified.json rows[495].source / rows[495].valid_from
+0496:地域別最低賃金,厚労省 地域別最低賃金 R4,2022-10-06,rules_unified.json rows[496].source / rows[496].valid_from
+0497:地域別最低賃金,厚労省 地域別最低賃金 R5,2023-10-14,rules_unified.json rows[497].source / rows[497].valid_from
+0498:地域別最低賃金,厚労省 地域別最低賃金 R6,2024-10-19,rules_unified.json rows[498].source / rows[498].valid_from
+0499:地域別最低賃金,厚労省 地域別最低賃金 R7,2025-12-23,rules_unified.json rows[499].source / rows[499].valid_from
+0500:地域別最低賃金,厚労省 地域別最低賃金 H14,2002-10-01,rules_unified.json rows[500].source / rows[500].valid_from
+0501:地域別最低賃金,厚労省 地域別最低賃金 H16,2004-10-01,rules_unified.json rows[501].source / rows[501].valid_from
+0502:地域別最低賃金,厚労省 地域別最低賃金 H17,2005-10-01,rules_unified.json rows[502].source / rows[502].valid_from
+0503:地域別最低賃金,厚労省 地域別最低賃金 H18,2006-10-01,rules_unified.json rows[503].source / rows[503].valid_from
+0504:地域別最低賃金,厚労省 地域別最低賃金 H19,2007-10-19,rules_unified.json rows[504].source / rows[504].valid_from
+0505:地域別最低賃金,厚労省 地域別最低賃金 H20,2008-10-22,rules_unified.json rows[505].source / rows[505].valid_from
+0506:地域別最低賃金,厚労省 地域別最低賃金 H21,2009-10-18,rules_unified.json rows[506].source / rows[506].valid_from
+0507:地域別最低賃金,厚労省 地域別最低賃金 H22,2010-10-24,rules_unified.json rows[507].source / rows[507].valid_from
+0508:地域別最低賃金,厚労省 地域別最低賃金 H23,2011-11-02,rules_unified.json rows[508].source / rows[508].valid_from
+0509:地域別最低賃金,厚労省 地域別最低賃金 H24,2012-10-01,rules_unified.json rows[509].source / rows[509].valid_from
+0510:地域別最低賃金,厚労省 地域別最低賃金 H25,2013-10-06,rules_unified.json rows[510].source / rows[510].valid_from
+0511:地域別最低賃金,厚労省 地域別最低賃金 H26,2014-10-04,rules_unified.json rows[511].source / rows[511].valid_from
+0512:地域別最低賃金,厚労省 地域別最低賃金 H27,2015-10-03,rules_unified.json rows[512].source / rows[512].valid_from
+0513:地域別最低賃金,厚労省 地域別最低賃金 H28,2016-10-01,rules_unified.json rows[513].source / rows[513].valid_from
+0514:地域別最低賃金,厚労省 地域別最低賃金 H29,2017-10-01,rules_unified.json rows[514].source / rows[514].valid_from
+0515:地域別最低賃金,厚労省 地域別最低賃金 H30,2018-10-01,rules_unified.json rows[515].source / rows[515].valid_from
+0516:地域別最低賃金,厚労省 地域別最低賃金 R1,2019-10-01,rules_unified.json rows[516].source / rows[516].valid_from
+0517:地域別最低賃金,厚労省 地域別最低賃金 R2,2020-10-02,rules_unified.json rows[517].source / rows[517].valid_from
+0518:地域別最低賃金,厚労省 地域別最低賃金 R3,2021-10-01,rules_unified.json rows[518].source / rows[518].valid_from
+0519:地域別最低賃金,厚労省 地域別最低賃金 R4,2022-10-06,rules_unified.json rows[519].source / rows[519].valid_from
+0520:地域別最低賃金,厚労省 地域別最低賃金 R5,2023-10-01,rules_unified.json rows[520].source / rows[520].valid_from
+0521:地域別最低賃金,厚労省 地域別最低賃金 R6,2024-10-05,rules_unified.json rows[521].source / rows[521].valid_from
+0522:地域別最低賃金,厚労省 地域別最低賃金 R7,2026-01-01,rules_unified.json rows[522].source / rows[522].valid_from
+0523:地域別最低賃金,厚労省 地域別最低賃金 H14,2002-10-01,rules_unified.json rows[523].source / rows[523].valid_from
+0524:地域別最低賃金,厚労省 地域別最低賃金 H16,2004-10-17,rules_unified.json rows[524].source / rows[524].valid_from
+0525:地域別最低賃金,厚労省 地域別最低賃金 H17,2005-10-01,rules_unified.json rows[525].source / rows[525].valid_from
+0526:地域別最低賃金,厚労省 地域別最低賃金 H18,2006-10-01,rules_unified.json rows[526].source / rows[526].valid_from
+0527:地域別最低賃金,厚労省 地域別最低賃金 H19,2007-10-20,rules_unified.json rows[527].source / rows[527].valid_from
+0528:地域別最低賃金,厚労省 地域別最低賃金 H20,2008-10-19,rules_unified.json rows[528].source / rows[528].valid_from
+0529:地域別最低賃金,厚労省 地域別最低賃金 H21,2009-10-08,rules_unified.json rows[529].source / rows[529].valid_from
+0530:地域別最低賃金,厚労省 地域別最低賃金 H22,2010-10-16,rules_unified.json rows[530].source / rows[530].valid_from
+0531:地域別最低賃金,厚労省 地域別最低賃金 H23,2011-10-08,rules_unified.json rows[531].source / rows[531].valid_from
+0532:地域別最低賃金,厚労省 地域別最低賃金 H24,2012-10-06,rules_unified.json rows[532].source / rows[532].valid_from
+0533:地域別最低賃金,厚労省 地域別最低賃金 H25,2013-10-20,rules_unified.json rows[533].source / rows[533].valid_from
+0534:地域別最低賃金,厚労省 地域別最低賃金 H26,2014-10-04,rules_unified.json rows[534].source / rows[534].valid_from
+0535:地域別最低賃金,厚労省 地域別最低賃金 H27,2015-10-04,rules_unified.json rows[535].source / rows[535].valid_from
+0536:地域別最低賃金,厚労省 地域別最低賃金 H28,2016-10-01,rules_unified.json rows[536].source / rows[536].valid_from
+0537:地域別最低賃金,厚労省 地域別最低賃金 H29,2017-10-01,rules_unified.json rows[537].source / rows[537].valid_from
+0538:地域別最低賃金,厚労省 地域別最低賃金 H30,2018-10-01,rules_unified.json rows[538].source / rows[538].valid_from
+0539:地域別最低賃金,厚労省 地域別最低賃金 R1,2019-10-01,rules_unified.json rows[539].source / rows[539].valid_from
+0540:地域別最低賃金,厚労省 地域別最低賃金 R2,2020-10-01,rules_unified.json rows[540].source / rows[540].valid_from
+0541:地域別最低賃金,厚労省 地域別最低賃金 R3,2021-10-01,rules_unified.json rows[541].source / rows[541].valid_from
+0542:地域別最低賃金,厚労省 地域別最低賃金 R4,2022-10-01,rules_unified.json rows[542].source / rows[542].valid_from
+0543:地域別最低賃金,厚労省 地域別最低賃金 R5,2023-10-01,rules_unified.json rows[543].source / rows[543].valid_from
+0544:地域別最低賃金,厚労省 地域別最低賃金 R6,2024-10-01,rules_unified.json rows[544].source / rows[544].valid_from
+0545:地域別最低賃金,厚労省 地域別最低賃金 R7,2025-10-12,rules_unified.json rows[545].source / rows[545].valid_from
+0546:地域別最低賃金,厚労省 地域別最低賃金 H14,2002-10-01,rules_unified.json rows[546].source / rows[546].valid_from
+0547:地域別最低賃金,厚労省 地域別最低賃金 H16,2004-10-01,rules_unified.json rows[547].source / rows[547].valid_from
+0548:地域別最低賃金,厚労省 地域別最低賃金 H17,2005-10-01,rules_unified.json rows[548].source / rows[548].valid_from
+0549:地域別最低賃金,厚労省 地域別最低賃金 H18,2006-10-01,rules_unified.json rows[549].source / rows[549].valid_from
+0550:地域別最低賃金,厚労省 地域別最低賃金 H19,2007-10-20,rules_unified.json rows[550].source / rows[550].valid_from
+0551:地域別最低賃金,厚労省 地域別最低賃金 H20,2008-10-20,rules_unified.json rows[551].source / rows[551].valid_from
+0552:地域別最低賃金,厚労省 地域別最低賃金 H21,2009-10-01,rules_unified.json rows[552].source / rows[552].valid_from
+0553:地域別最低賃金,厚労省 地域別最低賃金 H22,2010-10-07,rules_unified.json rows[553].source / rows[553].valid_from
+0554:地域別最低賃金,厚労省 地域別最低賃金 H23,2011-10-01,rules_unified.json rows[554].source / rows[554].valid_from
+0555:地域別最低賃金,厚労省 地域別最低賃金 H24,2012-10-01,rules_unified.json rows[555].source / rows[555].valid_from
+0556:地域別最低賃金,厚労省 地域別最低賃金 H25,2013-10-19,rules_unified.json rows[556].source / rows[556].valid_from
+0557:地域別最低賃金,厚労省 地域別最低賃金 H26,2014-10-01,rules_unified.json rows[557].source / rows[557].valid_from
+0558:地域別最低賃金,厚労省 地域別最低賃金 H27,2015-10-01,rules_unified.json rows[558].source / rows[558].valid_from
+0559:地域別最低賃金,厚労省 地域別最低賃金 H28,2016-10-01,rules_unified.json rows[559].source / rows[559].valid_from
+0560:地域別最低賃金,厚労省 地域別最低賃金 H29,2017-10-01,rules_unified.json rows[560].source / rows[560].valid_from
+0561:地域別最低賃金,厚労省 地域別最低賃金 H30,2018-10-01,rules_unified.json rows[561].source / rows[561].valid_from
+0562:地域別最低賃金,厚労省 地域別最低賃金 R1,2019-10-01,rules_unified.json rows[562].source / rows[562].valid_from
+0563:地域別最低賃金,厚労省 地域別最低賃金 R2,2020-10-01,rules_unified.json rows[563].source / rows[563].valid_from
+0564:地域別最低賃金,厚労省 地域別最低賃金 R3,2021-10-01,rules_unified.json rows[564].source / rows[564].valid_from
+0565:地域別最低賃金,厚労省 地域別最低賃金 R4,2022-10-01,rules_unified.json rows[565].source / rows[565].valid_from
+0566:地域別最低賃金,厚労省 地域別最低賃金 R5,2023-10-01,rules_unified.json rows[566].source / rows[566].valid_from
+0567:地域別最低賃金,厚労省 地域別最低賃金 R6,2024-10-01,rules_unified.json rows[567].source / rows[567].valid_from
+0568:地域別最低賃金,厚労省 地域別最低賃金 R7,2025-10-01,rules_unified.json rows[568].source / rows[568].valid_from
+0569:地域別最低賃金,厚労省 地域別最低賃金 H14,2002-10-01,rules_unified.json rows[569].source / rows[569].valid_from
+0570:地域別最低賃金,厚労省 地域別最低賃金 H16,2004-10-01,rules_unified.json rows[570].source / rows[570].valid_from
+0571:地域別最低賃金,厚労省 地域別最低賃金 H17,2005-10-01,rules_unified.json rows[571].source / rows[571].valid_from
+0572:地域別最低賃金,厚労省 地域別最低賃金 H18,2006-10-01,rules_unified.json rows[572].source / rows[572].valid_from
+0573:地域別最低賃金,厚労省 地域別最低賃金 H19,2007-10-19,rules_unified.json rows[573].source / rows[573].valid_from
+0574:地域別最低賃金,厚労省 地域別最低賃金 H20,2008-10-16,rules_unified.json rows[574].source / rows[574].valid_from
+0575:地域別最低賃金,厚労省 地域別最低賃金 H21,2009-10-04,rules_unified.json rows[575].source / rows[575].valid_from
+0576:地域別最低賃金,厚労省 地域別最低賃金 H22,2010-10-09,rules_unified.json rows[576].source / rows[576].valid_from
+0577:地域別最低賃金,厚労省 地域別最低賃金 H23,2011-10-07,rules_unified.json rows[577].source / rows[577].valid_from
+0578:地域別最低賃金,厚労省 地域別最低賃金 H24,2012-10-10,rules_unified.json rows[578].source / rows[578].valid_from
+0579:地域別最低賃金,厚労省 地域別最低賃金 H25,2013-10-13,rules_unified.json rows[579].source / rows[579].valid_from
+0580:地域別最低賃金,厚労省 地域別最低賃金 H26,2014-10-05,rules_unified.json rows[580].source / rows[580].valid_from
+0581:地域別最低賃金,厚労省 地域別最低賃金 H27,2015-10-08,rules_unified.json rows[581].source / rows[581].valid_from
+0582:地域別最低賃金,厚労省 地域別最低賃金 H28,2016-10-06,rules_unified.json rows[582].source / rows[582].valid_from
+0583:地域別最低賃金,厚労省 地域別最低賃金 H29,2017-10-07,rules_unified.json rows[583].source / rows[583].valid_from
+0584:地域別最低賃金,厚労省 地域別最低賃金 H30,2018-10-06,rules_unified.json rows[584].source / rows[584].valid_from
+0585:地域別最低賃金,厚労省 地域別最低賃金 R1,2019-10-06,rules_unified.json rows[585].source / rows[585].valid_from
+0586:地域別最低賃金,厚労省 地域別最低賃金 R2,2020-10-03,rules_unified.json rows[586].source / rows[586].valid_from
+0587:地域別最低賃金,厚労省 地域別最低賃金 R3,2021-10-02,rules_unified.json rows[587].source / rows[587].valid_from
+0588:地域別最低賃金,厚労省 地域別最低賃金 R4,2022-10-08,rules_unified.json rows[588].source / rows[588].valid_from
+0589:地域別最低賃金,厚労省 地域別最低賃金 R5,2023-10-05,rules_unified.json rows[589].source / rows[589].valid_from
+0590:地域別最低賃金,厚労省 地域別最低賃金 R6,2024-10-04,rules_unified.json rows[590].source / rows[590].valid_from
+0591:地域別最低賃金,厚労省 地域別最低賃金 R7,2026-03-01,rules_unified.json rows[591].source / rows[591].valid_from
+0592:地域別最低賃金,厚労省 地域別最低賃金 H14,2002-10-01,rules_unified.json rows[592].source / rows[592].valid_from
+0593:地域別最低賃金,厚労省 地域別最低賃金 H16,2004-10-01,rules_unified.json rows[593].source / rows[593].valid_from
+0594:地域別最低賃金,厚労省 地域別最低賃金 H17,2005-10-01,rules_unified.json rows[594].source / rows[594].valid_from
+0595:地域別最低賃金,厚労省 地域別最低賃金 H18,2006-10-01,rules_unified.json rows[595].source / rows[595].valid_from
+0596:地域別最低賃金,厚労省 地域別最低賃金 H19,2007-10-20,rules_unified.json rows[596].source / rows[596].valid_from
+0597:地域別最低賃金,厚労省 地域別最低賃金 H20,2008-10-17,rules_unified.json rows[597].source / rows[597].valid_from
+0598:地域別最低賃金,厚労省 地域別最低賃金 H21,2009-10-17,rules_unified.json rows[598].source / rows[598].valid_from
+0599:地域別最低賃金,厚労省 地域別最低賃金 H22,2010-10-16,rules_unified.json rows[599].source / rows[599].valid_from
+0600:地域別最低賃金,厚労省 地域別最低賃金 H23,2011-10-01,rules_unified.json rows[600].source / rows[600].valid_from
+0601:地域別最低賃金,厚労省 地域別最低賃金 H24,2012-10-01,rules_unified.json rows[601].source / rows[601].valid_from
+0602:地域別最低賃金,厚労省 地域別最低賃金 H25,2013-10-20,rules_unified.json rows[602].source / rows[602].valid_from
+0603:地域別最低賃金,厚労省 地域別最低賃金 H26,2014-10-01,rules_unified.json rows[603].source / rows[603].valid_from
+0604:地域別最低賃金,厚労省 地域別最低賃金 H27,2015-10-01,rules_unified.json rows[604].source / rows[604].valid_from
+0605:地域別最低賃金,厚労省 地域別最低賃金 H28,2016-10-01,rules_unified.json rows[605].source / rows[605].valid_from
+0606:地域別最低賃金,厚労省 地域別最低賃金 H29,2017-10-01,rules_unified.json rows[606].source / rows[606].valid_from
+0607:地域別最低賃金,厚労省 地域別最低賃金 H30,2018-10-01,rules_unified.json rows[607].source / rows[607].valid_from
+0608:地域別最低賃金,厚労省 地域別最低賃金 R1,2019-10-01,rules_unified.json rows[608].source / rows[608].valid_from
+0609:地域別最低賃金,厚労省 地域別最低賃金 R2,2020-10-01,rules_unified.json rows[609].source / rows[609].valid_from
+0610:地域別最低賃金,厚労省 地域別最低賃金 R3,2021-10-01,rules_unified.json rows[610].source / rows[610].valid_from
+0611:地域別最低賃金,厚労省 地域別最低賃金 R4,2022-10-01,rules_unified.json rows[611].source / rows[611].valid_from
+0612:地域別最低賃金,厚労省 地域別最低賃金 R5,2023-10-01,rules_unified.json rows[612].source / rows[612].valid_from
+0613:地域別最低賃金,厚労省 地域別最低賃金 R6,2024-10-01,rules_unified.json rows[613].source / rows[613].valid_from
+0614:地域別最低賃金,厚労省 地域別最低賃金 R7,2025-11-01,rules_unified.json rows[614].source / rows[614].valid_from
+0615:地域別最低賃金,厚労省 地域別最低賃金 H14,2002-10-04,rules_unified.json rows[615].source / rows[615].valid_from
+0616:地域別最低賃金,厚労省 地域別最低賃金 H16,2004-10-04,rules_unified.json rows[616].source / rows[616].valid_from
+0617:地域別最低賃金,厚労省 地域別最低賃金 H17,2005-10-04,rules_unified.json rows[617].source / rows[617].valid_from
+0618:地域別最低賃金,厚労省 地域別最低賃金 H18,2006-10-01,rules_unified.json rows[618].source / rows[618].valid_from
+0619:地域別最低賃金,厚労省 地域別最低賃金 H19,2007-10-19,rules_unified.json rows[619].source / rows[619].valid_from
+0620:地域別最低賃金,厚労省 地域別最低賃金 H20,2008-10-31,rules_unified.json rows[620].source / rows[620].valid_from
+0621:地域別最低賃金,厚労省 地域別最低賃金 H21,2009-10-03,rules_unified.json rows[621].source / rows[621].valid_from
+0622:地域別最低賃金,厚労省 地域別最低賃金 H22,2010-10-24,rules_unified.json rows[622].source / rows[622].valid_from
+0623:地域別最低賃金,厚労省 地域別最低賃金 H23,2011-10-01,rules_unified.json rows[623].source / rows[623].valid_from
+0624:地域別最低賃金,厚労省 地域別最低賃金 H24,2012-10-01,rules_unified.json rows[624].source / rows[624].valid_from
+0625:地域別最低賃金,厚労省 地域別最低賃金 H25,2013-10-18,rules_unified.json rows[625].source / rows[625].valid_from
+0626:地域別最低賃金,厚労省 地域別最低賃金 H26,2014-10-01,rules_unified.json rows[626].source / rows[626].valid_from
+0627:地域別最低賃金,厚労省 地域別最低賃金 H27,2015-10-01,rules_unified.json rows[627].source / rows[627].valid_from
+0628:地域別最低賃金,厚労省 地域別最低賃金 H28,2016-10-01,rules_unified.json rows[628].source / rows[628].valid_from
+0629:地域別最低賃金,厚労省 地域別最低賃金 H29,2017-10-01,rules_unified.json rows[629].source / rows[629].valid_from
+0630:地域別最低賃金,厚労省 地域別最低賃金 H30,2018-10-01,rules_unified.json rows[630].source / rows[630].valid_from
+0631:地域別最低賃金,厚労省 地域別最低賃金 R1,2019-10-01,rules_unified.json rows[631].source / rows[631].valid_from
+0632:地域別最低賃金,厚労省 地域別最低賃金 R2,2020-10-01,rules_unified.json rows[632].source / rows[632].valid_from
+0633:地域別最低賃金,厚労省 地域別最低賃金 R3,2021-10-01,rules_unified.json rows[633].source / rows[633].valid_from
+0634:地域別最低賃金,厚労省 地域別最低賃金 R4,2022-10-01,rules_unified.json rows[634].source / rows[634].valid_from
+0635:地域別最低賃金,厚労省 地域別最低賃金 R5,2023-10-01,rules_unified.json rows[635].source / rows[635].valid_from
+0636:地域別最低賃金,厚労省 地域別最低賃金 R6,2024-10-01,rules_unified.json rows[636].source / rows[636].valid_from
+0637:地域別最低賃金,厚労省 地域別最低賃金 R7,2025-10-03,rules_unified.json rows[637].source / rows[637].valid_from
+0638:地域別最低賃金,厚労省 地域別最低賃金 H14,2002-10-01,rules_unified.json rows[638].source / rows[638].valid_from
+0639:地域別最低賃金,厚労省 地域別最低賃金 H16,2004-10-01,rules_unified.json rows[639].source / rows[639].valid_from
+0640:地域別最低賃金,厚労省 地域別最低賃金 H17,2005-10-01,rules_unified.json rows[640].source / rows[640].valid_from
+0641:地域別最低賃金,厚労省 地域別最低賃金 H18,2006-10-01,rules_unified.json rows[641].source / rows[641].valid_from
+0642:地域別最低賃金,厚労省 地域別最低賃金 H19,2007-10-19,rules_unified.json rows[642].source / rows[642].valid_from
+0643:地域別最低賃金,厚労省 地域別最低賃金 H20,2008-10-19,rules_unified.json rows[643].source / rows[643].valid_from
+0644:地域別最低賃金,厚労省 地域別最低賃金 H21,2009-10-01,rules_unified.json rows[644].source / rows[644].valid_from
+0645:地域別最低賃金,厚労省 地域別最低賃金 H22,2010-10-24,rules_unified.json rows[645].source / rows[645].valid_from
+0646:地域別最低賃金,厚労省 地域別最低賃金 H23,2011-10-01,rules_unified.json rows[646].source / rows[646].valid_from
+0647:地域別最低賃金,厚労省 地域別最低賃金 H24,2012-10-01,rules_unified.json rows[647].source / rows[647].valid_from
+0648:地域別最低賃金,厚労省 地域別最低賃金 H25,2013-10-19,rules_unified.json rows[648].source / rows[648].valid_from
+0649:地域別最低賃金,厚労省 地域別最低賃金 H26,2014-10-01,rules_unified.json rows[649].source / rows[649].valid_from
+0650:地域別最低賃金,厚労省 地域別最低賃金 H27,2015-10-01,rules_unified.json rows[650].source / rows[650].valid_from
+0651:地域別最低賃金,厚労省 地域別最低賃金 H28,2016-10-01,rules_unified.json rows[651].source / rows[651].valid_from
+0652:地域別最低賃金,厚労省 地域別最低賃金 H29,2017-10-01,rules_unified.json rows[652].source / rows[652].valid_from
+0653:地域別最低賃金,厚労省 地域別最低賃金 H30,2018-10-01,rules_unified.json rows[653].source / rows[653].valid_from
+0654:地域別最低賃金,厚労省 地域別最低賃金 R1,2019-10-01,rules_unified.json rows[654].source / rows[654].valid_from
+0655:地域別最低賃金,厚労省 地域別最低賃金 R3,2021-10-01,rules_unified.json rows[655].source / rows[655].valid_from
+0656:地域別最低賃金,厚労省 地域別最低賃金 R4,2022-10-01,rules_unified.json rows[656].source / rows[656].valid_from
+0657:地域別最低賃金,厚労省 地域別最低賃金 R5,2023-10-01,rules_unified.json rows[657].source / rows[657].valid_from
+0658:地域別最低賃金,厚労省 地域別最低賃金 R6,2024-10-01,rules_unified.json rows[658].source / rows[658].valid_from
+0659:地域別最低賃金,厚労省 地域別最低賃金 R7,2025-10-03,rules_unified.json rows[659].source / rows[659].valid_from
+0660:地域別最低賃金,厚労省 地域別最低賃金 H14,2002-10-01,rules_unified.json rows[660].source / rows[660].valid_from
+0661:地域別最低賃金,厚労省 地域別最低賃金 H15,2003-10-01,rules_unified.json rows[661].source / rows[661].valid_from
+0662:地域別最低賃金,厚労省 地域別最低賃金 H16,2004-10-01,rules_unified.json rows[662].source / rows[662].valid_from
+0663:地域別最低賃金,厚労省 地域別最低賃金 H17,2005-10-01,rules_unified.json rows[663].source / rows[663].valid_from
+0664:地域別最低賃金,厚労省 地域別最低賃金 H18,2006-10-01,rules_unified.json rows[664].source / rows[664].valid_from
+0665:地域別最低賃金,厚労省 地域別最低賃金 H19,2007-10-19,rules_unified.json rows[665].source / rows[665].valid_from
+0666:地域別最低賃金,厚労省 地域別最低賃金 H20,2008-10-25,rules_unified.json rows[666].source / rows[666].valid_from
+0667:地域別最低賃金,厚労省 地域別最低賃金 H21,2009-10-25,rules_unified.json rows[667].source / rows[667].valid_from
+0668:地域別最低賃金,厚労省 地域別最低賃金 H22,2010-10-21,rules_unified.json rows[668].source / rows[668].valid_from
+0669:地域別最低賃金,厚労省 地域別最低賃金 H23,2011-10-01,rules_unified.json rows[669].source / rows[669].valid_from
+0670:地域別最低賃金,厚労省 地域別最低賃金 H24,2012-10-01,rules_unified.json rows[670].source / rows[670].valid_from
+0671:地域別最低賃金,厚労省 地域別最低賃金 H25,2013-10-20,rules_unified.json rows[671].source / rows[671].valid_from
+0672:地域別最低賃金,厚労省 地域別最低賃金 H26,2014-10-01,rules_unified.json rows[672].source / rows[672].valid_from
+0673:地域別最低賃金,厚労省 地域別最低賃金 H27,2015-10-18,rules_unified.json rows[673].source / rows[673].valid_from
+0674:地域別最低賃金,厚労省 地域別最低賃金 H28,2016-10-01,rules_unified.json rows[674].source / rows[674].valid_from
+0675:地域別最低賃金,厚労省 地域別最低賃金 H29,2017-10-01,rules_unified.json rows[675].source / rows[675].valid_from
+0676:地域別最低賃金,厚労省 地域別最低賃金 H30,2018-10-01,rules_unified.json rows[676].source / rows[676].valid_from
+0677:地域別最低賃金,厚労省 地域別最低賃金 R1,2019-10-01,rules_unified.json rows[677].source / rows[677].valid_from
+0678:地域別最低賃金,厚労省 地域別最低賃金 R2,2020-10-01,rules_unified.json rows[678].source / rows[678].valid_from
+0679:地域別最低賃金,厚労省 地域別最低賃金 R3,2021-10-01,rules_unified.json rows[679].source / rows[679].valid_from
+0680:地域別最低賃金,厚労省 地域別最低賃金 R4,2022-10-01,rules_unified.json rows[680].source / rows[680].valid_from
+0681:地域別最低賃金,厚労省 地域別最低賃金 R5,2023-10-01,rules_unified.json rows[681].source / rows[681].valid_from
+0682:地域別最低賃金,厚労省 地域別最低賃金 R6,2024-10-01,rules_unified.json rows[682].source / rows[682].valid_from
+0683:地域別最低賃金,厚労省 地域別最低賃金 R7,2025-10-04,rules_unified.json rows[683].source / rows[683].valid_from
+0684:地域別最低賃金,厚労省 地域別最低賃金 H14,2002-09-30,rules_unified.json rows[684].source / rows[684].valid_from
+0685:地域別最低賃金,厚労省 地域別最低賃金 H16,2004-09-30,rules_unified.json rows[685].source / rows[685].valid_from
+0686:地域別最低賃金,厚労省 地域別最低賃金 H17,2005-09-30,rules_unified.json rows[686].source / rows[686].valid_from
+0687:地域別最低賃金,厚労省 地域別最低賃金 H18,2006-09-30,rules_unified.json rows[687].source / rows[687].valid_from
+0688:地域別最低賃金,厚労省 地域別最低賃金 H19,2007-10-19,rules_unified.json rows[688].source / rows[688].valid_from
+0689:地域別最低賃金,厚労省 地域別最低賃金 H20,2008-10-26,rules_unified.json rows[689].source / rows[689].valid_from
+0690:地域別最低賃金,厚労省 地域別最低賃金 H21,2009-10-26,rules_unified.json rows[690].source / rows[690].valid_from
+0691:地域別最低賃金,厚労省 地域別最低賃金 H22,2010-10-21,rules_unified.json rows[691].source / rows[691].valid_from
+0692:地域別最低賃金,厚労省 地域別最低賃金 H23,2011-10-07,rules_unified.json rows[692].source / rows[692].valid_from
+0693:地域別最低賃金,厚労省 地域別最低賃金 H24,2012-10-05,rules_unified.json rows[693].source / rows[693].valid_from
+0694:地域別最低賃金,厚労省 地域別最低賃金 H25,2013-10-26,rules_unified.json rows[694].source / rows[694].valid_from
+0695:地域別最低賃金,厚労省 地域別最低賃金 H26,2014-10-04,rules_unified.json rows[695].source / rows[695].valid_from
+0696:地域別最低賃金,厚労省 地域別最低賃金 H27,2015-10-03,rules_unified.json rows[696].source / rows[696].valid_from
+0697:地域別最低賃金,厚労省 地域別最低賃金 H28,2016-10-01,rules_unified.json rows[697].source / rows[697].valid_from
+0698:地域別最低賃金,厚労省 地域別最低賃金 H29,2017-10-01,rules_unified.json rows[698].source / rows[698].valid_from
+0699:地域別最低賃金,厚労省 地域別最低賃金 H30,2018-10-01,rules_unified.json rows[699].source / rows[699].valid_from
+0700:地域別最低賃金,厚労省 地域別最低賃金 R1,2019-10-06,rules_unified.json rows[700].source / rows[700].valid_from
+0701:地域別最低賃金,厚労省 地域別最低賃金 R2,2020-10-01,rules_unified.json rows[701].source / rows[701].valid_from
+0702:地域別最低賃金,厚労省 地域別最低賃金 R3,2021-10-01,rules_unified.json rows[702].source / rows[702].valid_from
+0703:地域別最低賃金,厚労省 地域別最低賃金 R4,2022-10-01,rules_unified.json rows[703].source / rows[703].valid_from
+0704:地域別最低賃金,厚労省 地域別最低賃金 R5,2023-10-01,rules_unified.json rows[704].source / rows[704].valid_from
+0705:地域別最低賃金,厚労省 地域別最低賃金 R6,2024-10-01,rules_unified.json rows[705].source / rows[705].valid_from
+0706:地域別最低賃金,厚労省 地域別最低賃金 R7,2025-10-02,rules_unified.json rows[706].source / rows[706].valid_from
+0707:地域別最低賃金,厚労省 地域別最低賃金 H14,2002-10-01,rules_unified.json rows[707].source / rows[707].valid_from
+0708:地域別最低賃金,厚労省 地域別最低賃金 H16,2004-10-01,rules_unified.json rows[708].source / rows[708].valid_from
+0709:地域別最低賃金,厚労省 地域別最低賃金 H17,2005-10-01,rules_unified.json rows[709].source / rows[709].valid_from
+0710:地域別最低賃金,厚労省 地域別最低賃金 H18,2006-10-01,rules_unified.json rows[710].source / rows[710].valid_from
+0711:地域別最低賃金,厚労省 地域別最低賃金 H19,2007-10-20,rules_unified.json rows[711].source / rows[711].valid_from
+0712:地域別最低賃金,厚労省 地域別最低賃金 H20,2008-10-25,rules_unified.json rows[712].source / rows[712].valid_from
+0713:地域別最低賃金,厚労省 地域別最低賃金 H21,2009-10-18,rules_unified.json rows[713].source / rows[713].valid_from
+0714:地域別最低賃金,厚労省 地域別最低賃金 H22,2010-10-27,rules_unified.json rows[714].source / rows[714].valid_from
+0715:地域別最低賃金,厚労省 地域別最低賃金 H23,2011-10-01,rules_unified.json rows[715].source / rows[715].valid_from
+0716:地域別最低賃金,厚労省 地域別最低賃金 H24,2012-11-04,rules_unified.json rows[716].source / rows[716].valid_from
+0717:地域別最低賃金,厚労省 地域別最低賃金 H25,2013-10-06,rules_unified.json rows[717].source / rows[717].valid_from
+0718:地域別最低賃金,厚労省 地域別最低賃金 H26,2014-10-01,rules_unified.json rows[718].source / rows[718].valid_from
+0719:地域別最低賃金,厚労省 地域別最低賃金 H27,2015-10-01,rules_unified.json rows[719].source / rows[719].valid_from
+0720:地域別最低賃金,厚労省 地域別最低賃金 H28,2016-10-01,rules_unified.json rows[720].source / rows[720].valid_from
+0721:地域別最低賃金,厚労省 地域別最低賃金 H29,2017-10-01,rules_unified.json rows[721].source / rows[721].valid_from
+0722:地域別最低賃金,厚労省 地域別最低賃金 H30,2018-10-01,rules_unified.json rows[722].source / rows[722].valid_from
+0723:地域別最低賃金,厚労省 地域別最低賃金 R1,2019-10-01,rules_unified.json rows[723].source / rows[723].valid_from
+0724:地域別最低賃金,厚労省 地域別最低賃金 R2,2020-10-01,rules_unified.json rows[724].source / rows[724].valid_from
+0725:地域別最低賃金,厚労省 地域別最低賃金 R3,2021-10-01,rules_unified.json rows[725].source / rows[725].valid_from
+0726:地域別最低賃金,厚労省 地域別最低賃金 R4,2022-10-01,rules_unified.json rows[726].source / rows[726].valid_from
+0727:地域別最低賃金,厚労省 地域別最低賃金 R5,2023-10-01,rules_unified.json rows[727].source / rows[727].valid_from
+0728:地域別最低賃金,厚労省 地域別最低賃金 R6,2024-10-01,rules_unified.json rows[728].source / rows[728].valid_from
+0729:地域別最低賃金,厚労省 地域別最低賃金 R7,2025-10-12,rules_unified.json rows[729].source / rows[729].valid_from
+0730:地域別最低賃金,厚労省 地域別最低賃金 H14,2002-10-01,rules_unified.json rows[730].source / rows[730].valid_from
+0731:地域別最低賃金,厚労省 地域別最低賃金 H16,2004-10-01,rules_unified.json rows[731].source / rows[731].valid_from
+0732:地域別最低賃金,厚労省 地域別最低賃金 H17,2005-10-01,rules_unified.json rows[732].source / rows[732].valid_from
+0733:地域別最低賃金,厚労省 地域別最低賃金 H18,2006-10-01,rules_unified.json rows[733].source / rows[733].valid_from
+0734:地域別最低賃金,厚労省 地域別最低賃金 H19,2007-10-21,rules_unified.json rows[734].source / rows[734].valid_from
+0735:地域別最低賃金,厚労省 地域別最低賃金 H20,2008-10-19,rules_unified.json rows[735].source / rows[735].valid_from
+0736:地域別最低賃金,厚労省 地域別最低賃金 H21,2009-10-10,rules_unified.json rows[736].source / rows[736].valid_from
+0737:地域別最低賃金,厚労省 地域別最低賃金 H22,2010-10-30,rules_unified.json rows[737].source / rows[737].valid_from
+0738:地域別最低賃金,厚労省 地域別最低賃金 H23,2011-10-20,rules_unified.json rows[738].source / rows[738].valid_from
+0739:地域別最低賃金,厚労省 地域別最低賃金 H24,2012-10-06,rules_unified.json rows[739].source / rows[739].valid_from
+0740:地域別最低賃金,厚労省 地域別最低賃金 H25,2013-10-19,rules_unified.json rows[740].source / rows[740].valid_from
+0741:地域別最低賃金,厚労省 地域別最低賃金 H26,2014-10-05,rules_unified.json rows[741].source / rows[741].valid_from
+0742:地域別最低賃金,厚労省 地域別最低賃金 H27,2015-10-01,rules_unified.json rows[742].source / rows[742].valid_from
+0743:地域別最低賃金,厚労省 地域別最低賃金 H28,2016-10-01,rules_unified.json rows[743].source / rows[743].valid_from
+0744:地域別最低賃金,厚労省 地域別最低賃金 H29,2017-10-01,rules_unified.json rows[744].source / rows[744].valid_from
+0745:地域別最低賃金,厚労省 地域別最低賃金 H30,2018-10-01,rules_unified.json rows[745].source / rows[745].valid_from
+0746:地域別最低賃金,厚労省 地域別最低賃金 R1,2019-10-02,rules_unified.json rows[746].source / rows[746].valid_from
+0747:地域別最低賃金,厚労省 地域別最低賃金 R2,2020-10-07,rules_unified.json rows[747].source / rows[747].valid_from
+0748:地域別最低賃金,厚労省 地域別最低賃金 R3,2021-10-07,rules_unified.json rows[748].source / rows[748].valid_from
+0749:地域別最低賃金,厚労省 地域別最低賃金 R4,2022-10-08,rules_unified.json rows[749].source / rows[749].valid_from
+0750:地域別最低賃金,厚労省 地域別最低賃金 R5,2023-10-08,rules_unified.json rows[750].source / rows[750].valid_from
+0751:地域別最低賃金,厚労省 地域別最低賃金 R6,2024-10-05,rules_unified.json rows[751].source / rows[751].valid_from
+0752:地域別最低賃金,厚労省 地域別最低賃金 R7,2025-10-08,rules_unified.json rows[752].source / rows[752].valid_from
+0753:地域別最低賃金,厚労省 地域別最低賃金 H14,2002-10-01,rules_unified.json rows[753].source / rows[753].valid_from
+0754:地域別最低賃金,厚労省 地域別最低賃金 H16,2004-10-01,rules_unified.json rows[754].source / rows[754].valid_from
+0755:地域別最低賃金,厚労省 地域別最低賃金 H17,2005-10-01,rules_unified.json rows[755].source / rows[755].valid_from
+0756:地域別最低賃金,厚労省 地域別最低賃金 H18,2006-10-01,rules_unified.json rows[756].source / rows[756].valid_from
+0757:地域別最低賃金,厚労省 地域別最低賃金 H19,2007-10-19,rules_unified.json rows[757].source / rows[757].valid_from
+0758:地域別最低賃金,厚労省 地域別最低賃金 H20,2008-10-22,rules_unified.json rows[758].source / rows[758].valid_from
+0759:地域別最低賃金,厚労省 地域別最低賃金 H21,2009-10-01,rules_unified.json rows[759].source / rows[759].valid_from
+0760:地域別最低賃金,厚労省 地域別最低賃金 H22,2010-10-21,rules_unified.json rows[760].source / rows[760].valid_from
+0761:地域別最低賃金,厚労省 地域別最低賃金 H23,2011-10-01,rules_unified.json rows[761].source / rows[761].valid_from
+0762:地域別最低賃金,厚労省 地域別最低賃金 H24,2012-10-06,rules_unified.json rows[762].source / rows[762].valid_from
+0763:地域別最低賃金,厚労省 地域別最低賃金 H25,2013-10-13,rules_unified.json rows[763].source / rows[763].valid_from
+0764:地域別最低賃金,厚労省 地域別最低賃金 H26,2014-10-04,rules_unified.json rows[764].source / rows[764].valid_from
+0765:地域別最低賃金,厚労省 地域別最低賃金 H27,2015-10-01,rules_unified.json rows[765].source / rows[765].valid_from
+0766:地域別最低賃金,厚労省 地域別最低賃金 H28,2016-10-01,rules_unified.json rows[766].source / rows[766].valid_from
+0767:地域別最低賃金,厚労省 地域別最低賃金 H29,2017-10-01,rules_unified.json rows[767].source / rows[767].valid_from
+0768:地域別最低賃金,厚労省 地域別最低賃金 H30,2018-10-01,rules_unified.json rows[768].source / rows[768].valid_from
+0769:地域別最低賃金,厚労省 地域別最低賃金 R1,2019-10-04,rules_unified.json rows[769].source / rows[769].valid_from
+0770:地域別最低賃金,厚労省 地域別最低賃金 R2,2020-10-02,rules_unified.json rows[770].source / rows[770].valid_from
+0771:地域別最低賃金,厚労省 地域別最低賃金 R3,2021-10-01,rules_unified.json rows[771].source / rows[771].valid_from
+0772:地域別最低賃金,厚労省 地域別最低賃金 R4,2022-10-02,rules_unified.json rows[772].source / rows[772].valid_from
+0773:地域別最低賃金,厚労省 地域別最低賃金 R5,2023-10-01,rules_unified.json rows[773].source / rows[773].valid_from
+0774:地域別最低賃金,厚労省 地域別最低賃金 R6,2024-10-05,rules_unified.json rows[774].source / rows[774].valid_from
+0775:地域別最低賃金,厚労省 地域別最低賃金 R7,2025-10-08,rules_unified.json rows[775].source / rows[775].valid_from
+0776:地域別最低賃金,厚労省 地域別最低賃金 H14,2002-10-01,rules_unified.json rows[776].source / rows[776].valid_from
+0777:地域別最低賃金,厚労省 地域別最低賃金 H16,2004-10-01,rules_unified.json rows[777].source / rows[777].valid_from
+0778:地域別最低賃金,厚労省 地域別最低賃金 H17,2005-10-01,rules_unified.json rows[778].source / rows[778].valid_from
+0779:地域別最低賃金,厚労省 地域別最低賃金 H18,2006-10-01,rules_unified.json rows[779].source / rows[779].valid_from
+0780:地域別最低賃金,厚労省 地域別最低賃金 H19,2007-10-28,rules_unified.json rows[780].source / rows[780].valid_from
+0781:地域別最低賃金,厚労省 地域別最低賃金 H20,2008-10-25,rules_unified.json rows[781].source / rows[781].valid_from
+0782:地域別最低賃金,厚労省 地域別最低賃金 H21,2009-10-01,rules_unified.json rows[782].source / rows[782].valid_from
+0783:地域別最低賃金,厚労省 地域別最低賃金 H22,2010-10-17,rules_unified.json rows[783].source / rows[783].valid_from
+0784:地域別最低賃金,厚労省 地域別最低賃金 H23,2011-10-20,rules_unified.json rows[784].source / rows[784].valid_from
+0785:地域別最低賃金,厚労省 地域別最低賃金 H24,2012-10-01,rules_unified.json rows[785].source / rows[785].valid_from
+0786:地域別最低賃金,厚労省 地域別最低賃金 H25,2013-10-18,rules_unified.json rows[786].source / rows[786].valid_from
+0787:地域別最低賃金,厚労省 地域別最低賃金 H26,2014-10-01,rules_unified.json rows[787].source / rows[787].valid_from
+0788:地域別最低賃金,厚労省 地域別最低賃金 H27,2015-10-01,rules_unified.json rows[788].source / rows[788].valid_from
+0789:地域別最低賃金,厚労省 地域別最低賃金 H28,2016-10-01,rules_unified.json rows[789].source / rows[789].valid_from
+0790:地域別最低賃金,厚労省 地域別最低賃金 H29,2017-10-14,rules_unified.json rows[790].source / rows[790].valid_from
+0791:地域別最低賃金,厚労省 地域別最低賃金 H30,2018-10-03,rules_unified.json rows[791].source / rows[791].valid_from
+0792:地域別最低賃金,厚労省 地域別最低賃金 R1,2019-10-01,rules_unified.json rows[792].source / rows[792].valid_from
+0793:地域別最低賃金,厚労省 地域別最低賃金 R2,2020-10-09,rules_unified.json rows[793].source / rows[793].valid_from
+0794:地域別最低賃金,厚労省 地域別最低賃金 R3,2021-10-01,rules_unified.json rows[794].source / rows[794].valid_from
+0795:地域別最低賃金,厚労省 地域別最低賃金 R4,2022-10-20,rules_unified.json rows[795].source / rows[795].valid_from
+0796:地域別最低賃金,厚労省 地域別最低賃金 R5,2023-10-01,rules_unified.json rows[796].source / rows[796].valid_from
+0797:地域別最低賃金,厚労省 地域別最低賃金 R6,2024-10-01,rules_unified.json rows[797].source / rows[797].valid_from
+0798:地域別最低賃金,厚労省 地域別最低賃金 R7,2025-12-01,rules_unified.json rows[798].source / rows[798].valid_from
+0799:地域別最低賃金,厚労省 地域別最低賃金 H14,2002-10-01,rules_unified.json rows[799].source / rows[799].valid_from
+0800:地域別最低賃金,厚労省 地域別最低賃金 H16,2004-10-01,rules_unified.json rows[800].source / rows[800].valid_from
+0801:地域別最低賃金,厚労省 地域別最低賃金 H17,2005-10-01,rules_unified.json rows[801].source / rows[801].valid_from
+0802:地域別最低賃金,厚労省 地域別最低賃金 H18,2006-10-01,rules_unified.json rows[802].source / rows[802].valid_from
+0803:地域別最低賃金,厚労省 地域別最低賃金 H19,2007-10-21,rules_unified.json rows[803].source / rows[803].valid_from
+0804:地域別最低賃金,厚労省 地域別最低賃金 H20,2008-10-16,rules_unified.json rows[804].source / rows[804].valid_from
+0805:地域別最低賃金,厚労省 地域別最低賃金 H21,2009-10-01,rules_unified.json rows[805].source / rows[805].valid_from
+0806:地域別最低賃金,厚労省 地域別最低賃金 H22,2010-10-29,rules_unified.json rows[806].source / rows[806].valid_from
+0807:地域別最低賃金,厚労省 地域別最低賃金 H23,2011-10-01,rules_unified.json rows[807].source / rows[807].valid_from
+0808:地域別最低賃金,厚労省 地域別最低賃金 H24,2012-10-01,rules_unified.json rows[808].source / rows[808].valid_from
+0809:地域別最低賃金,厚労省 地域別最低賃金 H25,2013-10-19,rules_unified.json rows[809].source / rows[809].valid_from
+0810:地域別最低賃金,厚労省 地域別最低賃金 H26,2014-10-01,rules_unified.json rows[810].source / rows[810].valid_from
+0811:地域別最低賃金,厚労省 地域別最低賃金 H27,2015-10-01,rules_unified.json rows[811].source / rows[811].valid_from
+0812:地域別最低賃金,厚労省 地域別最低賃金 H28,2016-10-01,rules_unified.json rows[812].source / rows[812].valid_from
+0813:地域別最低賃金,厚労省 地域別最低賃金 H29,2017-10-01,rules_unified.json rows[813].source / rows[813].valid_from
+0814:地域別最低賃金,厚労省 地域別最低賃金 H30,2018-10-01,rules_unified.json rows[814].source / rows[814].valid_from
+0815:地域別最低賃金,厚労省 地域別最低賃金 R1,2019-10-04,rules_unified.json rows[815].source / rows[815].valid_from
+0816:地域別最低賃金,厚労省 地域別最低賃金 R2,2020-10-01,rules_unified.json rows[816].source / rows[816].valid_from
+0817:地域別最低賃金,厚労省 地域別最低賃金 R3,2021-10-01,rules_unified.json rows[817].source / rows[817].valid_from
+0818:地域別最低賃金,厚労省 地域別最低賃金 R4,2022-10-01,rules_unified.json rows[818].source / rows[818].valid_from
+0819:地域別最低賃金,厚労省 地域別最低賃金 R5,2023-10-01,rules_unified.json rows[819].source / rows[819].valid_from
+0820:地域別最低賃金,厚労省 地域別最低賃金 R6,2024-10-01,rules_unified.json rows[820].source / rows[820].valid_from
+0821:地域別最低賃金,厚労省 地域別最低賃金 R7,2025-10-03,rules_unified.json rows[821].source / rows[821].valid_from
+0822:地域別最低賃金,厚労省 地域別最低賃金 H14,2002-10-01,rules_unified.json rows[822].source / rows[822].valid_from
+0823:地域別最低賃金,厚労省 地域別最低賃金 H16,2004-10-01,rules_unified.json rows[823].source / rows[823].valid_from
+0824:地域別最低賃金,厚労省 地域別最低賃金 H17,2005-10-01,rules_unified.json rows[824].source / rows[824].valid_from
+0825:地域別最低賃金,厚労省 地域別最低賃金 H18,2006-10-01,rules_unified.json rows[825].source / rows[825].valid_from
+0826:地域別最低賃金,厚労省 地域別最低賃金 H19,2007-10-19,rules_unified.json rows[826].source / rows[826].valid_from
+0827:地域別最低賃金,厚労省 地域別最低賃金 H20,2008-10-19,rules_unified.json rows[827].source / rows[827].valid_from
+0828:地域別最低賃金,厚労省 地域別最低賃金 H21,2009-10-19,rules_unified.json rows[828].source / rows[828].valid_from
+0829:地域別最低賃金,厚労省 地域別最低賃金 H22,2010-10-17,rules_unified.json rows[829].source / rows[829].valid_from
+0830:地域別最低賃金,厚労省 地域別最低賃金 H23,2011-10-01,rules_unified.json rows[830].source / rows[830].valid_from
+0831:地域別最低賃金,厚労省 地域別最低賃金 H24,2012-10-01,rules_unified.json rows[831].source / rows[831].valid_from
+0832:地域別最低賃金,厚労省 地域別最低賃金 H25,2013-10-19,rules_unified.json rows[832].source / rows[832].valid_from
+0833:地域別最低賃金,厚労省 地域別最低賃金 H26,2014-10-01,rules_unified.json rows[833].source / rows[833].valid_from
+0834:地域別最低賃金,厚労省 地域別最低賃金 H27,2015-10-01,rules_unified.json rows[834].source / rows[834].valid_from
+0835:地域別最低賃金,厚労省 地域別最低賃金 H28,2016-10-01,rules_unified.json rows[835].source / rows[835].valid_from
+0836:地域別最低賃金,厚労省 地域別最低賃金 H29,2017-10-01,rules_unified.json rows[836].source / rows[836].valid_from
+0837:地域別最低賃金,厚労省 地域別最低賃金 H30,2018-10-01,rules_unified.json rows[837].source / rows[837].valid_from
+0838:地域別最低賃金,厚労省 地域別最低賃金 R1,2019-10-01,rules_unified.json rows[838].source / rows[838].valid_from
+0839:地域別最低賃金,厚労省 地域別最低賃金 R2,2020-10-01,rules_unified.json rows[839].source / rows[839].valid_from
+0840:地域別最低賃金,厚労省 地域別最低賃金 R3,2021-10-01,rules_unified.json rows[840].source / rows[840].valid_from
+0841:地域別最低賃金,厚労省 地域別最低賃金 R4,2022-10-01,rules_unified.json rows[841].source / rows[841].valid_from
+0842:地域別最低賃金,厚労省 地域別最低賃金 R5,2023-10-01,rules_unified.json rows[842].source / rows[842].valid_from
+0843:地域別最低賃金,厚労省 地域別最低賃金 R6,2024-10-01,rules_unified.json rows[843].source / rows[843].valid_from
+0844:地域別最低賃金,厚労省 地域別最低賃金 R7,2025-10-18,rules_unified.json rows[844].source / rows[844].valid_from
+0845:地域別最低賃金,厚労省 地域別最低賃金 H14,2002-10-01,rules_unified.json rows[845].source / rows[845].valid_from
+0846:地域別最低賃金,厚労省 地域別最低賃金 H16,2004-10-01,rules_unified.json rows[846].source / rows[846].valid_from
+0847:地域別最低賃金,厚労省 地域別最低賃金 H17,2005-10-01,rules_unified.json rows[847].source / rows[847].valid_from
+0848:地域別最低賃金,厚労省 地域別最低賃金 H18,2006-10-01,rules_unified.json rows[848].source / rows[848].valid_from
+0849:地域別最低賃金,厚労省 地域別最低賃金 H19,2007-10-26,rules_unified.json rows[849].source / rows[849].valid_from
+0850:地域別最低賃金,厚労省 地域別最低賃金 H20,2008-10-26,rules_unified.json rows[850].source / rows[850].valid_from
+0851:地域別最低賃金,厚労省 地域別最低賃金 H21,2009-10-26,rules_unified.json rows[851].source / rows[851].valid_from
+0852:地域別最低賃金,厚労省 地域別最低賃金 H22,2010-10-14,rules_unified.json rows[852].source / rows[852].valid_from
+0853:地域別最低賃金,厚労省 地域別最低賃金 H23,2011-10-14,rules_unified.json rows[853].source / rows[853].valid_from
+0854:地域別最低賃金,厚労省 地域別最低賃金 H24,2012-10-12,rules_unified.json rows[854].source / rows[854].valid_from
+0855:地域別最低賃金,厚労省 地域別最低賃金 H25,2013-10-12,rules_unified.json rows[855].source / rows[855].valid_from
+0856:地域別最低賃金,厚労省 地域別最低賃金 H26,2014-10-05,rules_unified.json rows[856].source / rows[856].valid_from
+0857:地域別最低賃金,厚労省 地域別最低賃金 H27,2015-10-03,rules_unified.json rows[857].source / rows[857].valid_from
+0858:地域別最低賃金,厚労省 地域別最低賃金 H28,2016-10-05,rules_unified.json rows[858].source / rows[858].valid_from
+0859:地域別最低賃金,厚労省 地域別最低賃金 H29,2017-10-04,rules_unified.json rows[859].source / rows[859].valid_from
+0860:地域別最低賃金,厚労省 地域別最低賃金 H30,2018-10-03,rules_unified.json rows[860].source / rows[860].valid_from
+0861:地域別最低賃金,厚労省 地域別最低賃金 R1,2019-10-04,rules_unified.json rows[861].source / rows[861].valid_from
+0862:地域別最低賃金,厚労省 地域別最低賃金 R3,2021-10-02,rules_unified.json rows[862].source / rows[862].valid_from
+0863:地域別最低賃金,厚労省 地域別最低賃金 R4,2022-10-05,rules_unified.json rows[863].source / rows[863].valid_from
+0864:地域別最低賃金,厚労省 地域別最低賃金 R5,2023-10-01,rules_unified.json rows[864].source / rows[864].valid_from
+0865:地域別最低賃金,厚労省 地域別最低賃金 R6,2024-10-01,rules_unified.json rows[865].source / rows[865].valid_from
+0866:地域別最低賃金,厚労省 地域別最低賃金 R7,2025-11-01,rules_unified.json rows[866].source / rows[866].valid_from
+0867:地域別最低賃金,厚労省 地域別最低賃金 H14,2002-10-01,rules_unified.json rows[867].source / rows[867].valid_from
+0868:地域別最低賃金,厚労省 地域別最低賃金 H16,2004-10-01,rules_unified.json rows[868].source / rows[868].valid_from
+0869:地域別最低賃金,厚労省 地域別最低賃金 H17,2005-10-01,rules_unified.json rows[869].source / rows[869].valid_from
+0870:地域別最低賃金,厚労省 地域別最低賃金 H18,2006-10-01,rules_unified.json rows[870].source / rows[870].valid_from
+0871:地域別最低賃金,厚労省 地域別最低賃金 H19,2007-10-25,rules_unified.json rows[871].source / rows[871].valid_from
+0872:地域別最低賃金,厚労省 地域別最低賃金 H20,2008-10-24,rules_unified.json rows[872].source / rows[872].valid_from
+0873:地域別最低賃金,厚労省 地域別最低賃金 H21,2009-10-11,rules_unified.json rows[873].source / rows[873].valid_from
+0874:地域別最低賃金,厚労省 地域別最低賃金 H22,2010-10-24,rules_unified.json rows[874].source / rows[874].valid_from
+0875:地域別最低賃金,厚労省 地域別最低賃金 H23,2011-10-07,rules_unified.json rows[875].source / rows[875].valid_from
+0876:地域別最低賃金,厚労省 地域別最低賃金 H24,2012-10-01,rules_unified.json rows[876].source / rows[876].valid_from
+0877:地域別最低賃金,厚労省 地域別最低賃金 H25,2013-10-26,rules_unified.json rows[877].source / rows[877].valid_from
+0878:地域別最低賃金,厚労省 地域別最低賃金 H26,2014-10-01,rules_unified.json rows[878].source / rows[878].valid_from
+0879:地域別最低賃金,厚労省 地域別最低賃金 H27,2015-10-01,rules_unified.json rows[879].source / rows[879].valid_from
+0880:地域別最低賃金,厚労省 地域別最低賃金 H28,2016-10-01,rules_unified.json rows[880].source / rows[880].valid_from
+0881:地域別最低賃金,厚労省 地域別最低賃金 H29,2017-10-01,rules_unified.json rows[881].source / rows[881].valid_from
+0882:地域別最低賃金,厚労省 地域別最低賃金 H30,2018-10-01,rules_unified.json rows[882].source / rows[882].valid_from
+0883:地域別最低賃金,厚労省 地域別最低賃金 R1,2019-10-01,rules_unified.json rows[883].source / rows[883].valid_from
+0884:地域別最低賃金,厚労省 地域別最低賃金 R2,2020-10-01,rules_unified.json rows[884].source / rows[884].valid_from
+0885:地域別最低賃金,厚労省 地域別最低賃金 R3,2021-10-01,rules_unified.json rows[885].source / rows[885].valid_from
+0886:地域別最低賃金,厚労省 地域別最低賃金 R4,2022-10-01,rules_unified.json rows[886].source / rows[886].valid_from
+0887:地域別最低賃金,厚労省 地域別最低賃金 R5,2023-10-01,rules_unified.json rows[887].source / rows[887].valid_from
+0888:地域別最低賃金,厚労省 地域別最低賃金 R6,2024-10-01,rules_unified.json rows[888].source / rows[888].valid_from
+0889:地域別最低賃金,厚労省 地域別最低賃金 R7,2025-10-18,rules_unified.json rows[889].source / rows[889].valid_from
+0890:地域別最低賃金,厚労省 地域別最低賃金 H14,2002-10-01,rules_unified.json rows[890].source / rows[890].valid_from
+0891:地域別最低賃金,厚労省 地域別最低賃金 H16,2004-10-01,rules_unified.json rows[891].source / rows[891].valid_from
+0892:地域別最低賃金,厚労省 地域別最低賃金 H17,2005-10-01,rules_unified.json rows[892].source / rows[892].valid_from
+0893:地域別最低賃金,厚労省 地域別最低賃金 H18,2006-10-01,rules_unified.json rows[893].source / rows[893].valid_from
+0894:地域別最低賃金,厚労省 地域別最低賃金 H19,2007-10-27,rules_unified.json rows[894].source / rows[894].valid_from
+0895:地域別最低賃金,厚労省 地域別最低賃金 H20,2008-10-26,rules_unified.json rows[895].source / rows[895].valid_from
+0896:地域別最低賃金,厚労省 地域別最低賃金 H21,2009-10-01,rules_unified.json rows[896].source / rows[896].valid_from
+0897:地域別最低賃金,厚労省 地域別最低賃金 H22,2010-10-22,rules_unified.json rows[897].source / rows[897].valid_from
+0898:地域別最低賃金,厚労省 地域別最低賃金 H23,2011-10-01,rules_unified.json rows[898].source / rows[898].valid_from
+0899:地域別最低賃金,厚労省 地域別最低賃金 H24,2012-09-30,rules_unified.json rows[899].source / rows[899].valid_from
+0900:地域別最低賃金,厚労省 地域別最低賃金 H25,2013-10-19,rules_unified.json rows[900].source / rows[900].valid_from
+0901:地域別最低賃金,厚労省 地域別最低賃金 H26,2014-10-01,rules_unified.json rows[901].source / rows[901].valid_from
+0902:地域別最低賃金,厚労省 地域別最低賃金 H27,2015-10-01,rules_unified.json rows[902].source / rows[902].valid_from
+0903:地域別最低賃金,厚労省 地域別最低賃金 H28,2016-10-01,rules_unified.json rows[903].source / rows[903].valid_from
+0904:地域別最低賃金,厚労省 地域別最低賃金 H29,2017-10-01,rules_unified.json rows[904].source / rows[904].valid_from
+0905:地域別最低賃金,厚労省 地域別最低賃金 H30,2018-10-01,rules_unified.json rows[905].source / rows[905].valid_from
+0906:地域別最低賃金,厚労省 地域別最低賃金 R1,2019-10-01,rules_unified.json rows[906].source / rows[906].valid_from
+0907:地域別最低賃金,厚労省 地域別最低賃金 R2,2020-10-01,rules_unified.json rows[907].source / rows[907].valid_from
+0908:地域別最低賃金,厚労省 地域別最低賃金 R3,2021-10-01,rules_unified.json rows[908].source / rows[908].valid_from
+0909:地域別最低賃金,厚労省 地域別最低賃金 R4,2022-10-01,rules_unified.json rows[909].source / rows[909].valid_from
+0910:地域別最低賃金,厚労省 地域別最低賃金 R5,2023-10-01,rules_unified.json rows[910].source / rows[910].valid_from
+0911:地域別最低賃金,厚労省 地域別最低賃金 R6,2024-10-01,rules_unified.json rows[911].source / rows[911].valid_from
+0912:地域別最低賃金,厚労省 地域別最低賃金 R7,2025-11-21,rules_unified.json rows[912].source / rows[912].valid_from
+0913:地域別最低賃金,厚労省 地域別最低賃金 H14,2002-09-29,rules_unified.json rows[913].source / rows[913].valid_from
+0914:地域別最低賃金,厚労省 地域別最低賃金 H16,2004-10-01,rules_unified.json rows[914].source / rows[914].valid_from
+0915:地域別最低賃金,厚労省 地域別最低賃金 H17,2005-10-01,rules_unified.json rows[915].source / rows[915].valid_from
+0916:地域別最低賃金,厚労省 地域別最低賃金 H18,2006-10-01,rules_unified.json rows[916].source / rows[916].valid_from
+0917:地域別最低賃金,厚労省 地域別最低賃金 H19,2007-10-25,rules_unified.json rows[917].source / rows[917].valid_from
+0918:地域別最低賃金,厚労省 地域別最低賃金 H20,2008-10-18,rules_unified.json rows[918].source / rows[918].valid_from
+0919:地域別最低賃金,厚労省 地域別最低賃金 H21,2009-10-01,rules_unified.json rows[919].source / rows[919].valid_from
+0920:地域別最低賃金,厚労省 地域別最低賃金 H22,2010-10-21,rules_unified.json rows[920].source / rows[920].valid_from
+0921:地域別最低賃金,厚労省 地域別最低賃金 H23,2011-10-20,rules_unified.json rows[921].source / rows[921].valid_from
+0922:地域別最低賃金,厚労省 地域別最低賃金 H24,2012-10-06,rules_unified.json rows[922].source / rows[922].valid_from
+0923:地域別最低賃金,厚労省 地域別最低賃金 H25,2013-10-25,rules_unified.json rows[923].source / rows[923].valid_from
+0924:地域別最低賃金,厚労省 地域別最低賃金 H26,2014-10-09,rules_unified.json rows[924].source / rows[924].valid_from
+0925:地域別最低賃金,厚労省 地域別最低賃金 H27,2015-10-08,rules_unified.json rows[925].source / rows[925].valid_from
+0926:地域別最低賃金,厚労省 地域別最低賃金 H28,2016-10-06,rules_unified.json rows[926].source / rows[926].valid_from
+0927:地域別最低賃金,厚労省 地域別最低賃金 H29,2017-10-05,rules_unified.json rows[927].source / rows[927].valid_from
+0928:地域別最低賃金,厚労省 地域別最低賃金 H30,2018-10-01,rules_unified.json rows[928].source / rows[928].valid_from
+0929:地域別最低賃金,厚労省 地域別最低賃金 R1,2019-10-03,rules_unified.json rows[929].source / rows[929].valid_from
+0930:地域別最低賃金,厚労省 地域別最低賃金 R2,2020-10-01,rules_unified.json rows[930].source / rows[930].valid_from
+0931:地域別最低賃金,厚労省 地域別最低賃金 R3,2021-10-01,rules_unified.json rows[931].source / rows[931].valid_from
+0932:地域別最低賃金,厚労省 地域別最低賃金 R4,2022-10-06,rules_unified.json rows[932].source / rows[932].valid_from
+0933:地域別最低賃金,厚労省 地域別最低賃金 R5,2023-10-01,rules_unified.json rows[933].source / rows[933].valid_from
+0934:地域別最低賃金,厚労省 地域別最低賃金 R6,2024-10-01,rules_unified.json rows[934].source / rows[934].valid_from
+0935:地域別最低賃金,厚労省 地域別最低賃金 R7,2025-10-05,rules_unified.json rows[935].source / rows[935].valid_from
+0936:地域別最低賃金,厚労省 地域別最低賃金 H14,2002-10-01,rules_unified.json rows[936].source / rows[936].valid_from
+0937:地域別最低賃金,厚労省 地域別最低賃金 H16,2004-10-01,rules_unified.json rows[937].source / rows[937].valid_from
+0938:地域別最低賃金,厚労省 地域別最低賃金 H17,2005-10-01,rules_unified.json rows[938].source / rows[938].valid_from
+0939:地域別最低賃金,厚労省 地域別最低賃金 H18,2006-10-01,rules_unified.json rows[939].source / rows[939].valid_from
+0940:地域別最低賃金,厚労省 地域別最低賃金 H19,2007-10-25,rules_unified.json rows[940].source / rows[940].valid_from
+0941:地域別最低賃金,厚労省 地域別最低賃金 H20,2008-10-25,rules_unified.json rows[941].source / rows[941].valid_from
+0942:地域別最低賃金,厚労省 地域別最低賃金 H21,2009-10-17,rules_unified.json rows[942].source / rows[942].valid_from
+0943:地域別最低賃金,厚労省 地域別最低賃金 H22,2010-10-17,rules_unified.json rows[943].source / rows[943].valid_from
+0944:地域別最低賃金,厚労省 地域別最低賃金 H23,2011-10-16,rules_unified.json rows[944].source / rows[944].valid_from
+0945:地域別最低賃金,厚労省 地域別最低賃金 H24,2012-10-14,rules_unified.json rows[945].source / rows[945].valid_from
+0946:地域別最低賃金,厚労省 地域別最低賃金 H25,2013-10-24,rules_unified.json rows[946].source / rows[946].valid_from
+0947:地域別最低賃金,厚労省 地域別最低賃金 H26,2014-10-22,rules_unified.json rows[947].source / rows[947].valid_from
+0948:地域別最低賃金,厚労省 地域別最低賃金 H27,2015-10-07,rules_unified.json rows[948].source / rows[948].valid_from
+0949:地域別最低賃金,厚労省 地域別最低賃金 H28,2016-10-02,rules_unified.json rows[949].source / rows[949].valid_from
+0950:地域別最低賃金,厚労省 地域別最低賃金 H29,2017-10-01,rules_unified.json rows[950].source / rows[950].valid_from
+0951:地域別最低賃金,厚労省 地域別最低賃金 H30,2018-10-01,rules_unified.json rows[951].source / rows[951].valid_from
+0952:地域別最低賃金,厚労省 地域別最低賃金 R1,2019-10-01,rules_unified.json rows[952].source / rows[952].valid_from
+0953:地域別最低賃金,厚労省 地域別最低賃金 R3,2021-10-01,rules_unified.json rows[953].source / rows[953].valid_from
+0954:地域別最低賃金,厚労省 地域別最低賃金 R4,2022-10-09,rules_unified.json rows[954].source / rows[954].valid_from
+0955:地域別最低賃金,厚労省 地域別最低賃金 R5,2023-10-06,rules_unified.json rows[955].source / rows[955].valid_from
+0956:地域別最低賃金,厚労省 地域別最低賃金 R6,2024-10-01,rules_unified.json rows[956].source / rows[956].valid_from
+0957:地域別最低賃金,厚労省 地域別最低賃金 R7,2025-11-21,rules_unified.json rows[957].source / rows[957].valid_from
+0958:地域別最低賃金,厚労省 地域別最低賃金 H14,2002-09-30,rules_unified.json rows[958].source / rows[958].valid_from
+0959:地域別最低賃金,厚労省 地域別最低賃金 H16,2004-09-30,rules_unified.json rows[959].source / rows[959].valid_from
+0960:地域別最低賃金,厚労省 地域別最低賃金 H17,2005-10-01,rules_unified.json rows[960].source / rows[960].valid_from
+0961:地域別最低賃金,厚労省 地域別最低賃金 H18,2006-09-30,rules_unified.json rows[961].source / rows[961].valid_from
+0962:地域別最低賃金,厚労省 地域別最低賃金 H19,2007-10-20,rules_unified.json rows[962].source / rows[962].valid_from
+0963:地域別最低賃金,厚労省 地域別最低賃金 H20,2008-10-18,rules_unified.json rows[963].source / rows[963].valid_from
+0964:地域別最低賃金,厚労省 地域別最低賃金 H21,2009-09-30,rules_unified.json rows[964].source / rows[964].valid_from
+0965:地域別最低賃金,厚労省 地域別最低賃金 H22,2010-10-15,rules_unified.json rows[965].source / rows[965].valid_from
+0966:地域別最低賃金,厚労省 地域別最低賃金 H23,2011-09-30,rules_unified.json rows[966].source / rows[966].valid_from
+0967:地域別最低賃金,厚労省 地域別最低賃金 H24,2012-09-30,rules_unified.json rows[967].source / rows[967].valid_from
+0968:地域別最低賃金,厚労省 地域別最低賃金 H25,2013-10-18,rules_unified.json rows[968].source / rows[968].valid_from
+0969:地域別最低賃金,厚労省 地域別最低賃金 H26,2014-10-05,rules_unified.json rows[969].source / rows[969].valid_from
+0970:地域別最低賃金,厚労省 地域別最低賃金 H27,2015-10-01,rules_unified.json rows[970].source / rows[970].valid_from
+0971:地域別最低賃金,厚労省 地域別最低賃金 H28,2016-10-01,rules_unified.json rows[971].source / rows[971].valid_from
+0972:地域別最低賃金,厚労省 地域別最低賃金 H29,2017-09-30,rules_unified.json rows[972].source / rows[972].valid_from
+0973:地域別最低賃金,厚労省 地域別最低賃金 H30,2018-10-01,rules_unified.json rows[973].source / rows[973].valid_from
+0974:地域別最低賃金,厚労省 地域別最低賃金 R1,2019-10-01,rules_unified.json rows[974].source / rows[974].valid_from
+0975:地域別最低賃金,厚労省 地域別最低賃金 R3,2021-10-01,rules_unified.json rows[975].source / rows[975].valid_from
+0976:地域別最低賃金,厚労省 地域別最低賃金 R4,2022-10-01,rules_unified.json rows[976].source / rows[976].valid_from
+0977:地域別最低賃金,厚労省 地域別最低賃金 R5,2023-10-01,rules_unified.json rows[977].source / rows[977].valid_from
+0978:地域別最低賃金,厚労省 地域別最低賃金 R6,2024-10-01,rules_unified.json rows[978].source / rows[978].valid_from
+0979:地域別最低賃金,厚労省 地域別最低賃金 R7,2025-10-16,rules_unified.json rows[979].source / rows[979].valid_from
+0980:地域別最低賃金,厚労省 地域別最低賃金 H14,2002-09-30,rules_unified.json rows[980].source / rows[980].valid_from
+0981:地域別最低賃金,厚労省 地域別最低賃金 H16,2004-09-30,rules_unified.json rows[981].source / rows[981].valid_from
+0982:地域別最低賃金,厚労省 地域別最低賃金 H17,2005-09-30,rules_unified.json rows[982].source / rows[982].valid_from
+0983:地域別最低賃金,厚労省 地域別最低賃金 H18,2006-09-30,rules_unified.json rows[983].source / rows[983].valid_from
+0984:地域別最低賃金,厚労省 地域別最低賃金 H19,2007-10-31,rules_unified.json rows[984].source / rows[984].valid_from
+0985:地域別最低賃金,厚労省 地域別最低賃金 H20,2008-10-22,rules_unified.json rows[985].source / rows[985].valid_from
+0986:地域別最低賃金,厚労省 地域別最低賃金 H21,2009-10-08,rules_unified.json rows[986].source / rows[986].valid_from
+0987:地域別最低賃金,厚労省 地域別最低賃金 H22,2010-10-17,rules_unified.json rows[987].source / rows[987].valid_from
+0988:地域別最低賃金,厚労省 地域別最低賃金 H23,2011-10-01,rules_unified.json rows[988].source / rows[988].valid_from
+0989:地域別最低賃金,厚労省 地域別最低賃金 H24,2012-10-01,rules_unified.json rows[989].source / rows[989].valid_from
+0990:地域別最低賃金,厚労省 地域別最低賃金 H25,2013-10-19,rules_unified.json rows[990].source / rows[990].valid_from
+0991:地域別最低賃金,厚労省 地域別最低賃金 H26,2014-10-01,rules_unified.json rows[991].source / rows[991].valid_from
+0992:地域別最低賃金,厚労省 地域別最低賃金 H27,2015-10-01,rules_unified.json rows[992].source / rows[992].valid_from
+0993:地域別最低賃金,厚労省 地域別最低賃金 H28,2016-10-01,rules_unified.json rows[993].source / rows[993].valid_from
+0994:地域別最低賃金,厚労省 地域別最低賃金 H29,2017-10-01,rules_unified.json rows[994].source / rows[994].valid_from
+0995:地域別最低賃金,厚労省 地域別最低賃金 H30,2018-10-01,rules_unified.json rows[995].source / rows[995].valid_from
+0996:地域別最低賃金,厚労省 地域別最低賃金 R1,2019-10-01,rules_unified.json rows[996].source / rows[996].valid_from
+0997:地域別最低賃金,厚労省 地域別最低賃金 R2,2020-10-01,rules_unified.json rows[997].source / rows[997].valid_from
+0998:地域別最低賃金,厚労省 地域別最低賃金 R3,2021-10-01,rules_unified.json rows[998].source / rows[998].valid_from
+0999:地域別最低賃金,厚労省 地域別最低賃金 R4,2022-10-01,rules_unified.json rows[999].source / rows[999].valid_from
+1000:地域別最低賃金,厚労省 地域別最低賃金 R5,2023-10-01,rules_unified.json rows[1000].source / rows[1000].valid_from
+1001:地域別最低賃金,厚労省 地域別最低賃金 R6,2024-10-01,rules_unified.json rows[1001].source / rows[1001].valid_from
+1002:地域別最低賃金,厚労省 地域別最低賃金 R7,2025-10-04,rules_unified.json rows[1002].source / rows[1002].valid_from
+1003:地域別最低賃金,厚労省 地域別最低賃金 H14,2002-10-01,rules_unified.json rows[1003].source / rows[1003].valid_from
+1004:地域別最低賃金,厚労省 地域別最低賃金 H16,2004-10-01,rules_unified.json rows[1004].source / rows[1004].valid_from
+1005:地域別最低賃金,厚労省 地域別最低賃金 H17,2005-10-01,rules_unified.json rows[1005].source / rows[1005].valid_from
+1006:地域別最低賃金,厚労省 地域別最低賃金 H18,2006-10-01,rules_unified.json rows[1006].source / rows[1006].valid_from
+1007:地域別最低賃金,厚労省 地域別最低賃金 H19,2007-10-25,rules_unified.json rows[1007].source / rows[1007].valid_from
+1008:地域別最低賃金,厚労省 地域別最低賃金 H20,2008-10-25,rules_unified.json rows[1008].source / rows[1008].valid_from
+1009:地域別最低賃金,厚労省 地域別最低賃金 H21,2009-10-17,rules_unified.json rows[1009].source / rows[1009].valid_from
+1010:地域別最低賃金,厚労省 地域別最低賃金 H22,2010-10-24,rules_unified.json rows[1010].source / rows[1010].valid_from
+1011:地域別最低賃金,厚労省 地域別最低賃金 H23,2011-10-07,rules_unified.json rows[1011].source / rows[1011].valid_from
+1012:地域別最低賃金,厚労省 地域別最低賃金 H24,2012-10-06,rules_unified.json rows[1012].source / rows[1012].valid_from
+1013:地域別最低賃金,厚労省 地域別最低賃金 H25,2013-10-20,rules_unified.json rows[1013].source / rows[1013].valid_from
+1014:地域別最低賃金,厚労省 地域別最低賃金 H26,2014-10-03,rules_unified.json rows[1014].source / rows[1014].valid_from
+1015:地域別最低賃金,厚労省 地域別最低賃金 H27,2015-10-07,rules_unified.json rows[1015].source / rows[1015].valid_from
+1016:地域別最低賃金,厚労省 地域別最低賃金 H28,2016-10-06,rules_unified.json rows[1016].source / rows[1016].valid_from
+1017:地域別最低賃金,厚労省 地域別最低賃金 H29,2017-10-01,rules_unified.json rows[1017].source / rows[1017].valid_from
+1018:地域別最低賃金,厚労省 地域別最低賃金 H30,2018-10-04,rules_unified.json rows[1018].source / rows[1018].valid_from
+1019:地域別最低賃金,厚労省 地域別最低賃金 R1,2019-10-05,rules_unified.json rows[1019].source / rows[1019].valid_from
+1020:地域別最低賃金,厚労省 地域別最低賃金 R2,2020-10-01,rules_unified.json rows[1020].source / rows[1020].valid_from
+1021:地域別最低賃金,厚労省 地域別最低賃金 R3,2021-10-01,rules_unified.json rows[1021].source / rows[1021].valid_from
+1022:地域別最低賃金,厚労省 地域別最低賃金 R4,2022-10-01,rules_unified.json rows[1022].source / rows[1022].valid_from
+1023:地域別最低賃金,厚労省 地域別最低賃金 R5,2023-10-01,rules_unified.json rows[1023].source / rows[1023].valid_from
+1024:地域別最低賃金,厚労省 地域別最低賃金 R6,2024-10-01,rules_unified.json rows[1024].source / rows[1024].valid_from
+1025:地域別最低賃金,厚労省 地域別最低賃金 R7,2025-11-16,rules_unified.json rows[1025].source / rows[1025].valid_from
+1026:地域別最低賃金,厚労省 地域別最低賃金 H14,2002-10-01,rules_unified.json rows[1026].source / rows[1026].valid_from
+1027:地域別最低賃金,厚労省 地域別最低賃金 H16,2004-10-01,rules_unified.json rows[1027].source / rows[1027].valid_from
+1028:地域別最低賃金,厚労省 地域別最低賃金 H17,2005-10-01,rules_unified.json rows[1028].source / rows[1028].valid_from
+1029:地域別最低賃金,厚労省 地域別最低賃金 H18,2006-10-01,rules_unified.json rows[1029].source / rows[1029].valid_from
+1030:地域別最低賃金,厚労省 地域別最低賃金 H19,2007-10-20,rules_unified.json rows[1030].source / rows[1030].valid_from
+1031:地域別最低賃金,厚労省 地域別最低賃金 H20,2008-10-31,rules_unified.json rows[1031].source / rows[1031].valid_from
+1032:地域別最低賃金,厚労省 地域別最低賃金 H21,2009-10-31,rules_unified.json rows[1032].source / rows[1032].valid_from
+1033:地域別最低賃金,厚労省 地域別最低賃金 H22,2010-10-29,rules_unified.json rows[1033].source / rows[1033].valid_from
+1034:地域別最低賃金,厚労省 地域別最低賃金 H23,2011-10-13,rules_unified.json rows[1034].source / rows[1034].valid_from
+1035:地域別最低賃金,厚労省 地域別最低賃金 H24,2012-10-01,rules_unified.json rows[1035].source / rows[1035].valid_from
+1036:地域別最低賃金,厚労省 地域別最低賃金 H25,2013-10-19,rules_unified.json rows[1036].source / rows[1036].valid_from
+1037:地域別最低賃金,厚労省 地域別最低賃金 H26,2014-10-17,rules_unified.json rows[1037].source / rows[1037].valid_from
+1038:地域別最低賃金,厚労省 地域別最低賃金 H27,2015-10-02,rules_unified.json rows[1038].source / rows[1038].valid_from
+1039:地域別最低賃金,厚労省 地域別最低賃金 H28,2016-10-01,rules_unified.json rows[1039].source / rows[1039].valid_from
+1040:地域別最低賃金,厚労省 地域別最低賃金 H29,2017-10-01,rules_unified.json rows[1040].source / rows[1040].valid_from
+1041:地域別最低賃金,厚労省 地域別最低賃金 H30,2018-10-01,rules_unified.json rows[1041].source / rows[1041].valid_from
+1042:地域別最低賃金,厚労省 地域別最低賃金 R1,2019-10-01,rules_unified.json rows[1042].source / rows[1042].valid_from
+1043:地域別最低賃金,厚労省 地域別最低賃金 R2,2020-10-01,rules_unified.json rows[1043].source / rows[1043].valid_from
+1044:地域別最低賃金,厚労省 地域別最低賃金 R3,2021-10-01,rules_unified.json rows[1044].source / rows[1044].valid_from
+1045:地域別最低賃金,厚労省 地域別最低賃金 R4,2022-10-01,rules_unified.json rows[1045].source / rows[1045].valid_from
+1046:地域別最低賃金,厚労省 地域別最低賃金 R5,2023-10-01,rules_unified.json rows[1046].source / rows[1046].valid_from
+1047:地域別最低賃金,厚労省 地域別最低賃金 R6,2024-10-01,rules_unified.json rows[1047].source / rows[1047].valid_from
+1048:地域別最低賃金,厚労省 地域別最低賃金 R7,2025-11-01,rules_unified.json rows[1048].source / rows[1048].valid_from
+1049:地域別最低賃金,厚労省 地域別最低賃金 H14,2002-10-01,rules_unified.json rows[1049].source / rows[1049].valid_from
+1050:地域別最低賃金,厚労省 地域別最低賃金 H16,2004-10-01,rules_unified.json rows[1050].source / rows[1050].valid_from
+1051:地域別最低賃金,厚労省 地域別最低賃金 H17,2005-10-07,rules_unified.json rows[1051].source / rows[1051].valid_from
+1052:地域別最低賃金,厚労省 地域別最低賃金 H18,2006-10-01,rules_unified.json rows[1052].source / rows[1052].valid_from
+1053:地域別最低賃金,厚労省 地域別最低賃金 H19,2007-10-21,rules_unified.json rows[1053].source / rows[1053].valid_from
+1054:地域別最低賃金,厚労省 地域別最低賃金 H20,2008-10-26,rules_unified.json rows[1054].source / rows[1054].valid_from
+1055:地域別最低賃金,厚労省 地域別最低賃金 H21,2009-10-08,rules_unified.json rows[1055].source / rows[1055].valid_from
+1056:地域別最低賃金,厚労省 地域別最低賃金 H22,2010-10-31,rules_unified.json rows[1056].source / rows[1056].valid_from
+1057:地域別最低賃金,厚労省 地域別最低賃金 H23,2011-10-29,rules_unified.json rows[1057].source / rows[1057].valid_from
+1058:地域別最低賃金,厚労省 地域別最低賃金 H24,2012-10-20,rules_unified.json rows[1058].source / rows[1058].valid_from
+1059:地域別最低賃金,厚労省 地域別最低賃金 H25,2013-10-25,rules_unified.json rows[1059].source / rows[1059].valid_from
+1060:地域別最低賃金,厚労省 地域別最低賃金 H26,2014-10-08,rules_unified.json rows[1060].source / rows[1060].valid_from
+1061:地域別最低賃金,厚労省 地域別最低賃金 H27,2015-10-04,rules_unified.json rows[1061].source / rows[1061].valid_from
+1062:地域別最低賃金,厚労省 地域別最低賃金 H28,2016-10-12,rules_unified.json rows[1062].source / rows[1062].valid_from
+1063:地域別最低賃金,厚労省 地域別最低賃金 H29,2017-10-06,rules_unified.json rows[1063].source / rows[1063].valid_from
+1064:地域別最低賃金,厚労省 地域別最低賃金 H30,2018-10-05,rules_unified.json rows[1064].source / rows[1064].valid_from
+1065:地域別最低賃金,厚労省 地域別最低賃金 R1,2019-10-05,rules_unified.json rows[1065].source / rows[1065].valid_from
+1066:地域別最低賃金,厚労省 地域別最低賃金 R2,2020-10-02,rules_unified.json rows[1066].source / rows[1066].valid_from
+1067:地域別最低賃金,厚労省 地域別最低賃金 R3,2021-10-06,rules_unified.json rows[1067].source / rows[1067].valid_from
+1068:地域別最低賃金,厚労省 地域別最低賃金 R4,2022-10-06,rules_unified.json rows[1068].source / rows[1068].valid_from
+1069:地域別最低賃金,厚労省 地域別最低賃金 R5,2023-10-05,rules_unified.json rows[1069].source / rows[1069].valid_from
+1070:地域別最低賃金,厚労省 地域別最低賃金 R6,2024-10-05,rules_unified.json rows[1070].source / rows[1070].valid_from
+1071:地域別最低賃金,厚労省 地域別最低賃金 R7,2025-10-04,rules_unified.json rows[1071].source / rows[1071].valid_from
+1072:地域別最低賃金,厚労省 地域別最低賃金 H14,2002-10-01,rules_unified.json rows[1072].source / rows[1072].valid_from
+1073:地域別最低賃金,厚労省 地域別最低賃金 H16,2004-10-01,rules_unified.json rows[1073].source / rows[1073].valid_from
+1074:地域別最低賃金,厚労省 地域別最低賃金 H17,2005-10-01,rules_unified.json rows[1074].source / rows[1074].valid_from
+1075:地域別最低賃金,厚労省 地域別最低賃金 H18,2006-10-01,rules_unified.json rows[1075].source / rows[1075].valid_from
+1076:地域別最低賃金,厚労省 地域別最低賃金 H19,2007-10-19,rules_unified.json rows[1076].source / rows[1076].valid_from
+1077:地域別最低賃金,厚労省 地域別最低賃金 H20,2008-10-19,rules_unified.json rows[1077].source / rows[1077].valid_from
+1078:地域別最低賃金,厚労省 地域別最低賃金 H21,2009-10-04,rules_unified.json rows[1078].source / rows[1078].valid_from
+1079:地域別最低賃金,厚労省 地域別最低賃金 H22,2010-10-24,rules_unified.json rows[1079].source / rows[1079].valid_from
+1080:地域別最低賃金,厚労省 地域別最低賃金 H23,2011-11-06,rules_unified.json rows[1080].source / rows[1080].valid_from
+1081:地域別最低賃金,厚労省 地域別最低賃金 H24,2012-10-14,rules_unified.json rows[1081].source / rows[1081].valid_from
+1082:地域別最低賃金,厚労省 地域別最低賃金 H25,2013-11-06,rules_unified.json rows[1082].source / rows[1082].valid_from
+1083:地域別最低賃金,厚労省 地域別最低賃金 H26,2014-10-05,rules_unified.json rows[1083].source / rows[1083].valid_from
+1084:地域別最低賃金,厚労省 地域別最低賃金 H27,2015-10-04,rules_unified.json rows[1084].source / rows[1084].valid_from
+1085:地域別最低賃金,厚労省 地域別最低賃金 H28,2016-10-01,rules_unified.json rows[1085].source / rows[1085].valid_from
+1086:地域別最低賃金,厚労省 地域別最低賃金 H29,2017-10-01,rules_unified.json rows[1086].source / rows[1086].valid_from
+1087:地域別最低賃金,厚労省 地域別最低賃金 H30,2018-10-01,rules_unified.json rows[1087].source / rows[1087].valid_from
+1088:地域別最低賃金,厚労省 地域別最低賃金 R1,2019-10-01,rules_unified.json rows[1088].source / rows[1088].valid_from
+1089:地域別最低賃金,厚労省 地域別最低賃金 R2,2020-10-01,rules_unified.json rows[1089].source / rows[1089].valid_from
+1090:地域別最低賃金,厚労省 地域別最低賃金 R3,2021-10-02,rules_unified.json rows[1090].source / rows[1090].valid_from
+1091:地域別最低賃金,厚労省 地域別最低賃金 R4,2022-10-05,rules_unified.json rows[1091].source / rows[1091].valid_from
+1092:地域別最低賃金,厚労省 地域別最低賃金 R5,2023-10-06,rules_unified.json rows[1092].source / rows[1092].valid_from
+1093:地域別最低賃金,厚労省 地域別最低賃金 R6,2024-10-12,rules_unified.json rows[1093].source / rows[1093].valid_from
+1094:地域別最低賃金,厚労省 地域別最低賃金 R7,2025-11-17,rules_unified.json rows[1094].source / rows[1094].valid_from
+1095:地域別最低賃金,厚労省 地域別最低賃金 H14,2002-10-01,rules_unified.json rows[1095].source / rows[1095].valid_from
+1096:地域別最低賃金,厚労省 地域別最低賃金 H16,2004-10-01,rules_unified.json rows[1096].source / rows[1096].valid_from
+1097:地域別最低賃金,厚労省 地域別最低賃金 H17,2005-10-01,rules_unified.json rows[1097].source / rows[1097].valid_from
+1098:地域別最低賃金,厚労省 地域別最低賃金 H18,2006-10-01,rules_unified.json rows[1098].source / rows[1098].valid_from
+1099:地域別最低賃金,厚労省 地域別最低賃金 H19,2007-10-26,rules_unified.json rows[1099].source / rows[1099].valid_from
+1100:地域別最低賃金,厚労省 地域別最低賃金 H20,2008-10-18,rules_unified.json rows[1100].source / rows[1100].valid_from
+1101:地域別最低賃金,厚労省 地域別最低賃金 H21,2009-10-08,rules_unified.json rows[1101].source / rows[1101].valid_from
+1102:地域別最低賃金,厚労省 地域別最低賃金 H22,2010-11-05,rules_unified.json rows[1102].source / rows[1102].valid_from
+1103:地域別最低賃金,厚労省 地域別最低賃金 H23,2011-10-27,rules_unified.json rows[1103].source / rows[1103].valid_from
+1104:地域別最低賃金,厚労省 地域別最低賃金 H24,2012-10-24,rules_unified.json rows[1104].source / rows[1104].valid_from
+1105:地域別最低賃金,厚労省 地域別最低賃金 H25,2013-10-30,rules_unified.json rows[1105].source / rows[1105].valid_from
+1106:地域別最低賃金,厚労省 地域別最低賃金 H26,2014-10-05,rules_unified.json rows[1106].source / rows[1106].valid_from
+1107:地域別最低賃金,厚労省 地域別最低賃金 H27,2015-10-02,rules_unified.json rows[1107].source / rows[1107].valid_from
+1108:地域別最低賃金,厚労省 地域別最低賃金 H28,2016-10-01,rules_unified.json rows[1108].source / rows[1108].valid_from
+1109:地域別最低賃金,厚労省 地域別最低賃金 H29,2017-10-01,rules_unified.json rows[1109].source / rows[1109].valid_from
+1110:地域別最低賃金,厚労省 地域別最低賃金 H30,2018-10-03,rules_unified.json rows[1110].source / rows[1110].valid_from
+1111:地域別最低賃金,厚労省 地域別最低賃金 R1,2019-10-02,rules_unified.json rows[1111].source / rows[1111].valid_from
+1112:地域別最低賃金,厚労省 地域別最低賃金 R2,2020-10-03,rules_unified.json rows[1112].source / rows[1112].valid_from
+1113:地域別最低賃金,厚労省 地域別最低賃金 R3,2021-10-02,rules_unified.json rows[1113].source / rows[1113].valid_from
+1114:地域別最低賃金,厚労省 地域別最低賃金 R4,2022-10-01,rules_unified.json rows[1114].source / rows[1114].valid_from
+1115:地域別最低賃金,厚労省 地域別最低賃金 R5,2023-10-01,rules_unified.json rows[1115].source / rows[1115].valid_from
+1116:地域別最低賃金,厚労省 地域別最低賃金 R6,2024-10-02,rules_unified.json rows[1116].source / rows[1116].valid_from
+1117:地域別最低賃金,厚労省 地域別最低賃金 R7,2025-12-01,rules_unified.json rows[1117].source / rows[1117].valid_from
+1118:地域別最低賃金,厚労省 地域別最低賃金 H14,2002-10-01,rules_unified.json rows[1118].source / rows[1118].valid_from
+1119:地域別最低賃金,厚労省 地域別最低賃金 H16,2004-10-01,rules_unified.json rows[1119].source / rows[1119].valid_from
+1120:地域別最低賃金,厚労省 地域別最低賃金 H17,2005-10-01,rules_unified.json rows[1120].source / rows[1120].valid_from
+1121:地域別最低賃金,厚労省 地域別最低賃金 H18,2006-10-01,rules_unified.json rows[1121].source / rows[1121].valid_from
+1122:地域別最低賃金,厚労省 地域別最低賃金 H19,2007-10-28,rules_unified.json rows[1122].source / rows[1122].valid_from
+1123:地域別最低賃金,厚労省 地域別最低賃金 H20,2008-10-26,rules_unified.json rows[1123].source / rows[1123].valid_from
+1124:地域別最低賃金,厚労省 地域別最低賃金 H21,2009-10-08,rules_unified.json rows[1124].source / rows[1124].valid_from
+1125:地域別最低賃金,厚労省 地域別最低賃金 H22,2010-10-30,rules_unified.json rows[1125].source / rows[1125].valid_from
+1126:地域別最低賃金,厚労省 地域別最低賃金 H23,2011-10-01,rules_unified.json rows[1126].source / rows[1126].valid_from
+1127:地域別最低賃金,厚労省 地域別最低賃金 H24,2012-10-01,rules_unified.json rows[1127].source / rows[1127].valid_from
+1128:地域別最低賃金,厚労省 地域別最低賃金 H25,2013-10-24,rules_unified.json rows[1128].source / rows[1128].valid_from
+1129:地域別最低賃金,厚労省 地域別最低賃金 H26,2014-10-01,rules_unified.json rows[1129].source / rows[1129].valid_from
+1130:地域別最低賃金,厚労省 地域別最低賃金 H27,2015-10-01,rules_unified.json rows[1130].source / rows[1130].valid_from
+1131:地域別最低賃金,厚労省 地域別最低賃金 H28,2016-10-01,rules_unified.json rows[1131].source / rows[1131].valid_from
+1132:地域別最低賃金,厚労省 地域別最低賃金 H29,2017-10-01,rules_unified.json rows[1132].source / rows[1132].valid_from
+1133:地域別最低賃金,厚労省 地域別最低賃金 H30,2018-10-01,rules_unified.json rows[1133].source / rows[1133].valid_from
+1134:地域別最低賃金,厚労省 地域別最低賃金 R1,2019-10-01,rules_unified.json rows[1134].source / rows[1134].valid_from
+1135:地域別最低賃金,厚労省 地域別最低賃金 R3,2021-10-01,rules_unified.json rows[1135].source / rows[1135].valid_from
+1136:地域別最低賃金,厚労省 地域別最低賃金 R4,2022-10-01,rules_unified.json rows[1136].source / rows[1136].valid_from
+1137:地域別最低賃金,厚労省 地域別最低賃金 R5,2023-10-01,rules_unified.json rows[1137].source / rows[1137].valid_from
+1138:地域別最低賃金,厚労省 地域別最低賃金 R6,2024-10-01,rules_unified.json rows[1138].source / rows[1138].valid_from
+1139:地域別最低賃金,厚労省 地域別最低賃金 R7,2025-11-01,rules_unified.json rows[1139].source / rows[1139].valid_from
+1140:地域別最低賃金,厚労省 地域別最低賃金 H14,2002-10-01,rules_unified.json rows[1140].source / rows[1140].valid_from
+1141:地域別最低賃金,厚労省 地域別最低賃金 H16,2004-10-01,rules_unified.json rows[1141].source / rows[1141].valid_from
+1142:地域別最低賃金,厚労省 地域別最低賃金 H17,2005-10-01,rules_unified.json rows[1142].source / rows[1142].valid_from
+1143:地域別最低賃金,厚労省 地域別最低賃金 H18,2006-10-01,rules_unified.json rows[1143].source / rows[1143].valid_from
+1144:地域別最低賃金,厚労省 地域別最低賃金 H19,2007-10-28,rules_unified.json rows[1144].source / rows[1144].valid_from
+1145:地域別最低賃金,厚労省 地域別最低賃金 H20,2008-10-29,rules_unified.json rows[1145].source / rows[1145].valid_from
+1146:地域別最低賃金,厚労省 地域別最低賃金 H21,2009-10-04,rules_unified.json rows[1146].source / rows[1146].valid_from
+1147:地域別最低賃金,厚労省 地域別最低賃金 H22,2010-10-29,rules_unified.json rows[1147].source / rows[1147].valid_from
+1148:地域別最低賃金,厚労省 地域別最低賃金 H23,2011-10-06,rules_unified.json rows[1148].source / rows[1148].valid_from
+1149:地域別最低賃金,厚労省 地域別最低賃金 H24,2012-10-01,rules_unified.json rows[1149].source / rows[1149].valid_from
+1150:地域別最低賃金,厚労省 地域別最低賃金 H25,2013-10-10,rules_unified.json rows[1150].source / rows[1150].valid_from
+1151:地域別最低賃金,厚労省 地域別最低賃金 H26,2014-10-01,rules_unified.json rows[1151].source / rows[1151].valid_from
+1152:地域別最低賃金,厚労省 地域別最低賃金 H27,2015-10-01,rules_unified.json rows[1152].source / rows[1152].valid_from
+1153:地域別最低賃金,厚労省 地域別最低賃金 H28,2016-10-01,rules_unified.json rows[1153].source / rows[1153].valid_from
+1154:地域別最低賃金,厚労省 地域別最低賃金 H29,2017-10-01,rules_unified.json rows[1154].source / rows[1154].valid_from
+1155:地域別最低賃金,厚労省 地域別最低賃金 H30,2018-10-01,rules_unified.json rows[1155].source / rows[1155].valid_from
+1156:地域別最低賃金,厚労省 地域別最低賃金 R1,2019-10-05,rules_unified.json rows[1156].source / rows[1156].valid_from
+1157:地域別最低賃金,厚労省 地域別最低賃金 R3,2021-10-01,rules_unified.json rows[1157].source / rows[1157].valid_from
+1158:地域別最低賃金,厚労省 地域別最低賃金 R4,2022-10-13,rules_unified.json rows[1158].source / rows[1158].valid_from
+1159:地域別最低賃金,厚労省 地域別最低賃金 R5,2023-10-01,rules_unified.json rows[1159].source / rows[1159].valid_from
+1160:地域別最低賃金,厚労省 地域別最低賃金 R6,2024-10-01,rules_unified.json rows[1160].source / rows[1160].valid_from
+1161:地域別最低賃金,厚労省 地域別最低賃金 R7,2025-10-16,rules_unified.json rows[1161].source / rows[1161].valid_from
+1162:地域別最低賃金,厚労省 地域別最低賃金 H14,2002-10-01,rules_unified.json rows[1162].source / rows[1162].valid_from
+1163:地域別最低賃金,厚労省 地域別最低賃金 H16,2004-10-01,rules_unified.json rows[1163].source / rows[1163].valid_from
+1164:地域別最低賃金,厚労省 地域別最低賃金 H17,2005-10-01,rules_unified.json rows[1164].source / rows[1164].valid_from
+1165:地域別最低賃金,厚労省 地域別最低賃金 H18,2006-10-01,rules_unified.json rows[1165].source / rows[1165].valid_from
+1166:地域別最低賃金,厚労省 地域別最低賃金 H19,2007-10-21,rules_unified.json rows[1166].source / rows[1166].valid_from
+1167:地域別最低賃金,厚労省 地域別最低賃金 H20,2008-11-07,rules_unified.json rows[1167].source / rows[1167].valid_from
+1168:地域別最低賃金,厚労省 地域別最低賃金 H21,2009-10-01,rules_unified.json rows[1168].source / rows[1168].valid_from
+1169:地域別最低賃金,厚労省 地域別最低賃金 H22,2010-10-16,rules_unified.json rows[1169].source / rows[1169].valid_from
+1170:地域別最低賃金,厚労省 地域別最低賃金 H23,2011-10-15,rules_unified.json rows[1170].source / rows[1170].valid_from
+1171:地域別最低賃金,厚労省 地域別最低賃金 H24,2012-10-19,rules_unified.json rows[1171].source / rows[1171].valid_from
+1172:地域別最低賃金,厚労省 地域別最低賃金 H25,2013-10-30,rules_unified.json rows[1172].source / rows[1172].valid_from
+1173:地域別最低賃金,厚労省 地域別最低賃金 H26,2014-10-01,rules_unified.json rows[1173].source / rows[1173].valid_from
+1174:地域別最低賃金,厚労省 地域別最低賃金 H27,2015-10-04,rules_unified.json rows[1174].source / rows[1174].valid_from
+1175:地域別最低賃金,厚労省 地域別最低賃金 H28,2016-10-01,rules_unified.json rows[1175].source / rows[1175].valid_from
+1176:地域別最低賃金,厚労省 地域別最低賃金 H29,2017-10-05,rules_unified.json rows[1176].source / rows[1176].valid_from
+1177:地域別最低賃金,厚労省 地域別最低賃金 H30,2018-10-01,rules_unified.json rows[1177].source / rows[1177].valid_from
+1178:地域別最低賃金,厚労省 地域別最低賃金 R1,2019-10-01,rules_unified.json rows[1178].source / rows[1178].valid_from
+1179:地域別最低賃金,厚労省 地域別最低賃金 R2,2020-10-04,rules_unified.json rows[1179].source / rows[1179].valid_from
+1180:地域別最低賃金,厚労省 地域別最低賃金 R3,2021-10-01,rules_unified.json rows[1180].source / rows[1180].valid_from
+1181:地域別最低賃金,厚労省 地域別最低賃金 R4,2022-10-06,rules_unified.json rows[1181].source / rows[1181].valid_from
+1182:地域別最低賃金,厚労省 地域別最低賃金 R5,2023-10-01,rules_unified.json rows[1182].source / rows[1182].valid_from
+1183:地域別最低賃金,厚労省 地域別最低賃金 R6,2024-11-01,rules_unified.json rows[1183].source / rows[1183].valid_from
+1184:地域別最低賃金,厚労省 地域別最低賃金 R7,2026-01-01,rules_unified.json rows[1184].source / rows[1184].valid_from
+1185:地域別最低賃金,厚労省 地域別最低賃金 H14,2002-10-01,rules_unified.json rows[1185].source / rows[1185].valid_from
+1186:地域別最低賃金,厚労省 地域別最低賃金 H15,2003-10-01,rules_unified.json rows[1186].source / rows[1186].valid_from
+1187:地域別最低賃金,厚労省 地域別最低賃金 H16,2004-10-01,rules_unified.json rows[1187].source / rows[1187].valid_from
+1188:地域別最低賃金,厚労省 地域別最低賃金 H17,2005-10-01,rules_unified.json rows[1188].source / rows[1188].valid_from
+1189:地域別最低賃金,厚労省 地域別最低賃金 H18,2006-10-01,rules_unified.json rows[1189].source / rows[1189].valid_from
+1190:地域別最低賃金,厚労省 地域別最低賃金 H19,2007-10-21,rules_unified.json rows[1190].source / rows[1190].valid_from
+1191:地域別最低賃金,厚労省 地域別最低賃金 H20,2008-10-19,rules_unified.json rows[1191].source / rows[1191].valid_from
+1192:地域別最低賃金,厚労省 地域別最低賃金 H21,2009-10-01,rules_unified.json rows[1192].source / rows[1192].valid_from
+1193:地域別最低賃金,厚労省 地域別最低賃金 H22,2010-10-16,rules_unified.json rows[1193].source / rows[1193].valid_from
+1194:地域別最低賃金,厚労省 地域別最低賃金 H23,2011-10-05,rules_unified.json rows[1194].source / rows[1194].valid_from
+1195:地域別最低賃金,厚労省 地域別最低賃金 H24,2012-10-05,rules_unified.json rows[1195].source / rows[1195].valid_from
+1196:地域別最低賃金,厚労省 地域別最低賃金 H25,2013-10-24,rules_unified.json rows[1196].source / rows[1196].valid_from
+1197:地域別最低賃金,厚労省 地域別最低賃金 H26,2014-10-01,rules_unified.json rows[1197].source / rows[1197].valid_from
+1198:地域別最低賃金,厚労省 地域別最低賃金 H27,2015-10-01,rules_unified.json rows[1198].source / rows[1198].valid_from
+1199:地域別最低賃金,厚労省 地域別最低賃金 H28,2016-10-01,rules_unified.json rows[1199].source / rows[1199].valid_from
+1200:地域別最低賃金,厚労省 地域別最低賃金 H29,2017-10-01,rules_unified.json rows[1200].source / rows[1200].valid_from
+1201:地域別最低賃金,厚労省 地域別最低賃金 H30,2018-10-01,rules_unified.json rows[1201].source / rows[1201].valid_from
+1202:地域別最低賃金,厚労省 地域別最低賃金 R1,2019-10-01,rules_unified.json rows[1202].source / rows[1202].valid_from
+1203:地域別最低賃金,厚労省 地域別最低賃金 R2,2020-10-01,rules_unified.json rows[1203].source / rows[1203].valid_from
+1204:地域別最低賃金,厚労省 地域別最低賃金 R3,2021-10-01,rules_unified.json rows[1204].source / rows[1204].valid_from
+1205:地域別最低賃金,厚労省 地域別最低賃金 R4,2022-10-01,rules_unified.json rows[1205].source / rows[1205].valid_from
+1206:地域別最低賃金,厚労省 地域別最低賃金 R5,2023-10-01,rules_unified.json rows[1206].source / rows[1206].valid_from
+1207:地域別最低賃金,厚労省 地域別最低賃金 R6,2024-10-02,rules_unified.json rows[1207].source / rows[1207].valid_from
+1208:地域別最低賃金,厚労省 地域別最低賃金 R7,2025-10-18,rules_unified.json rows[1208].source / rows[1208].valid_from
+1209:地域別最低賃金,厚労省 地域別最低賃金 H14,2002-10-01,rules_unified.json rows[1209].source / rows[1209].valid_from
+1210:地域別最低賃金,厚労省 地域別最低賃金 H16,2004-10-01,rules_unified.json rows[1210].source / rows[1210].valid_from
+1211:地域別最低賃金,厚労省 地域別最低賃金 H17,2005-10-01,rules_unified.json rows[1211].source / rows[1211].valid_from
+1212:地域別最低賃金,厚労省 地域別最低賃金 H18,2006-10-01,rules_unified.json rows[1212].source / rows[1212].valid_from
+1213:地域別最低賃金,厚労省 地域別最低賃金 H19,2007-10-25,rules_unified.json rows[1213].source / rows[1213].valid_from
+1214:地域別最低賃金,厚労省 地域別最低賃金 H20,2008-10-24,rules_unified.json rows[1214].source / rows[1214].valid_from
+1215:地域別最低賃金,厚労省 地域別最低賃金 H21,2009-10-01,rules_unified.json rows[1215].source / rows[1215].valid_from
+1216:地域別最低賃金,厚労省 地域別最低賃金 H22,2010-10-27,rules_unified.json rows[1216].source / rows[1216].valid_from
+1217:地域別最低賃金,厚労省 地域別最低賃金 H23,2011-10-20,rules_unified.json rows[1217].source / rows[1217].valid_from
+1218:地域別最低賃金,厚労省 地域別最低賃金 H24,2012-10-24,rules_unified.json rows[1218].source / rows[1218].valid_from
+1219:地域別最低賃金,厚労省 地域別最低賃金 H25,2013-10-31,rules_unified.json rows[1219].source / rows[1219].valid_from
+1220:地域別最低賃金,厚労省 地域別最低賃金 H26,2014-10-12,rules_unified.json rows[1220].source / rows[1220].valid_from
+1221:地域別最低賃金,厚労省 地域別最低賃金 H27,2015-10-03,rules_unified.json rows[1221].source / rows[1221].valid_from
+1222:地域別最低賃金,厚労省 地域別最低賃金 H28,2016-10-01,rules_unified.json rows[1222].source / rows[1222].valid_from
+1223:地域別最低賃金,厚労省 地域別最低賃金 H29,2017-10-01,rules_unified.json rows[1223].source / rows[1223].valid_from
+1224:地域別最低賃金,厚労省 地域別最低賃金 H30,2018-10-01,rules_unified.json rows[1224].source / rows[1224].valid_from
+1225:地域別最低賃金,厚労省 地域別最低賃金 R1,2019-10-01,rules_unified.json rows[1225].source / rows[1225].valid_from
+1226:地域別最低賃金,厚労省 地域別最低賃金 R2,2020-10-03,rules_unified.json rows[1226].source / rows[1226].valid_from
+1227:地域別最低賃金,厚労省 地域別最低賃金 R3,2021-10-01,rules_unified.json rows[1227].source / rows[1227].valid_from
+1228:地域別最低賃金,厚労省 地域別最低賃金 R4,2022-10-05,rules_unified.json rows[1228].source / rows[1228].valid_from
+1229:地域別最低賃金,厚労省 地域別最低賃金 R5,2023-10-06,rules_unified.json rows[1229].source / rows[1229].valid_from
+1230:地域別最低賃金,厚労省 地域別最低賃金 R6,2024-10-13,rules_unified.json rows[1230].source / rows[1230].valid_from
+1231:地域別最低賃金,厚労省 地域別最低賃金 R7,2025-12-01,rules_unified.json rows[1231].source / rows[1231].valid_from
+1232:地域別最低賃金,厚労省 地域別最低賃金 H14,2002-10-01,rules_unified.json rows[1232].source / rows[1232].valid_from
+1233:地域別最低賃金,厚労省 地域別最低賃金 H16,2004-10-01,rules_unified.json rows[1233].source / rows[1233].valid_from
+1234:地域別最低賃金,厚労省 地域別最低賃金 H17,2005-10-01,rules_unified.json rows[1234].source / rows[1234].valid_from
+1235:地域別最低賃金,厚労省 地域別最低賃金 H18,2006-10-01,rules_unified.json rows[1235].source / rows[1235].valid_from
+1236:地域別最低賃金,厚労省 地域別最低賃金 H19,2007-10-26,rules_unified.json rows[1236].source / rows[1236].valid_from
+1237:地域別最低賃金,厚労省 地域別最低賃金 H20,2008-10-26,rules_unified.json rows[1237].source / rows[1237].valid_from
+1238:地域別最低賃金,厚労省 地域別最低賃金 H21,2009-10-01,rules_unified.json rows[1238].source / rows[1238].valid_from
+1239:地域別最低賃金,厚労省 地域別最低賃金 H22,2010-10-27,rules_unified.json rows[1239].source / rows[1239].valid_from
+1240:地域別最低賃金,厚労省 地域別最低賃金 H23,2011-10-26,rules_unified.json rows[1240].source / rows[1240].valid_from
+1241:地域別最低賃金,厚労省 地域別最低賃金 H24,2012-10-26,rules_unified.json rows[1241].source / rows[1241].valid_from
+1242:地域別最低賃金,厚労省 地域別最低賃金 H25,2013-10-26,rules_unified.json rows[1242].source / rows[1242].valid_from
+1243:地域別最低賃金,厚労省 地域別最低賃金 H26,2014-10-26,rules_unified.json rows[1243].source / rows[1243].valid_from
+1244:地域別最低賃金,厚労省 地域別最低賃金 H27,2015-10-18,rules_unified.json rows[1244].source / rows[1244].valid_from
+1245:地域別最低賃金,厚労省 地域別最低賃金 H28,2016-10-16,rules_unified.json rows[1245].source / rows[1245].valid_from
+1246:地域別最低賃金,厚労省 地域別最低賃金 H29,2017-10-13,rules_unified.json rows[1246].source / rows[1246].valid_from
+1247:地域別最低賃金,厚労省 地域別最低賃金 H30,2018-10-05,rules_unified.json rows[1247].source / rows[1247].valid_from
+1248:地域別最低賃金,厚労省 地域別最低賃金 R1,2019-10-05,rules_unified.json rows[1248].source / rows[1248].valid_from
+1249:地域別最低賃金,厚労省 地域別最低賃金 R2,2020-10-03,rules_unified.json rows[1249].source / rows[1249].valid_from
+1250:地域別最低賃金,厚労省 地域別最低賃金 R3,2021-10-02,rules_unified.json rows[1250].source / rows[1250].valid_from
+1251:地域別最低賃金,厚労省 地域別最低賃金 R4,2022-10-09,rules_unified.json rows[1251].source / rows[1251].valid_from
+1252:地域別最低賃金,厚労省 地域別最低賃金 R5,2023-10-08,rules_unified.json rows[1252].source / rows[1252].valid_from
+1253:地域別最低賃金,厚労省 地域別最低賃金 R6,2024-10-09,rules_unified.json rows[1253].source / rows[1253].valid_from
+1254:地域別最低賃金,厚労省 地域別最低賃金 R7,2025-12-01,rules_unified.json rows[1254].source / rows[1254].valid_from
+1255:地域別最低賃金,厚労省 地域別最低賃金 H14,2002-10-01,rules_unified.json rows[1255].source / rows[1255].valid_from
+1256:地域別最低賃金,厚労省 地域別最低賃金 H15,2003-10-19,rules_unified.json rows[1256].source / rows[1256].valid_from
+1257:地域別最低賃金,厚労省 地域別最低賃金 H16,2004-10-01,rules_unified.json rows[1257].source / rows[1257].valid_from
+1258:地域別最低賃金,厚労省 地域別最低賃金 H17,2005-10-01,rules_unified.json rows[1258].source / rows[1258].valid_from
+1259:地域別最低賃金,厚労省 地域別最低賃金 H18,2006-10-01,rules_unified.json rows[1259].source / rows[1259].valid_from
+1260:地域別最低賃金,厚労省 地域別最低賃金 H19,2007-10-28,rules_unified.json rows[1260].source / rows[1260].valid_from
+1261:地域別最低賃金,厚労省 地域別最低賃金 H20,2008-10-05,rules_unified.json rows[1261].source / rows[1261].valid_from
+1262:地域別最低賃金,厚労省 地域別最低賃金 H21,2009-10-16,rules_unified.json rows[1262].source / rows[1262].valid_from
+1263:地域別最低賃金,厚労省 地域別最低賃金 H22,2010-10-22,rules_unified.json rows[1263].source / rows[1263].valid_from
+1264:地域別最低賃金,厚労省 地域別最低賃金 H23,2011-10-15,rules_unified.json rows[1264].source / rows[1264].valid_from
+1265:地域別最低賃金,厚労省 地域別最低賃金 H24,2012-10-13,rules_unified.json rows[1265].source / rows[1265].valid_from
+1266:地域別最低賃金,厚労省 地域別最低賃金 H25,2013-10-18,rules_unified.json rows[1266].source / rows[1266].valid_from
+1267:地域別最低賃金,厚労省 地域別最低賃金 H26,2014-10-05,rules_unified.json rows[1267].source / rows[1267].valid_from
+1268:地域別最低賃金,厚労省 地域別最低賃金 H27,2015-10-04,rules_unified.json rows[1268].source / rows[1268].valid_from
+1269:地域別最低賃金,厚労省 地域別最低賃金 H28,2016-10-01,rules_unified.json rows[1269].source / rows[1269].valid_from
+1270:地域別最低賃金,厚労省 地域別最低賃金 H29,2017-10-01,rules_unified.json rows[1270].source / rows[1270].valid_from
+1271:地域別最低賃金,厚労省 地域別最低賃金 H30,2018-10-01,rules_unified.json rows[1271].source / rows[1271].valid_from
+1272:地域別最低賃金,厚労省 地域別最低賃金 R1,2019-10-01,rules_unified.json rows[1272].source / rows[1272].valid_from
+1273:地域別最低賃金,厚労省 地域別最低賃金 R2,2020-10-01,rules_unified.json rows[1273].source / rows[1273].valid_from
+1274:地域別最低賃金,厚労省 地域別最低賃金 R3,2021-10-01,rules_unified.json rows[1274].source / rows[1274].valid_from
+1275:地域別最低賃金,厚労省 地域別最低賃金 R4,2022-10-08,rules_unified.json rows[1275].source / rows[1275].valid_from
+1276:地域別最低賃金,厚労省 地域別最低賃金 R5,2023-10-06,rules_unified.json rows[1276].source / rows[1276].valid_from
+1277:地域別最低賃金,厚労省 地域別最低賃金 R6,2024-10-05,rules_unified.json rows[1277].source / rows[1277].valid_from
+1278:地域別最低賃金,厚労省 地域別最低賃金 R7,2025-11-16,rules_unified.json rows[1278].source / rows[1278].valid_from
+1279:地域別最低賃金,厚労省 地域別最低賃金 H14,2002-10-01,rules_unified.json rows[1279].source / rows[1279].valid_from
+1280:地域別最低賃金,厚労省 地域別最低賃金 H16,2004-10-01,rules_unified.json rows[1280].source / rows[1280].valid_from
+1281:地域別最低賃金,厚労省 地域別最低賃金 H17,2005-10-01,rules_unified.json rows[1281].source / rows[1281].valid_from
+1282:地域別最低賃金,厚労省 地域別最低賃金 H18,2006-10-01,rules_unified.json rows[1282].source / rows[1282].valid_from
+1283:地域別最低賃金,厚労省 地域別最低賃金 H19,2007-10-28,rules_unified.json rows[1283].source / rows[1283].valid_from
+1284:地域別最低賃金,厚労省 地域別最低賃金 H20,2008-10-25,rules_unified.json rows[1284].source / rows[1284].valid_from
+1285:地域別最低賃金,厚労省 地域別最低賃金 H21,2009-10-01,rules_unified.json rows[1285].source / rows[1285].valid_from
+1286:地域別最低賃金,厚労省 地域別最低賃金 H22,2010-10-29,rules_unified.json rows[1286].source / rows[1286].valid_from
+1287:地域別最低賃金,厚労省 地域別最低賃金 H23,2011-10-06,rules_unified.json rows[1287].source / rows[1287].valid_from
+1288:地域別最低賃金,厚労省 地域別最低賃金 H24,2012-10-21,rules_unified.json rows[1288].source / rows[1288].valid_from
+1289:地域別最低賃金,厚労省 地域別最低賃金 H25,2013-10-26,rules_unified.json rows[1289].source / rows[1289].valid_from
+1290:地域別最低賃金,厚労省 地域別最低賃金 H26,2014-10-04,rules_unified.json rows[1290].source / rows[1290].valid_from
+1291:地域別最低賃金,厚労省 地域別最低賃金 H27,2015-10-04,rules_unified.json rows[1291].source / rows[1291].valid_from
+1292:地域別最低賃金,厚労省 地域別最低賃金 H28,2016-10-02,rules_unified.json rows[1292].source / rows[1292].valid_from
+1293:地域別最低賃金,厚労省 地域別最低賃金 H29,2017-10-06,rules_unified.json rows[1293].source / rows[1293].valid_from
+1294:地域別最低賃金,厚労省 地域別最低賃金 H30,2018-10-04,rules_unified.json rows[1294].source / rows[1294].valid_from
+1295:地域別最低賃金,厚労省 地域別最低賃金 R1,2019-10-04,rules_unified.json rows[1295].source / rows[1295].valid_from
+1296:地域別最低賃金,厚労省 地域別最低賃金 R2,2020-10-02,rules_unified.json rows[1296].source / rows[1296].valid_from
+1297:地域別最低賃金,厚労省 地域別最低賃金 R3,2021-10-06,rules_unified.json rows[1297].source / rows[1297].valid_from
+1298:地域別最低賃金,厚労省 地域別最低賃金 R4,2022-10-02,rules_unified.json rows[1298].source / rows[1298].valid_from
+1299:地域別最低賃金,厚労省 地域別最低賃金 R5,2023-10-14,rules_unified.json rows[1299].source / rows[1299].valid_from
+1300:地域別最低賃金,厚労省 地域別最低賃金 R6,2024-10-17,rules_unified.json rows[1300].source / rows[1300].valid_from
+1301:地域別最低賃金,厚労省 地域別最低賃金 R7,2025-11-21,rules_unified.json rows[1301].source / rows[1301].valid_from
+1302:地域別最低賃金,厚労省 地域別最低賃金 H14,2002-10-06,rules_unified.json rows[1302].source / rows[1302].valid_from
+1303:地域別最低賃金,厚労省 地域別最低賃金 H16,2004-10-01,rules_unified.json rows[1303].source / rows[1303].valid_from
+1304:地域別最低賃金,厚労省 地域別最低賃金 H17,2005-10-01,rules_unified.json rows[1304].source / rows[1304].valid_from
+1305:地域別最低賃金,厚労省 地域別最低賃金 H18,2006-10-01,rules_unified.json rows[1305].source / rows[1305].valid_from
+1306:地域別最低賃金,厚労省 地域別最低賃金 H19,2007-10-21,rules_unified.json rows[1306].source / rows[1306].valid_from
+1307:地域別最低賃金,厚労省 地域別最低賃金 H20,2008-10-30,rules_unified.json rows[1307].source / rows[1307].valid_from
+1308:地域別最低賃金,厚労省 地域別最低賃金 H21,2009-10-10,rules_unified.json rows[1308].source / rows[1308].valid_from
+1309:地域別最低賃金,厚労省 地域別最低賃金 H22,2010-11-04,rules_unified.json rows[1309].source / rows[1309].valid_from
+1310:地域別最低賃金,厚労省 地域別最低賃金 H23,2011-10-12,rules_unified.json rows[1310].source / rows[1310].valid_from
+1311:地域別最低賃金,厚労省 地域別最低賃金 H24,2012-10-24,rules_unified.json rows[1311].source / rows[1311].valid_from
+1312:地域別最低賃金,厚労省 地域別最低賃金 H25,2013-10-20,rules_unified.json rows[1312].source / rows[1312].valid_from
+1313:地域別最低賃金,厚労省 地域別最低賃金 H26,2014-10-01,rules_unified.json rows[1313].source / rows[1313].valid_from
+1314:地域別最低賃金,厚労省 地域別最低賃金 H27,2015-10-07,rules_unified.json rows[1314].source / rows[1314].valid_from
+1315:地域別最低賃金,厚労省 地域別最低賃金 H28,2016-10-06,rules_unified.json rows[1315].source / rows[1315].valid_from
+1316:地域別最低賃金,厚労省 地域別最低賃金 H29,2017-10-06,rules_unified.json rows[1316].source / rows[1316].valid_from
+1317:地域別最低賃金,厚労省 地域別最低賃金 H30,2018-10-06,rules_unified.json rows[1317].source / rows[1317].valid_from
+1318:地域別最低賃金,厚労省 地域別最低賃金 R1,2019-10-03,rules_unified.json rows[1318].source / rows[1318].valid_from
+1319:地域別最低賃金,厚労省 地域別最低賃金 R2,2020-10-03,rules_unified.json rows[1319].source / rows[1319].valid_from
+1320:地域別最低賃金,厚労省 地域別最低賃金 R3,2021-10-02,rules_unified.json rows[1320].source / rows[1320].valid_from
+1321:地域別最低賃金,厚労省 地域別最低賃金 R4,2022-10-08,rules_unified.json rows[1321].source / rows[1321].valid_from
+1322:地域別最低賃金,厚労省 地域別最低賃金 R5,2023-10-13,rules_unified.json rows[1322].source / rows[1322].valid_from
+1323:地域別最低賃金,厚労省 地域別最低賃金 R6,2024-10-12,rules_unified.json rows[1323].source / rows[1323].valid_from
+1324:地域別最低賃金,厚労省 地域別最低賃金 R7,2025-12-01,rules_unified.json rows[1324].source / rows[1324].valid_from
+1325:地域別最低賃金,厚労省 地域別最低賃金 H14,2002-10-01,rules_unified.json rows[1325].source / rows[1325].valid_from
+1326:地域別最低賃金,厚労省 地域別最低賃金 H16,2004-10-01,rules_unified.json rows[1326].source / rows[1326].valid_from
+1327:地域別最低賃金,厚労省 地域別最低賃金 H17,2005-10-01,rules_unified.json rows[1327].source / rows[1327].valid_from
+1328:地域別最低賃金,厚労省 地域別最低賃金 H18,2006-10-01,rules_unified.json rows[1328].source / rows[1328].valid_from
+1329:地域別最低賃金,厚労省 地域別最低賃金 H19,2007-10-25,rules_unified.json rows[1329].source / rows[1329].valid_from
+1330:地域別最低賃金,厚労省 地域別最低賃金 H20,2008-10-17,rules_unified.json rows[1330].source / rows[1330].valid_from
+1331:地域別最低賃金,厚労省 地域別最低賃金 H21,2009-10-18,rules_unified.json rows[1331].source / rows[1331].valid_from
+1332:地域別最低賃金,厚労省 地域別最低賃金 H22,2010-11-05,rules_unified.json rows[1332].source / rows[1332].valid_from
+1333:地域別最低賃金,厚労省 地域別最低賃金 H23,2011-10-20,rules_unified.json rows[1333].source / rows[1333].valid_from
+1334:地域別最低賃金,厚労省 地域別最低賃金 H24,2012-10-01,rules_unified.json rows[1334].source / rows[1334].valid_from
+1335:地域別最低賃金,厚労省 地域別最低賃金 H25,2013-10-30,rules_unified.json rows[1335].source / rows[1335].valid_from
+1336:地域別最低賃金,厚労省 地域別最低賃金 H26,2014-10-01,rules_unified.json rows[1336].source / rows[1336].valid_from
+1337:地域別最低賃金,厚労省 地域別最低賃金 H27,2015-10-17,rules_unified.json rows[1337].source / rows[1337].valid_from
+1338:地域別最低賃金,厚労省 地域別最低賃金 H28,2016-10-01,rules_unified.json rows[1338].source / rows[1338].valid_from
+1339:地域別最低賃金,厚労省 地域別最低賃金 H29,2017-10-01,rules_unified.json rows[1339].source / rows[1339].valid_from
+1340:地域別最低賃金,厚労省 地域別最低賃金 H30,2018-10-01,rules_unified.json rows[1340].source / rows[1340].valid_from
+1341:地域別最低賃金,厚労省 地域別最低賃金 R1,2019-10-01,rules_unified.json rows[1341].source / rows[1341].valid_from
+1342:地域別最低賃金,厚労省 地域別最低賃金 R2,2020-10-01,rules_unified.json rows[1342].source / rows[1342].valid_from
+1343:地域別最低賃金,厚労省 地域別最低賃金 R3,2021-10-01,rules_unified.json rows[1343].source / rows[1343].valid_from
+1344:地域別最低賃金,厚労省 地域別最低賃金 R4,2022-10-01,rules_unified.json rows[1344].source / rows[1344].valid_from
+1345:地域別最低賃金,厚労省 地域別最低賃金 R5,2023-10-08,rules_unified.json rows[1345].source / rows[1345].valid_from
+1346:地域別最低賃金,厚労省 地域別最低賃金 R6,2024-10-05,rules_unified.json rows[1346].source / rows[1346].valid_from
+1347:地域別最低賃金,厚労省 地域別最低賃金 R7,2026-01-01,rules_unified.json rows[1347].source / rows[1347].valid_from
+1348:地域別最低賃金,厚労省 地域別最低賃金 H14,2002-10-01,rules_unified.json rows[1348].source / rows[1348].valid_from
+1349:地域別最低賃金,厚労省 地域別最低賃金 H16,2004-10-01,rules_unified.json rows[1349].source / rows[1349].valid_from
+1350:地域別最低賃金,厚労省 地域別最低賃金 H17,2005-10-01,rules_unified.json rows[1350].source / rows[1350].valid_from
+1351:地域別最低賃金,厚労省 地域別最低賃金 H18,2006-10-01,rules_unified.json rows[1351].source / rows[1351].valid_from
+1352:地域別最低賃金,厚労省 地域別最低賃金 H19,2007-10-20,rules_unified.json rows[1352].source / rows[1352].valid_from
+1353:地域別最低賃金,厚労省 地域別最低賃金 H20,2008-10-29,rules_unified.json rows[1353].source / rows[1353].valid_from
+1354:地域別最低賃金,厚労省 地域別最低賃金 H21,2009-10-01,rules_unified.json rows[1354].source / rows[1354].valid_from
+1355:地域別最低賃金,厚労省 地域別最低賃金 H22,2010-10-24,rules_unified.json rows[1355].source / rows[1355].valid_from
+1356:地域別最低賃金,厚労省 地域別最低賃金 H23,2011-10-20,rules_unified.json rows[1356].source / rows[1356].valid_from
+1357:地域別最低賃金,厚労省 地域別最低賃金 H24,2012-10-04,rules_unified.json rows[1357].source / rows[1357].valid_from
+1358:地域別最低賃金,厚労省 地域別最低賃金 H25,2013-10-20,rules_unified.json rows[1358].source / rows[1358].valid_from
+1359:地域別最低賃金,厚労省 地域別最低賃金 H26,2014-10-04,rules_unified.json rows[1359].source / rows[1359].valid_from
+1360:地域別最低賃金,厚労省 地域別最低賃金 H27,2015-10-17,rules_unified.json rows[1360].source / rows[1360].valid_from
+1361:地域別最低賃金,厚労省 地域別最低賃金 H28,2016-10-01,rules_unified.json rows[1361].source / rows[1361].valid_from
+1362:地域別最低賃金,厚労省 地域別最低賃金 H29,2017-10-01,rules_unified.json rows[1362].source / rows[1362].valid_from
+1363:地域別最低賃金,厚労省 地域別最低賃金 H30,2018-10-01,rules_unified.json rows[1363].source / rows[1363].valid_from
+1364:地域別最低賃金,厚労省 地域別最低賃金 R1,2019-10-01,rules_unified.json rows[1364].source / rows[1364].valid_from
+1365:地域別最低賃金,厚労省 地域別最低賃金 R2,2020-10-01,rules_unified.json rows[1365].source / rows[1365].valid_from
+1366:地域別最低賃金,厚労省 地域別最低賃金 R3,2021-10-06,rules_unified.json rows[1366].source / rows[1366].valid_from
+1367:地域別最低賃金,厚労省 地域別最低賃金 R4,2022-10-05,rules_unified.json rows[1367].source / rows[1367].valid_from
+1368:地域別最低賃金,厚労省 地域別最低賃金 R5,2023-10-06,rules_unified.json rows[1368].source / rows[1368].valid_from
+1369:地域別最低賃金,厚労省 地域別最低賃金 R6,2024-10-05,rules_unified.json rows[1369].source / rows[1369].valid_from
+1370:地域別最低賃金,厚労省 地域別最低賃金 R7,2026-01-01,rules_unified.json rows[1370].source / rows[1370].valid_from
+1371:地域別最低賃金,厚労省 地域別最低賃金 H14,2002-10-01,rules_unified.json rows[1371].source / rows[1371].valid_from
+1372:地域別最低賃金,厚労省 地域別最低賃金 H16,2004-10-01,rules_unified.json rows[1372].source / rows[1372].valid_from
+1373:地域別最低賃金,厚労省 地域別最低賃金 H17,2005-10-01,rules_unified.json rows[1373].source / rows[1373].valid_from
+1374:地域別最低賃金,厚労省 地域別最低賃金 H18,2006-10-01,rules_unified.json rows[1374].source / rows[1374].valid_from
+1375:地域別最低賃金,厚労省 地域別最低賃金 H19,2007-10-27,rules_unified.json rows[1375].source / rows[1375].valid_from
+1376:地域別最低賃金,厚労省 地域別最低賃金 H20,2008-10-26,rules_unified.json rows[1376].source / rows[1376].valid_from
+1377:地域別最低賃金,厚労省 地域別最低賃金 H21,2009-10-14,rules_unified.json rows[1377].source / rows[1377].valid_from
+1378:地域別最低賃金,厚労省 地域別最低賃金 H22,2010-11-04,rules_unified.json rows[1378].source / rows[1378].valid_from
+1379:地域別最低賃金,厚労省 地域別最低賃金 H23,2011-11-02,rules_unified.json rows[1379].source / rows[1379].valid_from
+1380:地域別最低賃金,厚労省 地域別最低賃金 H24,2012-10-26,rules_unified.json rows[1380].source / rows[1380].valid_from
+1381:地域別最低賃金,厚労省 地域別最低賃金 H25,2013-11-02,rules_unified.json rows[1381].source / rows[1381].valid_from
+1382:地域別最低賃金,厚労省 地域別最低賃金 H26,2014-10-16,rules_unified.json rows[1382].source / rows[1382].valid_from
+1383:地域別最低賃金,厚労省 地域別最低賃金 H27,2015-10-16,rules_unified.json rows[1383].source / rows[1383].valid_from
+1384:地域別最低賃金,厚労省 地域別最低賃金 H28,2016-10-01,rules_unified.json rows[1384].source / rows[1384].valid_from
+1385:地域別最低賃金,厚労省 地域別最低賃金 H29,2017-10-06,rules_unified.json rows[1385].source / rows[1385].valid_from
+1386:地域別最低賃金,厚労省 地域別最低賃金 H30,2018-10-05,rules_unified.json rows[1386].source / rows[1386].valid_from
+1387:地域別最低賃金,厚労省 地域別最低賃金 R1,2019-10-04,rules_unified.json rows[1387].source / rows[1387].valid_from
+1388:地域別最低賃金,厚労省 地域別最低賃金 R2,2020-10-03,rules_unified.json rows[1388].source / rows[1388].valid_from
+1389:地域別最低賃金,厚労省 地域別最低賃金 R3,2021-10-06,rules_unified.json rows[1389].source / rows[1389].valid_from
+1390:地域別最低賃金,厚労省 地域別最低賃金 R4,2022-10-06,rules_unified.json rows[1390].source / rows[1390].valid_from
+1391:地域別最低賃金,厚労省 地域別最低賃金 R5,2023-10-06,rules_unified.json rows[1391].source / rows[1391].valid_from
+1392:地域別最低賃金,厚労省 地域別最低賃金 R6,2024-10-05,rules_unified.json rows[1392].source / rows[1392].valid_from
+1393:地域別最低賃金,厚労省 地域別最低賃金 R7,2025-11-16,rules_unified.json rows[1393].source / rows[1393].valid_from
+1394:地域別最低賃金,厚労省 地域別最低賃金 H14,2002-10-01,rules_unified.json rows[1394].source / rows[1394].valid_from
+1395:地域別最低賃金,厚労省 地域別最低賃金 H16,2004-10-01,rules_unified.json rows[1395].source / rows[1395].valid_from
+1396:地域別最低賃金,厚労省 地域別最低賃金 H17,2005-10-01,rules_unified.json rows[1396].source / rows[1396].valid_from
+1397:地域別最低賃金,厚労省 地域別最低賃金 H18,2006-10-01,rules_unified.json rows[1397].source / rows[1397].valid_from
+1398:地域別最低賃金,厚労省 地域別最低賃金 H19,2007-10-26,rules_unified.json rows[1398].source / rows[1398].valid_from
+1399:地域別最低賃金,厚労省 地域別最低賃金 H20,2008-10-18,rules_unified.json rows[1399].source / rows[1399].valid_from
+1400:地域別最低賃金,厚労省 地域別最低賃金 H21,2009-10-14,rules_unified.json rows[1400].source / rows[1400].valid_from
+1401:地域別最低賃金,厚労省 地域別最低賃金 H22,2010-10-28,rules_unified.json rows[1401].source / rows[1401].valid_from
+1402:地域別最低賃金,厚労省 地域別最低賃金 H23,2011-10-29,rules_unified.json rows[1402].source / rows[1402].valid_from
+1403:地域別最低賃金,厚労省 地域別最低賃金 H24,2012-10-13,rules_unified.json rows[1403].source / rows[1403].valid_from
+1404:地域別最低賃金,厚労省 地域別最低賃金 H25,2013-10-27,rules_unified.json rows[1404].source / rows[1404].valid_from
+1405:地域別最低賃金,厚労省 地域別最低賃金 H26,2014-10-19,rules_unified.json rows[1405].source / rows[1405].valid_from
+1406:地域別最低賃金,厚労省 地域別最低賃金 H27,2015-10-08,rules_unified.json rows[1406].source / rows[1406].valid_from
+1407:地域別最低賃金,厚労省 地域別最低賃金 H28,2016-10-01,rules_unified.json rows[1407].source / rows[1407].valid_from
+1408:地域別最低賃金,厚労省 地域別最低賃金 H29,2017-10-01,rules_unified.json rows[1408].source / rows[1408].valid_from
+1409:地域別最低賃金,厚労省 地域別最低賃金 H30,2018-10-01,rules_unified.json rows[1409].source / rows[1409].valid_from
+1410:地域別最低賃金,厚労省 地域別最低賃金 R1,2019-10-03,rules_unified.json rows[1410].source / rows[1410].valid_from
+1411:地域別最低賃金,厚労省 地域別最低賃金 R2,2020-10-03,rules_unified.json rows[1411].source / rows[1411].valid_from
+1412:地域別最低賃金,厚労省 地域別最低賃金 R3,2021-10-02,rules_unified.json rows[1412].source / rows[1412].valid_from
+1413:地域別最低賃金,厚労省 地域別最低賃金 R4,2022-10-06,rules_unified.json rows[1413].source / rows[1413].valid_from
+1414:地域別最低賃金,厚労省 地域別最低賃金 R5,2023-10-06,rules_unified.json rows[1414].source / rows[1414].valid_from
+1415:地域別最低賃金,厚労省 地域別最低賃金 R6,2024-10-05,rules_unified.json rows[1415].source / rows[1415].valid_from
+1416:地域別最低賃金,厚労省 地域別最低賃金 R7,2025-11-01,rules_unified.json rows[1416].source / rows[1416].valid_from
+1417:地域別最低賃金,厚労省 地域別最低賃金 H14,2002-10-01,rules_unified.json rows[1417].source / rows[1417].valid_from
+1418:地域別最低賃金,厚労省 地域別最低賃金 H15,2003-10-01,rules_unified.json rows[1418].source / rows[1418].valid_from
+1419:地域別最低賃金,厚労省 地域別最低賃金 H16,2004-10-01,rules_unified.json rows[1419].source / rows[1419].valid_from
+1420:地域別最低賃金,厚労省 地域別最低賃金 H17,2005-10-01,rules_unified.json rows[1420].source / rows[1420].valid_from
+1421:地域別最低賃金,厚労省 地域別最低賃金 H18,2006-10-01,rules_unified.json rows[1421].source / rows[1421].valid_from
+1422:地域別最低賃金,厚労省 地域別最低賃金 H19,2007-10-28,rules_unified.json rows[1422].source / rows[1422].valid_from
+1423:地域別最低賃金,厚労省 地域別最低賃金 H20,2008-10-31,rules_unified.json rows[1423].source / rows[1423].valid_from
+1424:地域別最低賃金,厚労省 地域別最低賃金 H21,2009-10-18,rules_unified.json rows[1424].source / rows[1424].valid_from
+1425:地域別最低賃金,厚労省 地域別最低賃金 H22,2010-11-05,rules_unified.json rows[1425].source / rows[1425].valid_from
+1426:地域別最低賃金,厚労省 地域別最低賃金 H23,2011-11-06,rules_unified.json rows[1426].source / rows[1426].valid_from
+1427:地域別最低賃金,厚労省 地域別最低賃金 H24,2012-10-25,rules_unified.json rows[1427].source / rows[1427].valid_from
+1428:地域別最低賃金,厚労省 地域別最低賃金 H25,2013-10-26,rules_unified.json rows[1428].source / rows[1428].valid_from
+1429:地域別最低賃金,厚労省 地域別最低賃金 H26,2014-10-24,rules_unified.json rows[1429].source / rows[1429].valid_from
+1430:地域別最低賃金,厚労省 地域別最低賃金 H27,2015-10-09,rules_unified.json rows[1430].source / rows[1430].valid_from
+1431:地域別最低賃金,厚労省 地域別最低賃金 H28,2016-10-01,rules_unified.json rows[1431].source / rows[1431].valid_from
+1432:地域別最低賃金,厚労省 地域別最低賃金 H29,2017-10-01,rules_unified.json rows[1432].source / rows[1432].valid_from
+1433:地域別最低賃金,厚労省 地域別最低賃金 H30,2018-10-03,rules_unified.json rows[1433].source / rows[1433].valid_from
+1434:地域別最低賃金,厚労省 地域別最低賃金 R1,2019-10-03,rules_unified.json rows[1434].source / rows[1434].valid_from
+1435:地域別最低賃金,厚労省 地域別最低賃金 R2,2020-10-03,rules_unified.json rows[1435].source / rows[1435].valid_from
+1436:地域別最低賃金,厚労省 地域別最低賃金 R3,2021-10-08,rules_unified.json rows[1436].source / rows[1436].valid_from
+1437:地域別最低賃金,厚労省 地域別最低賃金 R4,2022-10-06,rules_unified.json rows[1437].source / rows[1437].valid_from
+1438:地域別最低賃金,厚労省 地域別最低賃金 R5,2023-10-08,rules_unified.json rows[1438].source / rows[1438].valid_from
+1439:地域別最低賃金,厚労省 地域別最低賃金 R6,2024-10-09,rules_unified.json rows[1439].source / rows[1439].valid_from
+1440:地域別最低賃金,厚労省 地域別最低賃金 R7,2025-12-01,rules_unified.json rows[1440].source / rows[1440].valid_from
+1441:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1441].source / rows[1441].valid_from
+1442:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1442].source / rows[1442].valid_from
+1443:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1443].source / rows[1443].valid_from
+1444:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1444].source / rows[1444].valid_from
+1445:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1445].source / rows[1445].valid_from
+1446:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1446].source / rows[1446].valid_from
+1447:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1447].source / rows[1447].valid_from
+1448:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1448].source / rows[1448].valid_from
+1449:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1449].source / rows[1449].valid_from
+1450:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1450].source / rows[1450].valid_from
+1451:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1451].source / rows[1451].valid_from
+1452:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1452].source / rows[1452].valid_from
+1453:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1453].source / rows[1453].valid_from
+1454:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1454].source / rows[1454].valid_from
+1455:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1455].source / rows[1455].valid_from
+1456:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1456].source / rows[1456].valid_from
+1457:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1457].source / rows[1457].valid_from
+1458:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1458].source / rows[1458].valid_from
+1459:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1459].source / rows[1459].valid_from
+1460:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1460].source / rows[1460].valid_from
+1461:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1461].source / rows[1461].valid_from
+1462:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1462].source / rows[1462].valid_from
+1463:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1463].source / rows[1463].valid_from
+1464:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1464].source / rows[1464].valid_from
+1465:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1465].source / rows[1465].valid_from
+1466:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1466].source / rows[1466].valid_from
+1467:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1467].source / rows[1467].valid_from
+1468:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1468].source / rows[1468].valid_from
+1469:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1469].source / rows[1469].valid_from
+1470:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1470].source / rows[1470].valid_from
+1471:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1471].source / rows[1471].valid_from
+1472:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1472].source / rows[1472].valid_from
+1473:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1473].source / rows[1473].valid_from
+1474:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1474].source / rows[1474].valid_from
+1475:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1475].source / rows[1475].valid_from
+1476:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1476].source / rows[1476].valid_from
+1477:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1477].source / rows[1477].valid_from
+1478:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1478].source / rows[1478].valid_from
+1479:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1479].source / rows[1479].valid_from
+1480:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1480].source / rows[1480].valid_from
+1481:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1481].source / rows[1481].valid_from
+1482:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1482].source / rows[1482].valid_from
+1483:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1483].source / rows[1483].valid_from
+1484:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1484].source / rows[1484].valid_from
+1485:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1485].source / rows[1485].valid_from
+1486:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1486].source / rows[1486].valid_from
+1487:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1487].source / rows[1487].valid_from
+1488:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1488].source / rows[1488].valid_from
+1489:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1489].source / rows[1489].valid_from
+1490:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1490].source / rows[1490].valid_from
+1491:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1491].source / rows[1491].valid_from
+1492:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1492].source / rows[1492].valid_from
+1493:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1493].source / rows[1493].valid_from
+1494:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1494].source / rows[1494].valid_from
+1495:労災保険率,厚生労働省 労災保険率表(令和6年度~) / 労災保険率適用事業細目表,2024-04-01,rules_unified.json rows[1495].source / rows[1495].valid_from
+1496:消費税率_標準,国税庁 No.6303 消費税及び地方消費税の税率 / No.6102 消費税の軽減税率制度,1989-04-01,rules_unified.json rows[1496].source / rows[1496].valid_from
+1497:消費税率_標準,国税庁 No.6303 消費税及び地方消費税の税率 / No.6102 消費税の軽減税率制度,1997-04-01,rules_unified.json rows[1497].source / rows[1497].valid_from
+1498:消費税率_標準,国税庁 No.6303 消費税及び地方消費税の税率 / No.6102 消費税の軽減税率制度,2014-04-01,rules_unified.json rows[1498].source / rows[1498].valid_from
+1499:消費税率_標準,国税庁 No.6303 消費税及び地方消費税の税率 / No.6102 消費税の軽減税率制度,2019-10-01,rules_unified.json rows[1499].source / rows[1499].valid_from
+1500:消費税率_軽減,国税庁 No.6303 消費税及び地方消費税の税率 / No.6102 消費税の軽減税率制度,2019-10-01,rules_unified.json rows[1500].source / rows[1500].valid_from
+1501:賃金日額_下限,厚労省 基本手当日額の計算式及び金額 (001281483.pdf),2024-08-01,rules_unified.json rows[1501].source / rows[1501].valid_from
+1502:基本手当日額_計算式,厚労省 基本手当日額の計算式及び金額 (001281483.pdf),2024-08-01,rules_unified.json rows[1502].source / rows[1502].valid_from
+1503:賃金日額_上限,厚労省 基本手当日額の計算式及び金額 (001281483.pdf),2024-08-01,rules_unified.json rows[1503].source / rows[1503].valid_from
+1504:基本手当日額_上限,厚労省 基本手当日額の計算式及び金額 (001281483.pdf),2024-08-01,rules_unified.json rows[1504].source / rows[1504].valid_from
+1505:基本手当日額_計算式,厚労省 基本手当日額の計算式及び金額 (001281483.pdf),2024-08-01,rules_unified.json rows[1505].source / rows[1505].valid_from
+1506:賃金日額_上限,厚労省 基本手当日額の計算式及び金額 (001281483.pdf),2024-08-01,rules_unified.json rows[1506].source / rows[1506].valid_from
+1507:基本手当日額_上限,厚労省 基本手当日額の計算式及び金額 (001281483.pdf),2024-08-01,rules_unified.json rows[1507].source / rows[1507].valid_from
+1508:基本手当日額_計算式,厚労省 基本手当日額の計算式及び金額 (001281483.pdf),2024-08-01,rules_unified.json rows[1508].source / rows[1508].valid_from
+1509:賃金日額_上限,厚労省 基本手当日額の計算式及び金額 (001281483.pdf),2024-08-01,rules_unified.json rows[1509].source / rows[1509].valid_from
+1510:基本手当日額_上限,厚労省 基本手当日額の計算式及び金額 (001281483.pdf),2024-08-01,rules_unified.json rows[1510].source / rows[1510].valid_from
+1511:基本手当日額_計算式,厚労省 基本手当日額の計算式及び金額 (001281483.pdf),2024-08-01,rules_unified.json rows[1511].source / rows[1511].valid_from
+1512:賃金日額_上限,厚労省 基本手当日額の計算式及び金額 (001281483.pdf),2024-08-01,rules_unified.json rows[1512].source / rows[1512].valid_from
+1513:基本手当日額_上限,厚労省 基本手当日額の計算式及び金額 (001281483.pdf),2024-08-01,rules_unified.json rows[1513].source / rows[1513].valid_from
+1514:賃金日額_下限,厚労省 基本手当日額の計算式及び金額 (001520033.pdf),2025-08-01,rules_unified.json rows[1514].source / rows[1514].valid_from
+1515:基本手当日額_計算式,厚労省 基本手当日額の計算式及び金額 (001520033.pdf),2025-08-01,rules_unified.json rows[1515].source / rows[1515].valid_from
+1516:賃金日額_上限,厚労省 基本手当日額の計算式及び金額 (001520033.pdf),2025-08-01,rules_unified.json rows[1516].source / rows[1516].valid_from
+1517:基本手当日額_上限,厚労省 基本手当日額の計算式及び金額 (001520033.pdf),2025-08-01,rules_unified.json rows[1517].source / rows[1517].valid_from
+1518:基本手当日額_計算式,厚労省 基本手当日額の計算式及び金額 (001520033.pdf),2025-08-01,rules_unified.json rows[1518].source / rows[1518].valid_from
+1519:賃金日額_上限,厚労省 基本手当日額の計算式及び金額 (001520033.pdf),2025-08-01,rules_unified.json rows[1519].source / rows[1519].valid_from
+1520:基本手当日額_上限,厚労省 基本手当日額の計算式及び金額 (001520033.pdf),2025-08-01,rules_unified.json rows[1520].source / rows[1520].valid_from
+1521:基本手当日額_計算式,厚労省 基本手当日額の計算式及び金額 (001520033.pdf),2025-08-01,rules_unified.json rows[1521].source / rows[1521].valid_from
+1522:賃金日額_上限,厚労省 基本手当日額の計算式及び金額 (001520033.pdf),2025-08-01,rules_unified.json rows[1522].source / rows[1522].valid_from
+1523:基本手当日額_上限,厚労省 基本手当日額の計算式及び金額 (001520033.pdf),2025-08-01,rules_unified.json rows[1523].source / rows[1523].valid_from
+1524:基本手当日額_計算式,厚労省 基本手当日額の計算式及び金額 (001520033.pdf),2025-08-01,rules_unified.json rows[1524].source / rows[1524].valid_from
+1525:賃金日額_上限,厚労省 基本手当日額の計算式及び金額 (001520033.pdf),2025-08-01,rules_unified.json rows[1525].source / rows[1525].valid_from
+1526:基本手当日額_上限,厚労省 基本手当日額の計算式及び金額 (001520033.pdf),2025-08-01,rules_unified.json rows[1526].source / rows[1526].valid_from
+1527:賃金日額_下限,厚労省 基本手当日額の計算式及び金額 (001726936.pdf),2026-08-01,rules_unified.json rows[1527].source / rows[1527].valid_from
+1528:基本手当日額_計算式,厚労省 基本手当日額の計算式及び金額 (001726936.pdf),2026-08-01,rules_unified.json rows[1528].source / rows[1528].valid_from
+1529:賃金日額_上限,厚労省 基本手当日額の計算式及び金額 (001726936.pdf),2026-08-01,rules_unified.json rows[1529].source / rows[1529].valid_from
+1530:基本手当日額_上限,厚労省 基本手当日額の計算式及び金額 (001726936.pdf),2026-08-01,rules_unified.json rows[1530].source / rows[1530].valid_from
+1531:基本手当日額_計算式,厚労省 基本手当日額の計算式及び金額 (001726936.pdf),2026-08-01,rules_unified.json rows[1531].source / rows[1531].valid_from
+1532:賃金日額_上限,厚労省 基本手当日額の計算式及び金額 (001726936.pdf),2026-08-01,rules_unified.json rows[1532].source / rows[1532].valid_from
+1533:基本手当日額_上限,厚労省 基本手当日額の計算式及び金額 (001726936.pdf),2026-08-01,rules_unified.json rows[1533].source / rows[1533].valid_from
+1534:基本手当日額_計算式,厚労省 基本手当日額の計算式及び金額 (001726936.pdf),2026-08-01,rules_unified.json rows[1534].source / rows[1534].valid_from
+1535:賃金日額_上限,厚労省 基本手当日額の計算式及び金額 (001726936.pdf),2026-08-01,rules_unified.json rows[1535].source / rows[1535].valid_from
+1536:基本手当日額_上限,厚労省 基本手当日額の計算式及び金額 (001726936.pdf),2026-08-01,rules_unified.json rows[1536].source / rows[1536].valid_from
+1537:基本手当日額_計算式,厚労省 基本手当日額の計算式及び金額 (001726936.pdf),2026-08-01,rules_unified.json rows[1537].source / rows[1537].valid_from
+1538:賃金日額_上限,厚労省 基本手当日額の計算式及び金額 (001726936.pdf),2026-08-01,rules_unified.json rows[1538].source / rows[1538].valid_from
+1539:基本手当日額_上限,厚労省 基本手当日額の計算式及び金額 (001726936.pdf),2026-08-01,rules_unified.json rows[1539].source / rows[1539].valid_from
+1540:高年齢雇用継続給付_支給限度額,厚労省 支給限度額の変更 (001281481.pdf) 変更前欄,2023-08-01,rules_unified.json rows[1540].source / rows[1540].valid_from
+1541:高年齢雇用継続給付_支給限度額,厚労省 支給限度額の変更 (001281481.pdf),2024-08-01,rules_unified.json rows[1541].source / rows[1541].valid_from
+1542:高年齢雇用継続給付_最低限度額,厚労省 支給限度額の変更 (001281481.pdf) 変更前欄,2023-08-01,rules_unified.json rows[1542].source / rows[1542].valid_from
+1543:高年齢雇用継続給付_最低限度額,厚労省 支給限度額の変更 (001281481.pdf),2024-08-01,rules_unified.json rows[1543].source / rows[1543].valid_from
+1544:高年齢雇用継続給付_賃金月額上限,厚労省 支給限度額の変更 (001281481.pdf) 変更前欄,2023-08-01,rules_unified.json rows[1544].source / rows[1544].valid_from
+1545:高年齢雇用継続給付_賃金月額上限,厚労省 支給限度額の変更 (001281481.pdf),2024-08-01,rules_unified.json rows[1545].source / rows[1545].valid_from
+1546:高年齢雇用継続給付_賃金月額下限,厚労省 支給限度額の変更 (001281481.pdf) 変更前欄,2023-08-01,rules_unified.json rows[1546].source / rows[1546].valid_from
+1547:高年齢雇用継続給付_賃金月額下限,厚労省 支給限度額の変更 (001281481.pdf),2024-08-01,rules_unified.json rows[1547].source / rows[1547].valid_from
+1548:介護休業給付_支給限度額,厚労省 支給限度額の変更 (001281481.pdf) 変更前欄,2023-08-01,rules_unified.json rows[1548].source / rows[1548].valid_from
+1549:介護休業給付_支給限度額,厚労省 支給限度額の変更 (001281481.pdf),2024-08-01,rules_unified.json rows[1549].source / rows[1549].valid_from
+1550:出生時育児休業給付_支給上限額_67,厚労省 支給限度額の変更 (001281481.pdf) 変更前欄,2023-08-01,rules_unified.json rows[1550].source / rows[1550].valid_from
+1551:出生時育児休業給付_支給上限額_67,厚労省 支給限度額の変更 (001281481.pdf),2024-08-01,rules_unified.json rows[1551].source / rows[1551].valid_from
+1552:育児休業給付_支給上限額_67,厚労省 支給限度額の変更 (001281481.pdf) 変更前欄,2023-08-01,rules_unified.json rows[1552].source / rows[1552].valid_from
+1553:育児休業給付_支給上限額_67,厚労省 支給限度額の変更 (001281481.pdf),2024-08-01,rules_unified.json rows[1553].source / rows[1553].valid_from
+1554:育児休業給付_支給上限額_50,厚労省 支給限度額の変更 (001281481.pdf) 変更前欄,2023-08-01,rules_unified.json rows[1554].source / rows[1554].valid_from
+1555:育児休業給付_支給上限額_50,厚労省 支給限度額の変更 (001281481.pdf),2024-08-01,rules_unified.json rows[1555].source / rows[1555].valid_from
+1556:高年齢雇用継続給付_支給限度額,厚労省 支給限度額の変更 (001520023.pdf),2025-08-01,rules_unified.json rows[1556].source / rows[1556].valid_from
+1557:高年齢雇用継続給付_最低限度額,厚労省 支給限度額の変更 (001520023.pdf),2025-08-01,rules_unified.json rows[1557].source / rows[1557].valid_from
+1558:高年齢雇用継続給付_賃金月額上限,厚労省 支給限度額の変更 (001520023.pdf),2025-08-01,rules_unified.json rows[1558].source / rows[1558].valid_from
+1559:高年齢雇用継続給付_賃金月額下限,厚労省 支給限度額の変更 (001520023.pdf),2025-08-01,rules_unified.json rows[1559].source / rows[1559].valid_from
+1560:介護休業給付_支給限度額,厚労省 支給限度額の変更 (001520023.pdf),2025-08-01,rules_unified.json rows[1560].source / rows[1560].valid_from
+1561:出生時育児休業給付_支給上限額_67,厚労省 支給限度額の変更 (001520023.pdf),2025-08-01,rules_unified.json rows[1561].source / rows[1561].valid_from
+1562:育児休業給付_支給上限額_67,厚労省 支給限度額の変更 (001520023.pdf),2025-08-01,rules_unified.json rows[1562].source / rows[1562].valid_from
+1563:育児休業給付_支給上限額_50,厚労省 支給限度額の変更 (001520023.pdf),2025-08-01,rules_unified.json rows[1563].source / rows[1563].valid_from
+1564:出生後休業支援給付_支給上限額_13,厚労省 支給限度額の変更 (001520023.pdf) 変更前欄,2024-08-01,rules_unified.json rows[1564].source / rows[1564].valid_from
+1565:出生後休業支援給付_支給上限額_13,厚労省 支給限度額の変更 (001520023.pdf),2025-08-01,rules_unified.json rows[1565].source / rows[1565].valid_from
+1566:育児時短就業給付_支給限度額,厚労省 支給限度額の変更 (001520023.pdf) 変更前欄,2024-08-01,rules_unified.json rows[1566].source / rows[1566].valid_from
+1567:育児時短就業給付_支給限度額,厚労省 支給限度額の変更 (001520023.pdf),2025-08-01,rules_unified.json rows[1567].source / rows[1567].valid_from
+1568:育児時短就業給付_最低限度額,厚労省 支給限度額の変更 (001520023.pdf) 変更前欄,2024-08-01,rules_unified.json rows[1568].source / rows[1568].valid_from
+1569:育児時短就業給付_最低限度額,厚労省 支給限度額の変更 (001520023.pdf),2025-08-01,rules_unified.json rows[1569].source / rows[1569].valid_from
+1570:高年齢雇用継続給付_支給限度額,厚労省 支給限度額の変更 (001728499.pdf),2026-08-01,rules_unified.json rows[1570].source / rows[1570].valid_from
+1571:高年齢雇用継続給付_最低限度額,厚労省 支給限度額の変更 (001728499.pdf),2026-08-01,rules_unified.json rows[1571].source / rows[1571].valid_from
+1572:高年齢雇用継続給付_賃金月額上限,厚労省 支給限度額の変更 (001728499.pdf),2026-08-01,rules_unified.json rows[1572].source / rows[1572].valid_from
+1573:高年齢雇用継続給付_賃金月額下限,厚労省 支給限度額の変更 (001728499.pdf),2026-08-01,rules_unified.json rows[1573].source / rows[1573].valid_from
+1574:介護休業給付_支給限度額,厚労省 支給限度額の変更 (001728499.pdf),2026-08-01,rules_unified.json rows[1574].source / rows[1574].valid_from
+1575:介護休業給付_賃金月額上限,厚労省 支給限度額の変更 (001728499.pdf) 変更前欄,2025-08-01,rules_unified.json rows[1575].source / rows[1575].valid_from
+1576:介護休業給付_賃金月額上限,厚労省 支給限度額の変更 (001728499.pdf),2026-08-01,rules_unified.json rows[1576].source / rows[1576].valid_from
+1577:介護休業給付_賃金月額下限,厚労省 支給限度額の変更 (001728499.pdf) 変更前欄,2025-08-01,rules_unified.json rows[1577].source / rows[1577].valid_from
+1578:介護休業給付_賃金月額下限,厚労省 支給限度額の変更 (001728499.pdf),2026-08-01,rules_unified.json rows[1578].source / rows[1578].valid_from
+1579:出生時育児休業給付_支給上限額_67,厚労省 支給限度額の変更 (001728499.pdf),2026-08-01,rules_unified.json rows[1579].source / rows[1579].valid_from
+1580:育児休業給付_支給上限額_67,厚労省 支給限度額の変更 (001728499.pdf),2026-08-01,rules_unified.json rows[1580].source / rows[1580].valid_from
+1581:育児休業給付_支給上限額_50,厚労省 支給限度額の変更 (001728499.pdf),2026-08-01,rules_unified.json rows[1581].source / rows[1581].valid_from
+1582:育児休業給付_賃金月額上限,厚労省 支給限度額の変更 (001728499.pdf) 変更前欄,2025-08-01,rules_unified.json rows[1582].source / rows[1582].valid_from
+1583:育児休業給付_賃金月額上限,厚労省 支給限度額の変更 (001728499.pdf),2026-08-01,rules_unified.json rows[1583].source / rows[1583].valid_from
+1584:育児休業給付_賃金月額下限,厚労省 支給限度額の変更 (001728499.pdf) 変更前欄,2025-08-01,rules_unified.json rows[1584].source / rows[1584].valid_from
+1585:育児休業給付_賃金月額下限,厚労省 支給限度額の変更 (001728499.pdf),2026-08-01,rules_unified.json rows[1585].source / rows[1585].valid_from
+1586:出生後休業支援給付_支給上限額_13,厚労省 支給限度額の変更 (001728499.pdf),2026-08-01,rules_unified.json rows[1586].source / rows[1586].valid_from
+1587:育児時短就業給付_支給限度額,厚労省 支給限度額の変更 (001728499.pdf),2026-08-01,rules_unified.json rows[1587].source / rows[1587].valid_from
+1588:育児時短就業給付_最低限度額,厚労省 支給限度額の変更 (001728499.pdf),2026-08-01,rules_unified.json rows[1588].source / rows[1588].valid_from
+1589:所定給付日数,ハローワーク 基本手当の所定給付日数,2017-04-01,rules_unified.json rows[1589].source / rows[1589].valid_from
+1590:所定給付日数,ハローワーク 基本手当の所定給付日数,2017-04-01,rules_unified.json rows[1590].source / rows[1590].valid_from
+1591:所定給付日数,ハローワーク 基本手当の所定給付日数,2017-04-01,rules_unified.json rows[1591].source / rows[1591].valid_from
+1592:所定給付日数,ハローワーク 基本手当の所定給付日数,2017-04-01,rules_unified.json rows[1592].source / rows[1592].valid_from
+1593:所定給付日数,ハローワーク 基本手当の所定給付日数,2017-04-01,rules_unified.json rows[1593].source / rows[1593].valid_from
+1594:所定給付日数,ハローワーク 基本手当の所定給付日数,2017-04-01,rules_unified.json rows[1594].source / rows[1594].valid_from
+1595:所定給付日数,ハローワーク 基本手当の所定給付日数,2017-04-01,rules_unified.json rows[1595].source / rows[1595].valid_from
+1596:所定給付日数,ハローワーク 基本手当の所定給付日数,2017-04-01,rules_unified.json rows[1596].source / rows[1596].valid_from
+1597:所定給付日数,ハローワーク 基本手当の所定給付日数,2017-04-01,rules_unified.json rows[1597].source / rows[1597].valid_from
+1598:所定給付日数,ハローワーク 基本手当の所定給付日数,2017-04-01,rules_unified.json rows[1598].source / rows[1598].valid_from
+1599:所定給付日数,ハローワーク 基本手当の所定給付日数,2017-04-01,rules_unified.json rows[1599].source / rows[1599].valid_from
+1600:所定給付日数,ハローワーク 基本手当の所定給付日数,2017-04-01,rules_unified.json rows[1600].source / rows[1600].valid_from
+1601:所定給付日数,ハローワーク 基本手当の所定給付日数,2017-04-01,rules_unified.json rows[1601].source / rows[1601].valid_from
+1602:所定給付日数,ハローワーク 基本手当の所定給付日数,2017-04-01,rules_unified.json rows[1602].source / rows[1602].valid_from
+1603:所定給付日数,ハローワーク 基本手当の所定給付日数,2017-04-01,rules_unified.json rows[1603].source / rows[1603].valid_from
+1604:所定給付日数,ハローワーク 基本手当の所定給付日数,2017-04-01,rules_unified.json rows[1604].source / rows[1604].valid_from
+1605:所定給付日数,ハローワーク 基本手当の所定給付日数,2017-04-01,rules_unified.json rows[1605].source / rows[1605].valid_from
+1606:所定給付日数,ハローワーク 基本手当の所定給付日数,2017-04-01,rules_unified.json rows[1606].source / rows[1606].valid_from
+1607:所定給付日数,ハローワーク 基本手当の所定給付日数,2017-04-01,rules_unified.json rows[1607].source / rows[1607].valid_from
+1608:所定給付日数,ハローワーク 基本手当の所定給付日数,2017-04-01,rules_unified.json rows[1608].source / rows[1608].valid_from
+1609:所定給付日数,ハローワーク 基本手当の所定給付日数,2017-04-01,rules_unified.json rows[1609].source / rows[1609].valid_from
+1610:所定給付日数,ハローワーク 基本手当の所定給付日数,2017-04-01,rules_unified.json rows[1610].source / rows[1610].valid_from
+1611:所定給付日数,ハローワーク 基本手当の所定給付日数,2017-04-01,rules_unified.json rows[1611].source / rows[1611].valid_from
+1612:所定給付日数,ハローワーク 基本手当の所定給付日数,2017-04-01,rules_unified.json rows[1612].source / rows[1612].valid_from
+1613:所定給付日数,ハローワーク 基本手当の所定給付日数,2017-04-01,rules_unified.json rows[1613].source / rows[1613].valid_from
+1614:所定給付日数,ハローワーク 基本手当の所定給付日数,2017-04-01,rules_unified.json rows[1614].source / rows[1614].valid_from
+1615:所定給付日数,ハローワーク 基本手当の所定給付日数,2017-04-01,rules_unified.json rows[1615].source / rows[1615].valid_from
+1616:所定給付日数,ハローワーク 基本手当の所定給付日数,2017-04-01,rules_unified.json rows[1616].source / rows[1616].valid_from
+1617:所定給付日数,ハローワーク 基本手当の所定給付日数,2017-04-01,rules_unified.json rows[1617].source / rows[1617].valid_from
+1618:所定給付日数,ハローワーク 基本手当の所定給付日数,2017-04-01,rules_unified.json rows[1618].source / rows[1618].valid_from
+1619:所定給付日数,ハローワーク 基本手当の所定給付日数,2017-04-01,rules_unified.json rows[1619].source / rows[1619].valid_from
+1620:所定給付日数,ハローワーク 基本手当の所定給付日数,2017-04-01,rules_unified.json rows[1620].source / rows[1620].valid_from
+1621:所定給付日数,ハローワーク 基本手当の所定給付日数,2017-04-01,rules_unified.json rows[1621].source / rows[1621].valid_from
+1622:所定給付日数,ハローワーク 基本手当の所定給付日数,2017-04-01,rules_unified.json rows[1622].source / rows[1622].valid_from
+1623:所定給付日数,ハローワーク 基本手当の所定給付日数,2017-04-01,rules_unified.json rows[1623].source / rows[1623].valid_from
+1624:所定給付日数,ハローワーク 基本手当の所定給付日数,2017-04-01,rules_unified.json rows[1624].source / rows[1624].valid_from
+1625:所定給付日数,ハローワーク 基本手当の所定給付日数,2017-04-01,rules_unified.json rows[1625].source / rows[1625].valid_from
+1626:所定給付日数,ハローワーク 基本手当の所定給付日数,2017-04-01,rules_unified.json rows[1626].source / rows[1626].valid_from
+1627:所定給付日数,ハローワーク 基本手当の所定給付日数,2017-04-01,rules_unified.json rows[1627].source / rows[1627].valid_from
+1628:再評価率,日本年金機構 令和7年度再評価率 (7_kounen.pdf),2025-04-01,rules_unified.json rows[1628].source / rows[1628].valid_from
+1629:再評価率,日本年金機構 令和7年度再評価率 (7_kounen.pdf),2025-04-01,rules_unified.json rows[1629].source / rows[1629].valid_from
+1630:再評価率,日本年金機構 令和7年度再評価率 (7_kounen.pdf),2025-04-01,rules_unified.json rows[1630].source / rows[1630].valid_from
+1631:再評価率,日本年金機構 令和7年度再評価率 (7_kounen.pdf),2025-04-01,rules_unified.json rows[1631].source / rows[1631].valid_from
+1632:再評価率,日本年金機構 令和7年度再評価率 (7_kounen.pdf),2025-04-01,rules_unified.json rows[1632].source / rows[1632].valid_from
+1633:再評価率,日本年金機構 令和7年度再評価率 (7_kounen.pdf),2025-04-01,rules_unified.json rows[1633].source / rows[1633].valid_from
+1634:再評価率,日本年金機構 令和7年度再評価率 (7_kounen.pdf),2025-04-01,rules_unified.json rows[1634].source / rows[1634].valid_from
+1635:再評価率,日本年金機構 令和7年度再評価率 (7_kounen.pdf),2025-04-01,rules_unified.json rows[1635].source / rows[1635].valid_from
+1636:再評価率,日本年金機構 令和7年度再評価率 (7_kounen.pdf),2025-04-01,rules_unified.json rows[1636].source / rows[1636].valid_from
+1637:再評価率,日本年金機構 令和7年度再評価率 (7_kounen.pdf),2025-04-01,rules_unified.json rows[1637].source / rows[1637].valid_from
+1638:再評価率,日本年金機構 令和8年度再評価率 (8_kounen.pdf),2026-04-01,rules_unified.json rows[1638].source / rows[1638].valid_from
+1639:再評価率,日本年金機構 令和8年度再評価率 (8_kounen.pdf),2026-04-01,rules_unified.json rows[1639].source / rows[1639].valid_from
+1640:再評価率,日本年金機構 令和8年度再評価率 (8_kounen.pdf),2026-04-01,rules_unified.json rows[1640].source / rows[1640].valid_from
+1641:再評価率,日本年金機構 令和8年度再評価率 (8_kounen.pdf),2026-04-01,rules_unified.json rows[1641].source / rows[1641].valid_from
+1642:再評価率,日本年金機構 令和8年度再評価率 (8_kounen.pdf),2026-04-01,rules_unified.json rows[1642].source / rows[1642].valid_from
+1643:再評価率,日本年金機構 令和8年度再評価率 (8_kounen.pdf),2026-04-01,rules_unified.json rows[1643].source / rows[1643].valid_from
+1644:再評価率,日本年金機構 令和8年度再評価率 (8_kounen.pdf),2026-04-01,rules_unified.json rows[1644].source / rows[1644].valid_from
+1645:再評価率,日本年金機構 令和8年度再評価率 (8_kounen.pdf),2026-04-01,rules_unified.json rows[1645].source / rows[1645].valid_from
+1646:再評価率,日本年金機構 令和8年度再評価率 (8_kounen.pdf),2026-04-01,rules_unified.json rows[1646].source / rows[1646].valid_from
+1647:再評価率,日本年金機構 令和8年度再評価率 (8_kounen.pdf),2026-04-01,rules_unified.json rows[1647].source / rows[1647].valid_from
+1648:従前額保障_再評価率,日本年金機構 従前額保障の再評価率 (juzengaku.pdf),2025-04-01,rules_unified.json rows[1648].source / rows[1648].valid_from
+1649:老齢厚生年金_定額部分_単価,日本年金機構 定額部分の単価 (teigaku.pdf),2026-04-01,rules_unified.json rows[1649].source / rows[1649].valid_from
+1650:老齢厚生年金_定額部分_単価,日本年金機構 定額部分の単価 (teigaku.pdf),2026-04-01,rules_unified.json rows[1650].source / rows[1650].valid_from
+1651:老齢厚生年金_定額部分_乗率,日本年金機構 定額部分の乗率 (teigaku.pdf),2026-04-01,rules_unified.json rows[1651].source / rows[1651].valid_from
+1652:老齢厚生年金_定額部分_乗率,日本年金機構 定額部分の乗率 (teigaku.pdf),2026-04-01,rules_unified.json rows[1652].source / rows[1652].valid_from
+1653:老齢厚生年金_定額部分_乗率,日本年金機構 定額部分の乗率 (teigaku.pdf),2026-04-01,rules_unified.json rows[1653].source / rows[1653].valid_from
+1654:老齢厚生年金_定額部分_乗率,日本年金機構 定額部分の乗率 (teigaku.pdf),2026-04-01,rules_unified.json rows[1654].source / rows[1654].valid_from
+1655:老齢厚生年金_定額部分_乗率,日本年金機構 定額部分の乗率 (teigaku.pdf),2026-04-01,rules_unified.json rows[1655].source / rows[1655].valid_from
+1656:老齢厚生年金_定額部分_乗率,日本年金機構 定額部分の乗率 (teigaku.pdf),2026-04-01,rules_unified.json rows[1656].source / rows[1656].valid_from
+1657:老齢厚生年金_定額部分_乗率,日本年金機構 定額部分の乗率 (teigaku.pdf),2026-04-01,rules_unified.json rows[1657].source / rows[1657].valid_from
+1658:老齢厚生年金_定額部分_乗率,日本年金機構 定額部分の乗率 (teigaku.pdf),2026-04-01,rules_unified.json rows[1658].source / rows[1658].valid_from
+1659:老齢厚生年金_定額部分_乗率,日本年金機構 定額部分の乗率 (teigaku.pdf),2026-04-01,rules_unified.json rows[1659].source / rows[1659].valid_from
+1660:老齢厚生年金_定額部分_乗率,日本年金機構 定額部分の乗率 (teigaku.pdf),2026-04-01,rules_unified.json rows[1660].source / rows[1660].valid_from
+1661:老齢厚生年金_定額部分_乗率,日本年金機構 定額部分の乗率 (teigaku.pdf),2026-04-01,rules_unified.json rows[1661].source / rows[1661].valid_from
+1662:老齢厚生年金_定額部分_乗率,日本年金機構 定額部分の乗率 (teigaku.pdf),2026-04-01,rules_unified.json rows[1662].source / rows[1662].valid_from
+1663:老齢厚生年金_定額部分_乗率,日本年金機構 定額部分の乗率 (teigaku.pdf),2026-04-01,rules_unified.json rows[1663].source / rows[1663].valid_from
+1664:老齢厚生年金_定額部分_乗率,日本年金機構 定額部分の乗率 (teigaku.pdf),2026-04-01,rules_unified.json rows[1664].source / rows[1664].valid_from
+1665:老齢厚生年金_定額部分_乗率,日本年金機構 定額部分の乗率 (teigaku.pdf),2026-04-01,rules_unified.json rows[1665].source / rows[1665].valid_from
+1666:老齢厚生年金_定額部分_乗率,日本年金機構 定額部分の乗率 (teigaku.pdf),2026-04-01,rules_unified.json rows[1666].source / rows[1666].valid_from
+1667:老齢厚生年金_定額部分_乗率,日本年金機構 定額部分の乗率 (teigaku.pdf),2026-04-01,rules_unified.json rows[1667].source / rows[1667].valid_from
+1668:老齢厚生年金_定額部分_乗率,日本年金機構 定額部分の乗率 (teigaku.pdf),2026-04-01,rules_unified.json rows[1668].source / rows[1668].valid_from
+1669:老齢厚生年金_定額部分_乗率,日本年金機構 定額部分の乗率 (teigaku.pdf),2026-04-01,rules_unified.json rows[1669].source / rows[1669].valid_from
+1670:老齢厚生年金_定額部分_乗率,日本年金機構 定額部分の乗率 (teigaku.pdf),2026-04-01,rules_unified.json rows[1670].source / rows[1670].valid_from
+1671:老齢厚生年金_定額部分_乗率,日本年金機構 定額部分の乗率 (teigaku.pdf),2026-04-01,rules_unified.json rows[1671].source / rows[1671].valid_from
+1672:老齢基礎年金_満額_月額,厚労省 令和8年度の年金額改定について (mhlw_nenkin_r8_press.pdf),2026-04-01,rules_unified.json rows[1672].source / rows[1672].valid_from
+1673:老齢基礎年金_満額_月額,厚労省 令和8年度の年金額改定について (mhlw_nenkin_r8_press.pdf) 前年度欄,2025-04-01,rules_unified.json rows[1673].source / rows[1673].valid_from
+1674:老齢基礎年金_満額_月額,厚労省 令和8年度の年金額改定について (mhlw_nenkin_r8_press.pdf) ※1,2026-04-01,rules_unified.json rows[1674].source / rows[1674].valid_from
+1675:国民年金保険料_月額,厚労省 令和8年度の年金額改定について (mhlw_nenkin_r8_press.pdf),2026-04-01,rules_unified.json rows[1675].source / rows[1675].valid_from
+1676:国民年金保険料_月額,厚労省 令和8年度の年金額改定について (mhlw_nenkin_r8_press.pdf),2027-04-01,rules_unified.json rows[1676].source / rows[1676].valid_from
+1677:在職老齢年金_支給停止調整額,厚労省 令和8年度の年金額改定について (mhlw_nenkin_r8_press.pdf),2025-04-01,rules_unified.json rows[1677].source / rows[1677].valid_from
+1678:在職老齢年金_支給停止調整額,厚労省 令和8年度の年金額改定について (mhlw_nenkin_r8_press.pdf),2026-04-01,rules_unified.json rows[1678].source / rows[1678].valid_from
+1679:年金額改定率_対前年度_pct,厚労省 令和8年度の年金額改定について (mhlw_nenkin_r8_press.pdf),2026-04-01,rules_unified.json rows[1679].source / rows[1679].valid_from
+1680:年金額改定率_対前年度_pct,厚労省 令和8年度の年金額改定について (mhlw_nenkin_r8_press.pdf),2026-04-01,rules_unified.json rows[1680].source / rows[1680].valid_from
