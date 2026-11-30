@@ -86,6 +86,7 @@
 | 2026-11-27 | [式に書いてよい語の一覧が在っても式がその語を全部使っているとは限らないので、許した語と式に出てくる語を一語一行で並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/11/blog-post_27.html) | [`tools/allow_use`](tools/allow_use) |
 | 2026-11-28 | [年度の数表が替わっても全部の地域が同じ日に新しい行へ移るとは限らないので、切り替わりの途中の日ごとに前の行に居る地域を並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/11/blog-post_96.html) | [`tools/switch_lag`](tools/switch_lag) |
 | 2026-11-29 | [小数の誤差で端数が狂うと書いてあっても狂う向きが書かれたとおりとは限らないので、ちょうど半分の行を計算の順ごとに並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/11/blog-post_28.html) | [`tools/tie_side`](tools/tie_side) |
+| 2026-11-30 | [出典の欄に元号の年が書いてあっても行が始まる年と同じとは限らないので、年の印の書き方ごとに始まる年と並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/11/blog-post_29.html) | [`tools/era_shelf`](tools/era_shelf) |
 <!-- article-links:end -->
 
 ## この repo に入っているもの
