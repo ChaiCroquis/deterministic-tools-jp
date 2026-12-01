@@ -87,6 +87,7 @@
 | 2026-11-28 | [年度の数表が替わっても全部の地域が同じ日に新しい行へ移るとは限らないので、切り替わりの途中の日ごとに前の行に居る地域を並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/11/blog-post_96.html) | [`tools/switch_lag`](tools/switch_lag) |
 | 2026-11-29 | [小数の誤差で端数が狂うと書いてあっても狂う向きが書かれたとおりとは限らないので、ちょうど半分の行を計算の順ごとに並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/11/blog-post_28.html) | [`tools/tie_side`](tools/tie_side) |
 | 2026-11-30 | [出典の欄に元号の年が書いてあっても行が始まる年と同じとは限らないので、年の印の書き方ごとに始まる年と並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/11/blog-post_29.html) | [`tools/era_shelf`](tools/era_shelf) |
+| 2026-12-01 | [数表の版が替わって帯の数が同じでも同じ値が同じ帯に入るとは限らないので、前の版と後の版の境目を同じ軸に重ねて切れ目ごとに並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/11/blog-post_30.html) | [`tools/band_shift`](tools/band_shift) |
 <!-- article-links:end -->
 
 ## この repo に入っているもの
