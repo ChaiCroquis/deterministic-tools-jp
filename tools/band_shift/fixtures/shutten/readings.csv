@@ -1,0 +1,4 @@
+読み方,空の端,等号が空の表,根拠,出典
+Y1-開いている・以上と未満,開いている,下端は以上・上端は未満,"等級表を引く側の docstring に「半開区間 [下限, 上限)」と在り、端が None のときは条件を通す書き方になっている(コードの字からの私の読み。走らせて確かめてはいない)",sharoushi-rules formulas.py L19〜26
+Y2-書かれていない・以上と未満,書かれていない,下端は以上・上端は未満,足された帯の note に「下限/上限は政令で確認要」、その行の source に「政令未照合」と在る,rules_unified.json rows[347].payload.cells[32].note / rows[347].source
+Y3-開いている・決めない,開いている,決めない,等級表の cells には 下限 と 上限 の欄だけが在り、等号の欄が無い,rules_unified.json rows[95].payload.cells[0]
