@@ -1,0 +1,225 @@
+{
+ "article": "71_arg_shape.md",
+ "numbers": [
+  {
+   "value": "53",
+   "what": "登録した字の数(例に出る字 8 + 私が足した字 45)/ 型の軸の 5 つの和",
+   "source": "テスト実走 2026-12-02(tools/arg_shape、test_measure_table_size)"
+  },
+  {
+   "value": "45",
+   "what": "私が足した字の数",
+   "source": "テスト実走 2026-12-02(tools/arg_shape、test_measure_table_size)"
+  },
+  {
+   "value": "25",
+   "what": "登録した形の数",
+   "source": "テスト実走 2026-12-02(tools/arg_shape、test_measure_table_size)"
+  },
+  {
+   "value": "15",
+   "what": "Y1 で整数に落ちた字の数・文字列に残った字の数・区分 A の数 / Y3 で文字列に残った字の数",
+   "source": "テスト実走 2026-12-02(tools/arg_shape、test_measure_y1_types_and_classes, test_measure_y2_and_y3)"
+  },
+  {
+   "value": "11",
+   "what": "Y1 と Y3 で小数に落ちた字の数 / Y2 で整数に落ちた字の数",
+   "source": "テスト実走 2026-12-02(tools/arg_shape、test_measure_y1_types_and_classes, test_measure_y2_and_y3)"
+  },
+  {
+   "value": "23",
+   "what": "Y1 の区分 B の数",
+   "source": "テスト実走 2026-12-02(tools/arg_shape、test_measure_y1_types_and_classes)"
+  },
+  {
+   "value": "10",
+   "what": "Y1 と Y3 の区分 C の数(型に見えるのに文字列に残った字)/ 合成の表の Y1 の区分 B の数",
+   "source": "テスト実走 2026-12-02(tools/arg_shape、test_measure_y1_types_and_classes, test_measure_y1_b_by_type, test_measure_gousei)"
+  },
+  {
+   "value": "22",
+   "what": "Y1 で字に戻すと同じにならない印の数 / テストの数(22 passed)/ 合成の字の数",
+   "source": "テスト実走 2026-12-02(tools/arg_shape、test_measure_y1_types_and_classes, test_measure_gousei)/ python -m pytest tools/arg_shape -q の出力「22 passed」"
+  },
+  {
+   "value": "24",
+   "what": "読み手 3 つのあいだで型がそろわない字の数",
+   "source": "テスト実走 2026-12-02(tools/arg_shape、test_measure_y1_types_and_classes)"
+  },
+  {
+   "value": "29",
+   "what": "読み手 3 つで型がそろった字の数",
+   "source": "テスト実走 2026-12-02(tools/arg_shape、test_measure_y2_and_y3)"
+  },
+  {
+   "value": "36",
+   "what": "Y2 で文字列に残った字の数",
+   "source": "テスト実走 2026-12-02(tools/arg_shape、test_measure_y2_and_y3)"
+  },
+  {
+   "value": "17",
+   "what": "Y2 の区分 A の数",
+   "source": "テスト実走 2026-12-02(tools/arg_shape、test_measure_y2_and_y3)"
+  },
+  {
+   "value": "31",
+   "what": "Y2 の区分 C の数 / 字 99991231 が落ちた日付 9999-12-31 の日",
+   "source": "テスト実走 2026-12-02(tools/arg_shape、test_measure_y2_and_y3)/ arg_shape.py の実走出力 2026-12-02(t07 の値の字)"
+  },
+  {
+   "value": "19",
+   "what": "Y3 で整数に落ちた字の数・区分 A の数・区分 B の数・字に戻すと同じにならない印の数",
+   "source": "テスト実走 2026-12-02(tools/arg_shape、test_measure_y2_and_y3)"
+  },
+  {
+   "value": "10101",
+   "what": "Y3 で字 00010101 が落ちた整数",
+   "source": "テスト実走 2026-12-02(tools/arg_shape、test_measure_y2_and_y3)"
+  },
+  {
+   "value": "300",
+   "what": "性質テストが通す入力の数(max_examples)",
+   "source": "テスト実走 2026-12-02(tools/arg_shape、test_arg_shape_property.py の @settings(max_examples=300, derandomize=True))"
+  },
+  {
+   "value": "100000000",
+   "what": "数字だけの 8 桁の字の全体(年 0000〜9999)",
+   "source": "テスト実走 2026-12-02(tools/arg_shape、test_measure_eight_digits)"
+  },
+  {
+   "value": "3652059",
+   "what": "そのうち年月日に切って暦に在る日になる字の数",
+   "source": "テスト実走 2026-12-02(tools/arg_shape、test_measure_eight_digits)"
+  },
+  {
+   "value": "90000000",
+   "what": "年を 1000〜9999 に限った 8 桁の字の全体",
+   "source": "テスト実走 2026-12-02(tools/arg_shape、test_measure_eight_digits)"
+  },
+  {
+   "value": "3287182",
+   "what": "そのうち暦に在る日になる字の数",
+   "source": "テスト実走 2026-12-02(tools/arg_shape、test_measure_eight_digits)"
+  },
+  {
+   "value": "2000000",
+   "what": "年を 1900〜2099 に限った 8 桁の字の全体 / テストの側で 1 つずつ読ませた字の数",
+   "source": "テスト実走 2026-12-02(tools/arg_shape、test_measure_eight_digits, test_measure_eight_digits_brute_force)"
+  },
+  {
+   "value": "73049",
+   "what": "そのうち暦に在る日になる字の数(日数の差で数えた値と、1 つずつ読ませて数えた値)",
+   "source": "テスト実走 2026-12-02(tools/arg_shape、test_measure_eight_digits, test_measure_eight_digits_brute_force)"
+  },
+  {
+   "value": "1000",
+   "what": "数え上げの年の範囲の始め / 字 10000101 が落ちた日付 1000-01-01 の年",
+   "source": "テスト実走 2026-12-02(tools/arg_shape、test_measure_eight_digits)/ arg_shape.py の実走出力 2026-12-02(t06 の値の字)"
+  },
+  {
+   "value": "9999",
+   "what": "数え上げの年の範囲の終わり / 字 99991231 が落ちた日付の年",
+   "source": "テスト実走 2026-12-02(tools/arg_shape、test_measure_eight_digits)/ arg_shape.py の実走出力 2026-12-02(t07 の値の字)"
+  },
+  {
+   "value": "1900",
+   "what": "数え上げの年の範囲の始め",
+   "source": "テスト実走 2026-12-02(tools/arg_shape、test_measure_eight_digits)"
+  },
+  {
+   "value": "2099",
+   "what": "数え上げの年の範囲の終わり",
+   "source": "テスト実走 2026-12-02(tools/arg_shape、test_measure_eight_digits)"
+  },
+  {
+   "value": "12",
+   "what": "字 99991231 が落ちた日付 9999-12-31 の月",
+   "source": "arg_shape.py の実走出力 2026-12-02(t07 の値の字)"
+  },
+  {
+   "value": "0001",
+   "what": "字 00010101 が落ちた日付 0001-01-01 の年",
+   "source": "テスト実走 2026-12-02(tools/arg_shape、test_measure_y1_dates)"
+  },
+  {
+   "value": "01",
+   "what": "落ちた日付 0001-01-01・1000-01-01 の月と日 / 登録した字 2026/06/01 の一部",
+   "source": "テスト実走 2026-12-02(tools/arg_shape、test_measure_y1_dates)/ tools/arg_shape/fixtures/shutten/ji.csv(登録者が足した字。fixtures/make_fixtures.py が書き出す)"
+  },
+  {
+   "value": "06",
+   "what": "登録した字 2026/06/01 の一部",
+   "source": "tools/arg_shape/fixtures/shutten/ji.csv(登録者が足した字。fixtures/make_fixtures.py が書き出す) t10"
+  },
+  {
+   "value": "00",
+   "what": "登録した字 2026-06-01T00:00:00 の一部",
+   "source": "tools/arg_shape/fixtures/shutten/ji.csv(登録者が足した字。fixtures/make_fixtures.py が書き出す) t13"
+  },
+  {
+   "value": "13",
+   "what": "登録した字 20261301 の月の部分",
+   "source": "tools/arg_shape/fixtures/shutten/ji.csv(登録者が足した字。fixtures/make_fixtures.py が書き出す) t02"
+  },
+  {
+   "value": "312",
+   "what": "登録した字 312_000 の一部",
+   "source": "tools/arg_shape/fixtures/shutten/ji.csv(登録者が足した字。fixtures/make_fixtures.py が書き出す) n02"
+  },
+  {
+   "value": "20260601",
+   "what": "登録した字(数字だけの 8 桁で、暦に在る日)",
+   "source": "tools/arg_shape/fixtures/shutten/ji.csv(登録者が足した字。fixtures/make_fixtures.py が書き出す) t01"
+  },
+  {
+   "value": "20261301",
+   "what": "登録した字(数字だけの 8 桁で、月が 13)",
+   "source": "tools/arg_shape/fixtures/shutten/ji.csv(登録者が足した字。fixtures/make_fixtures.py が書き出す) t02"
+  },
+  {
+   "value": "20260230",
+   "what": "登録した字(数字だけの 8 桁で、暦に無い日)",
+   "source": "tools/arg_shape/fixtures/shutten/ji.csv(登録者が足した字。fixtures/make_fixtures.py が書き出す) t03"
+  },
+  {
+   "value": "12345678",
+   "what": "登録した字(数字だけの 8 桁)",
+   "source": "tools/arg_shape/fixtures/shutten/ji.csv(登録者が足した字。fixtures/make_fixtures.py が書き出す) t04"
+  },
+  {
+   "value": "00010101",
+   "what": "登録した字(数字だけの 8 桁で、頭が 0)",
+   "source": "tools/arg_shape/fixtures/shutten/ji.csv(登録者が足した字。fixtures/make_fixtures.py が書き出す) t05"
+  },
+  {
+   "value": "10000101",
+   "what": "登録した字(数字だけの 8 桁)",
+   "source": "tools/arg_shape/fixtures/shutten/ji.csv(登録者が足した字。fixtures/make_fixtures.py が書き出す) t06"
+  },
+  {
+   "value": "99991231",
+   "what": "登録した字(数字だけの 8 桁)",
+   "source": "tools/arg_shape/fixtures/shutten/ji.csv(登録者が足した字。fixtures/make_fixtures.py が書き出す) t07"
+  },
+  {
+   "value": "312000",
+   "what": "呼び出しの例の字(報酬月額=312000)/ 登録した字 312,000 / 全角・頭に 0 の字が落ちた整数",
+   "source": "sharoushi-rules README.md L25(verbatim)/ テスト実走 2026-12-02(tools/arg_shape、test_measure_y1_b_by_type)"
+  },
+  {
+   "value": "３１２０００",
+   "what": "登録した字(全角の数字)",
+   "source": "tools/arg_shape/fixtures/shutten/ji.csv(登録者が足した字。fixtures/make_fixtures.py が書き出す) n01"
+  },
+  {
+   "value": "0312000",
+   "what": "登録した字(頭に 0)",
+   "source": "tools/arg_shape/fixtures/shutten/ji.csv(登録者が足した字。fixtures/make_fixtures.py が書き出す) n09"
+  },
+  {
+   "value": "2026",
+   "what": "登録した字 2026-W23-1・2026W231・2026/06/01・2026-6-1 の年の部分",
+   "source": "tools/arg_shape/fixtures/shutten/ji.csv(登録者が足した字。fixtures/make_fixtures.py が書き出す) t08〜t11"
+  }
+ ]
+}
