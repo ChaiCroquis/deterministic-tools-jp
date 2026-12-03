@@ -89,6 +89,7 @@
 | 2026-11-30 | [出典の欄に元号の年が書いてあっても行が始まる年と同じとは限らないので、年の印の書き方ごとに始まる年と並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/11/blog-post_29.html) | [`tools/era_shelf`](tools/era_shelf) |
 | 2026-12-01 | [数表の版が替わって帯の数が同じでも同じ値が同じ帯に入るとは限らないので、前の版と後の版の境目を同じ軸に重ねて切れ目ごとに並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/11/blog-post_30.html) | [`tools/band_shift`](tools/band_shift) |
 | 2026-12-02 | [呼び出しの値は日付と数値と真偽と文字列に読むと書いてあっても渡した字がそのとおりの型に落ちるとは限らないので、字の形の軸で並べ直して落ちる型を横に置く](https://chronicles-of-solo-parenting.blogspot.com/2026/12/blog-post.html) | [`tools/arg_shape`](tools/arg_shape) |
+| 2026-12-03 | [道具は統一行を引くと書いてあっても本番と呼ばれたファイルを開いているとは限らないので、入口から開くファイルまでを下の層へ辿って並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/12/blog-post_02.html) | [`tools/open_trail`](tools/open_trail) |
 <!-- article-links:end -->
 
 ## この repo に入っているもの
