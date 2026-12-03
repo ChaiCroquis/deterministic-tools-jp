@@ -1,0 +1,5 @@
+入口のid,起点,呼び方,出典
+N1,rules_cli.py main,python rules_cli.py resolve <rule> k=v ... [--as-of D],sharoushi-rules rules_cli.py L7(list / compute / status / formulas も同じ main を通る。L6〜L10)
+N2,pipeline.py,スケジューラが `pipeline.py` を週 1 回実行,sharoushi-rules README.md L33
+N3,unify.py(単体),python unify.py(環境変数を渡さずに単体で走らせる。私が足した入口),sharoushi-rules unify.py L254(関数の外に書く行が在る)
+N4,formulas.py(単体),python formulas.py(環境変数を渡さずに単体で走らせる。私が足した入口),sharoushi-rules formulas.py L204

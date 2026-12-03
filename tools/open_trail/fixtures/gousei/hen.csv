@@ -1,0 +1,15 @@
+辺のid,上,下,辺の種類,条件,出典
+g01,hiku.py,daicho.json,読むために開く,,hiku.py L12
+g02,shiraberu.py,kumu.py,取り込む,環境変数 KAKISAKI が無ければ kari.json を入れる,shiraberu.py L8
+g03,kumu.py,uketori.csv,読むために開く,,kumu.py L20
+g04,kumu.py,kari.json,書くために開く,書き先は KAKISAKI の値,kumu.py L31
+g05,kumu.py,daicho.json,名前だけ,,kumu.py L5
+g06,kousin.py,daicho.json,読むために開く,在るとき,kousin.py L40
+g07,kousin.py,furui.json,移す・写す,正本から写す,kousin.py L52
+g08,kousin.py,daicho.json,移す・写す,仮の名前から移す,kousin.py L53
+g09,kousin.py,kiroku.log,書くために開く,,kousin.py L60
+g10,kousin.py,mawaru_a.py,起動する,,kousin.py L33
+g11,mawaru_a.py,mawaru_b.py,取り込む,,mawaru_a.py L2
+g12,mawaru_b.py,mawaru_a.py,取り込む,try の中,mawaru_b.py L3
+g13,mawaru_b.py,uketori.csv,読むために開く,,mawaru_b.py L9
+g14,kaku.py,kiroku.log,書くために開く,,kaku.py L7

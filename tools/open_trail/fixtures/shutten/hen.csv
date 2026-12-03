@@ -1,0 +1,73 @@
+辺のid,上,下,辺の種類,条件,出典
+c01,rules_cli.py main,unify.py(rules_cli.py が取り込む),取り込む,命令の分岐(L62)より前の行。L20 が RULES_OUT を setdefault で rules_unified.cli-tmp.json にしている,sharoushi-rules rules_cli.py L59
+c02,rules_cli.py main,formulas.py(rules_cli.py が取り込む),取り込む,命令の分岐(L62)より前の行,sharoushi-rules rules_cli.py L59
+c03,rules_cli.py main,manifest.json,読むために開く,"cmd == ""status"" の分岐(L80)の中。ファイルが在るとき",sharoushi-rules rules_cli.py L81
+c04,rules_cli.py main,jp-payroll-mcp/src/data/freshness.json,読むために開く,"cmd == ""status"" の分岐(L80)の中",sharoushi-rules rules_cli.py L82
+c05,rules_cli.py main,sources_manifest.json,読むために開く,"cmd == ""status"" の分岐(L80)の中",sharoushi-rules rules_cli.py L83
+p01,pipeline.py,sources_manifest.json,読むために開く,,sharoushi-rules pipeline.py L29
+p02,pipeline.py,jp-payroll-mcp/src/data/insurance-r8.json,読むために開く,指紋を取るために開く。名前は DATA_FILES(L22),sharoushi-rules pipeline.py L100(sha の read_bytes は L24)
+p03,pipeline.py,jp-payroll-mcp/src/data/employment-insurance.json,読むために開く,指紋を取るために開く。名前は DATA_FILES(L22),sharoushi-rules pipeline.py L100(sha の read_bytes は L24)
+p04,pipeline.py,jp-payroll-mcp/src/data/minimum-wage.json,読むために開く,指紋を取るために開く。名前は DATA_FILES(L22),sharoushi-rules pipeline.py L100(sha の read_bytes は L24)
+p05,pipeline.py,jp-payroll-mcp/src/data/workers-comp-r6.json,読むために開く,指紋を取るために開く。名前は DATA_FILES(L22),sharoushi-rules pipeline.py L100(sha の read_bytes は L24)
+p06,pipeline.py,jp-payroll-mcp/src/data/consumption-tax.json,読むために開く,指紋を取るために開く。名前は DATA_FILES(L22),sharoushi-rules pipeline.py L100(sha の read_bytes は L24)
+p07,pipeline.py,jp-payroll-mcp/src/data/freshness.json,読むために開く,指紋を取るために開く。名前は DATA_FILES(L22),sharoushi-rules pipeline.py L100(sha の read_bytes は L24)
+p08,pipeline.py,extract_kyoukaikenpo.py,起動する,sources_manifest.json の extractor の欄に名前が在るとき(L82〜L83)。子の実行すべてに RULES_OUT = rules_unified.stage.json を渡す(L26),sharoushi-rules pipeline.py L84(3 本の名前は README.md L16)
+p09,pipeline.py,extract_koyou.py,起動する,sources_manifest.json の extractor の欄に名前が在るとき(L82〜L83)。子の実行すべてに RULES_OUT = rules_unified.stage.json を渡す(L26),sharoushi-rules pipeline.py L84(3 本の名前は README.md L16)
+p10,pipeline.py,extract_nenkin.py,起動する,sources_manifest.json の extractor の欄に名前が在るとき(L82〜L83)。子の実行すべてに RULES_OUT = rules_unified.stage.json を渡す(L26),sharoushi-rules pipeline.py L84(3 本の名前は README.md L16)
+p11,pipeline.py,unify.py(pipeline.py の子),起動する,子の実行すべてに RULES_OUT = rules_unified.stage.json を渡す(L26),sharoushi-rules pipeline.py L103
+p12,pipeline.py,formulas.py(pipeline.py の子),起動する,子の実行すべてに RULES_OUT = rules_unified.stage.json を渡す(L26),sharoushi-rules pipeline.py L110
+p13,pipeline.py,rules_unified.stage.json,読むために開く,,sharoushi-rules pipeline.py L116
+p14,pipeline.py,rules_unified.json,読むために開く,OUT.exists() のとき(L117),sharoushi-rules pipeline.py L118
+p15,pipeline.py,rules_unified.json,読むために開く,OUT.exists() のとき。shutil.copy の写し元,sharoushi-rules pipeline.py L135
+p16,pipeline.py,rules_unified.prev.json,移す・写す,OUT.exists() のとき。rules_unified.json から写す,sharoushi-rules pipeline.py L135
+p17,pipeline.py,rules_unified.stage.json,移す・写す,shutil.move の移す元,sharoushi-rules pipeline.py L136
+p18,pipeline.py,rules_unified.json,移す・写す,rules_unified.stage.json から移す,sharoushi-rules pipeline.py L136
+p19,pipeline.py,rules_unified.json,読むために開く,,sharoushi-rules pipeline.py L137
+p20,pipeline.py,rules_unified.json,読むために開く,指紋を取るために開く,sharoushi-rules pipeline.py L138(sha の read_bytes は L24)
+p21,pipeline.py,manifest.json,書くために開く,,sharoushi-rules pipeline.py L143
+p22,pipeline.py,CHANGELOG.jsonl,書くために開く,追記,sharoushi-rules pipeline.py L144
+x01,extract_kyoukaikenpo.py,sources/kyoukaikenpo/extracted.json,書くために開く,,sharoushi-rules extract_kyoukaikenpo.py L105
+x02,extract_koyou.py,sources/mhlw/extracted_koyou.json,書くために開く,,sharoushi-rules extract_koyou.py L155
+x03,extract_nenkin.py,sources/nenkin/extracted_nenkin.json,書くために開く,,sharoushi-rules extract_nenkin.py L126
+uc01,unify.py(rules_cli.py が取り込む),jp-payroll-mcp/src/data/freshness.json,読むために開く,,sharoushi-rules unify.py L73(load は L20)
+uc02,unify.py(rules_cli.py が取り込む),sources/kyoukaikenpo/extracted.json,読むために開く,,sharoushi-rules unify.py L88
+uc03,unify.py(rules_cli.py が取り込む),jp-payroll-mcp/src/data/employment-insurance.json,読むために開く,,sharoushi-rules unify.py L126(load は L20)
+uc04,unify.py(rules_cli.py が取り込む),jp-payroll-mcp/src/data/minimum-wage.json,読むために開く,,sharoushi-rules unify.py L136(load は L20)
+uc05,unify.py(rules_cli.py が取り込む),jp-payroll-mcp/src/data/workers-comp-r6.json,読むために開く,,sharoushi-rules unify.py L146(load は L20)
+uc06,unify.py(rules_cli.py が取り込む),jp-payroll-mcp/src/data/consumption-tax.json,読むために開く,,sharoushi-rules unify.py L152(load は L20)
+uc07,unify.py(rules_cli.py が取り込む),sources/mhlw/extracted_koyou.json,読むために開く,,sharoushi-rules unify.py L161
+uc08,unify.py(rules_cli.py が取り込む),sources/nenkin/extracted_nenkin.json,読むために開く,,sharoushi-rules unify.py L203
+uc09,unify.py(rules_cli.py が取り込む),rules_unified.cli-tmp.json,書くために開く,書き先は RULES_OUT が在ればその値(L17)。rules_cli.py L20 の setdefault が入れる値を書き先として起こした。外から RULES_OUT が渡されていれば別の先になる,sharoushi-rules unify.py L254(書き先を決めるのは L17)
+uc10,unify.py(rules_cli.py が取り込む),jp-payroll-mcp/src/data/insurance-r8.json,読むために開く,try の中。FileNotFoundError なら飛ばす(L287),sharoushi-rules unify.py L280(load は L20)
+uc11,unify.py(rules_cli.py が取り込む),jp-payroll-mcp/test/official-fixture.json,名前だけ,FIX に名前を置く行だけで、FIX を使う行は無い,sharoushi-rules unify.py L16
+us01,unify.py(pipeline.py の子),jp-payroll-mcp/src/data/freshness.json,読むために開く,,sharoushi-rules unify.py L73(load は L20)
+us02,unify.py(pipeline.py の子),sources/kyoukaikenpo/extracted.json,読むために開く,,sharoushi-rules unify.py L88
+us03,unify.py(pipeline.py の子),jp-payroll-mcp/src/data/employment-insurance.json,読むために開く,,sharoushi-rules unify.py L126(load は L20)
+us04,unify.py(pipeline.py の子),jp-payroll-mcp/src/data/minimum-wage.json,読むために開く,,sharoushi-rules unify.py L136(load は L20)
+us05,unify.py(pipeline.py の子),jp-payroll-mcp/src/data/workers-comp-r6.json,読むために開く,,sharoushi-rules unify.py L146(load は L20)
+us06,unify.py(pipeline.py の子),jp-payroll-mcp/src/data/consumption-tax.json,読むために開く,,sharoushi-rules unify.py L152(load は L20)
+us07,unify.py(pipeline.py の子),sources/mhlw/extracted_koyou.json,読むために開く,,sharoushi-rules unify.py L161
+us08,unify.py(pipeline.py の子),sources/nenkin/extracted_nenkin.json,読むために開く,,sharoushi-rules unify.py L203
+us09,unify.py(pipeline.py の子),rules_unified.stage.json,書くために開く,書き先は RULES_OUT が在ればその値(L17)。pipeline.py L26 が子に渡す値を書き先として起こした,sharoushi-rules unify.py L254(書き先を決めるのは L17)
+us10,unify.py(pipeline.py の子),jp-payroll-mcp/src/data/insurance-r8.json,読むために開く,try の中。FileNotFoundError なら飛ばす(L287),sharoushi-rules unify.py L280(load は L20)
+us11,unify.py(pipeline.py の子),jp-payroll-mcp/test/official-fixture.json,名前だけ,FIX に名前を置く行だけで、FIX を使う行は無い,sharoushi-rules unify.py L16
+uo01,unify.py(単体),jp-payroll-mcp/src/data/freshness.json,読むために開く,,sharoushi-rules unify.py L73(load は L20)
+uo02,unify.py(単体),sources/kyoukaikenpo/extracted.json,読むために開く,,sharoushi-rules unify.py L88
+uo03,unify.py(単体),jp-payroll-mcp/src/data/employment-insurance.json,読むために開く,,sharoushi-rules unify.py L126(load は L20)
+uo04,unify.py(単体),jp-payroll-mcp/src/data/minimum-wage.json,読むために開く,,sharoushi-rules unify.py L136(load は L20)
+uo05,unify.py(単体),jp-payroll-mcp/src/data/workers-comp-r6.json,読むために開く,,sharoushi-rules unify.py L146(load は L20)
+uo06,unify.py(単体),jp-payroll-mcp/src/data/consumption-tax.json,読むために開く,,sharoushi-rules unify.py L152(load は L20)
+uo07,unify.py(単体),sources/mhlw/extracted_koyou.json,読むために開く,,sharoushi-rules unify.py L161
+uo08,unify.py(単体),sources/nenkin/extracted_nenkin.json,読むために開く,,sharoushi-rules unify.py L203
+uo09,unify.py(単体),rules_unified.json,書くために開く,書き先は RULES_OUT が無いか空なら rules_unified.json(L17)。その場合を起こした,sharoushi-rules unify.py L254(書き先を決めるのは L17)
+uo10,unify.py(単体),jp-payroll-mcp/src/data/insurance-r8.json,読むために開く,try の中。FileNotFoundError なら飛ばす(L287),sharoushi-rules unify.py L280(load は L20)
+uo11,unify.py(単体),jp-payroll-mcp/test/official-fixture.json,名前だけ,FIX に名前を置く行だけで、FIX を使う行は無い,sharoushi-rules unify.py L16
+fc01,formulas.py(rules_cli.py が取り込む),rules_unified.json,名前だけ,load_rows の引数 path の既定値。関数の中で path は使われない,sharoushi-rules formulas.py L140
+fs01,formulas.py(pipeline.py の子),rules_unified.json,名前だけ,load_rows の引数 path の既定値。関数の中で path は使われない,sharoushi-rules formulas.py L140
+fs02,formulas.py(pipeline.py の子),unify.py(pipeline.py の子),取り込む,main が呼ぶ load_rows(L145)の中の import unify,sharoushi-rules formulas.py L141
+fs03,formulas.py(pipeline.py の子),formulas.json,書くために開く,,sharoushi-rules formulas.py L199
+fs04,formulas.py(pipeline.py の子),formulas.json,書くために開く,,sharoushi-rules formulas.py L201
+fo01,formulas.py(単体),rules_unified.json,名前だけ,load_rows の引数 path の既定値。関数の中で path は使われない,sharoushi-rules formulas.py L140
+fo02,formulas.py(単体),unify.py(単体),取り込む,main が呼ぶ load_rows(L145)の中の import unify,sharoushi-rules formulas.py L141
+fo03,formulas.py(単体),formulas.json,書くために開く,,sharoushi-rules formulas.py L199
+fo04,formulas.py(単体),formulas.json,書くために開く,,sharoushi-rules formulas.py L201

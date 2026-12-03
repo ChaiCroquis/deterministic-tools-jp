@@ -1,0 +1,6 @@
+記載のid,文書,入口,ファイル,記載の種類,記載,出典
+k1,tebiki.md,,daicho.json,役の名前,daicho.json | 正本,tebiki.md L4
+k2,tebiki.md,,daicho.json,守ると書いた,検査に落ちたら正本は前のまま,tebiki.md L9
+k3,tebiki.md,,furui.json,役の名前,furui.json | 控え,tebiki.md L5
+k4,tebiki.md,G3,kiroku.log,書き先,kousin.py が記録を書く,tebiki.md L6
+k5,tebiki.md,G1,daicho.json,読み先,hiku.py は正本を読む,tebiki.md L7

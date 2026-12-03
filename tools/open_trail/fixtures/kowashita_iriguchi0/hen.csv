@@ -1,0 +1,8 @@
+辺のid,上,下,辺の種類,条件,出典
+h1,hiku.py,daicho.json,読むために開く,,hiku.py L12
+h2,hiku.py,uketori.csv,読むために開く,,
+h3,hiku.py,kari.json,書くために開く,,hiku.py L20
+h3,hiku.py,kiroku.log,書くために開く,,hiku.py L21
+h4,hiku.py,furui.json,のぞく,,hiku.py L22
+h5,hiku.py,wa_a.py,取り込む,,hiku.py L2
+h6,wa_a.py,hiku.py,取り込む,,wa_a.py L2

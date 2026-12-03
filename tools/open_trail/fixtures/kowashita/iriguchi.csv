@@ -1,0 +1,4 @@
+入口のid,起点,呼び方,出典
+E1,hiku.py,python hiku.py,tebiki.md L12
+E2,inai.py,python inai.py,tebiki.md L13
+E3,hiku.py,python hiku.py --betsu,

@@ -1,0 +1,23 @@
+記載のid,文書,入口,ファイル,記載の種類,記載,出典
+K01,README.md,,rules_unified.json,守ると書いた,検証に落ちれば `manifest.json.status = failed`、本番 `rules_unified.json` は前回のまま,sharoushi-rules README.md L34
+K02,STATUS_2026-09-20.md,,rules_unified.json,守ると書いた,失敗したら本番 rules_unified.json は前回のまま,sharoushi-rules STATUS_2026-09-20.md L51
+K03,STATUS_2026-09-20.md,,rules_unified.json,役の名前,`rules_unified.json` / `rules_unified.prev.json` | 本番 / 前回,sharoushi-rules STATUS_2026-09-20.md L163
+K04,STATUS_2026-09-20.md,,rules_unified.prev.json,役の名前,`rules_unified.json` / `rules_unified.prev.json` | 本番 / 前回,sharoushi-rules STATUS_2026-09-20.md L163
+K05,README.md,N2,rules_unified.json,書き先,`unify.py` | 抽出 JSON (自前 3 本 + 上流) → 統一行 `rules_unified.json`,sharoushi-rules README.md L10(実行者の列は pipeline)
+K06,README.md,N2,sources/kyoukaikenpo/extracted.json,読み先,`unify.py` | 抽出 JSON (自前 3 本 + 上流) → 統一行 `rules_unified.json`,sharoushi-rules README.md L10(「自前 3 本」を名前に開いたのは私。名前は STATUS_2026-09-20.md L164)
+K07,README.md,N2,sources/mhlw/extracted_koyou.json,読み先,`unify.py` | 抽出 JSON (自前 3 本 + 上流) → 統一行 `rules_unified.json`,sharoushi-rules README.md L10(「自前 3 本」を名前に開いたのは私。名前は STATUS_2026-09-20.md L165)
+K08,README.md,N2,sources/nenkin/extracted_nenkin.json,読み先,`unify.py` | 抽出 JSON (自前 3 本 + 上流) → 統一行 `rules_unified.json`,sharoushi-rules README.md L10(「自前 3 本」を名前に開いたのは私。名前は STATUS_2026-09-20.md L166)
+K09,README.md,N2,sources/kyoukaikenpo/extracted.json,書き先,`extract_kyoukaikenpo.py` / `extract_koyou.py` / `extract_nenkin.py` | 公式 xlsx / PDF / HTML → `sources/*/extracted*.json`,sharoushi-rules README.md L16(* を名前に開いたのは私。名前は STATUS_2026-09-20.md L164)
+K10,README.md,N2,sources/mhlw/extracted_koyou.json,書き先,`extract_kyoukaikenpo.py` / `extract_koyou.py` / `extract_nenkin.py` | 公式 xlsx / PDF / HTML → `sources/*/extracted*.json`,sharoushi-rules README.md L16(* を名前に開いたのは私。名前は STATUS_2026-09-20.md L165)
+K11,README.md,N2,sources/nenkin/extracted_nenkin.json,書き先,`extract_kyoukaikenpo.py` / `extract_koyou.py` / `extract_nenkin.py` | 公式 xlsx / PDF / HTML → `sources/*/extracted*.json`,sharoushi-rules README.md L16(* を名前に開いたのは私。名前は STATUS_2026-09-20.md L166)
+K12,README.md,N2,jp-payroll-mcp/src/data/insurance-r8.json,読み先,`jp-payroll-mcp/` | 上流 clone (MIT)。script は実行しない、`src/data/*.json` を読むだけ (協会けんぽは照合専用),sharoushi-rules README.md L18(* を 6 本の名前に開いたのは私。名前は pipeline.py L22)
+K13,README.md,N2,jp-payroll-mcp/src/data/employment-insurance.json,読み先,`jp-payroll-mcp/` | 上流 clone (MIT)。script は実行しない、`src/data/*.json` を読むだけ (協会けんぽは照合専用),sharoushi-rules README.md L18(* を 6 本の名前に開いたのは私。名前は pipeline.py L22)
+K14,README.md,N2,jp-payroll-mcp/src/data/minimum-wage.json,読み先,`jp-payroll-mcp/` | 上流 clone (MIT)。script は実行しない、`src/data/*.json` を読むだけ (協会けんぽは照合専用),sharoushi-rules README.md L18(* を 6 本の名前に開いたのは私。名前は pipeline.py L22)
+K15,README.md,N2,jp-payroll-mcp/src/data/workers-comp-r6.json,読み先,`jp-payroll-mcp/` | 上流 clone (MIT)。script は実行しない、`src/data/*.json` を読むだけ (協会けんぽは照合専用),sharoushi-rules README.md L18(* を 6 本の名前に開いたのは私。名前は pipeline.py L22)
+K16,README.md,N2,jp-payroll-mcp/src/data/consumption-tax.json,読み先,`jp-payroll-mcp/` | 上流 clone (MIT)。script は実行しない、`src/data/*.json` を読むだけ (協会けんぽは照合専用),sharoushi-rules README.md L18(* を 6 本の名前に開いたのは私。名前は pipeline.py L22)
+K17,README.md,N2,jp-payroll-mcp/src/data/freshness.json,読み先,`jp-payroll-mcp/` | 上流 clone (MIT)。script は実行しない、`src/data/*.json` を読むだけ (協会けんぽは照合専用),sharoushi-rules README.md L18(* を 6 本の名前に開いたのは私。名前は pipeline.py L22)
+K18,README.md,N2,manifest.json,書き先,`manifest.json` / `CHANGELOG.jsonl` | 最終実行の状態 / 全実行の履歴 (status・差分・sha256・上流 commit) | pipeline が書く,sharoushi-rules README.md L15
+K19,README.md,N2,CHANGELOG.jsonl,書き先,`manifest.json` / `CHANGELOG.jsonl` | 最終実行の状態 / 全実行の履歴 (status・差分・sha256・上流 commit) | pipeline が書く,sharoushi-rules README.md L15
+K20,README.md,N2,sources_manifest.json,読み先,`sources_manifest.json` | 公式 source の URL 台帳 (fetch はここだけ見る),sharoushi-rules README.md L17
+K21,README.md,N1,formulas.json,役の名前,`formulas.py` / `formulas.json` | 数式 registry (data)。ast 制限付き安全評価、Decimal、端数処理 | pipeline / CLI,sharoushi-rules README.md L11(実行者の列は pipeline / CLI)
+K22,README.md,N2,formulas.json,役の名前,`formulas.py` / `formulas.json` | 数式 registry (data)。ast 制限付き安全評価、Decimal、端数処理 | pipeline / CLI,sharoushi-rules README.md L11(実行者の列は pipeline / CLI)

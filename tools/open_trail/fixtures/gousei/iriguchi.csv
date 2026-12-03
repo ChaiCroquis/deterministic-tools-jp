@@ -1,0 +1,5 @@
+入口のid,起点,呼び方,出典
+G1,hiku.py,python hiku.py <名前>,tebiki.md L12
+G2,shiraberu.py,python shiraberu.py,tebiki.md L13
+G3,kousin.py,python kousin.py(週に 1 回),tebiki.md L14
+G4,kaku.py,python kaku.py,tebiki.md L15

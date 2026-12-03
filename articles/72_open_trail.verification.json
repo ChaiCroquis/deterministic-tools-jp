@@ -1,0 +1,85 @@
+{
+ "article": "72_open_trail.md",
+ "numbers": [
+  {
+   "value": "72",
+   "what": "私が起こした辺の数(出典つきの表)",
+   "source": "テスト実走 2026-12-03(tools/open_trail、test_measure_table_size)"
+  },
+  {
+   "value": "22",
+   "what": "登録した記載の数(出典つきの表)",
+   "source": "テスト実走 2026-12-03(tools/open_trail、test_measure_table_size)"
+  },
+  {
+   "value": "94",
+   "what": "4 つの入口から辿って並んだ行の数",
+   "source": "テスト実走 2026-12-03(tools/open_trail、test_measure_table_size)"
+  },
+  {
+   "value": "18",
+   "what": "入口 N1 の行数 / 出てきたファイルの名前の数",
+   "source": "テスト実走 2026-12-03(tools/open_trail、test_measure_cli_entry, test_measure_table_size)"
+  },
+  {
+   "value": "12",
+   "what": "入口 N1 の読む道の数(区分 B の数)",
+   "source": "テスト実走 2026-12-03(tools/open_trail、test_measure_cli_entry)"
+  },
+  {
+   "value": "11",
+   "what": "入口 N1 から読むために開かれるファイルの数",
+   "source": "テスト実走 2026-12-03(tools/open_trail、test_measure_cli_entry)"
+  },
+  {
+   "value": "47",
+   "what": "入口 N2 の行数",
+   "source": "テスト実走 2026-12-03(tools/open_trail、test_measure_pipeline_entry)"
+  },
+  {
+   "value": "29",
+   "what": "入口 N2 の区分 A の数 / 全体の区分 A の数",
+   "source": "テスト実走 2026-12-03(tools/open_trail、test_measure_pipeline_entry, test_measure_solo_entries_and_files)"
+  },
+  {
+   "value": "15",
+   "what": "入口 N2 の区分 D の数",
+   "source": "テスト実走 2026-12-03(tools/open_trail、test_measure_pipeline_entry)"
+  },
+  {
+   "value": "13",
+   "what": "入口 N3 の行数",
+   "source": "テスト実走 2026-12-03(tools/open_trail、test_measure_solo_entries_and_files)"
+  },
+  {
+   "value": "16",
+   "what": "入口 N4 の行数 / 合成の表で並んだ行の数",
+   "source": "テスト実走 2026-12-03(tools/open_trail、test_measure_solo_entries_and_files, test_gousei_classes)"
+  },
+  {
+   "value": "31",
+   "what": "全体の区分 B の数",
+   "source": "テスト実走 2026-12-03(tools/open_trail、test_measure_solo_entries_and_files)"
+  },
+  {
+   "value": "25",
+   "what": "全体の区分 D の数",
+   "source": "テスト実走 2026-12-03(tools/open_trail、test_measure_solo_entries_and_files)"
+  },
+  {
+   "value": "14",
+   "what": "合成の表の辺の数",
+   "source": "テスト実走 2026-12-03(tools/open_trail、test_gousei_classes)"
+  },
+  {
+   "value": "300",
+   "what": "性質テストで通す通りの数(max_examples、固定の乱数)",
+   "source": "テスト実走 2026-12-03(tools/open_trail、test_open_trail_property.py の @settings)"
+  },
+  {
+   "value": "19",
+   "what": "テストの本数(19 passed)",
+   "source": "テスト実走 2026-12-03(python -m pytest tools/open_trail -q)"
+  }
+ ]
+}
