@@ -1,5 +1,9 @@
 # seal_recount — 記録の指紋と、取り直した指紋を、2 つの側から並べる
 
+<!-- article-links:begin (publish/readme_links.py が台帳から生成。手で直さない) -->
+解説記事: [記録の指紋が全部一致したと出ても置き場のファイルが全部確かめられたとは限らないので、記録の側と置き場の側の両方から並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/12/blog-post_03.html)(2026-12-04 公開)
+<!-- article-links:end -->
+
 実行の記録に書かれた指紋(sha256)と、いま置き場に在るファイルから取り直した指紋を、
 **記録の側と置き場の側の両方から 1 行 1 件で並べる**部品。
 
