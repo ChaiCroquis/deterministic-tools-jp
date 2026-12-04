@@ -1,0 +1,9 @@
+記録のid,記録の在り所,置き場,ファイル,指紋の字,記録の種類,出典
+g01,kiroku.json inputs.hyou_a.xlsx,genpon,hyou_a.xlsx,a7268fbcd335aec10ee5fafbc1c086da01c76dfc463c0d3f3d3dc2392812f256,最後の回の入力,kiroku.json L3
+k02,出典が空,genpon,hyou_b.xlsx,2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881,最後の回の入力,
+k03,同じ id,genpon,hyou_a.xlsx,2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881,履歴,k.md L3
+k03,同じ id,genpon,hyou_a.xlsx,a1fce4363854ff888cff4b8e7875d600c2682390412a8cf79b37d0b11148b0fa,履歴,k.md L4
+k05,登録に無い種類,genpon,hyou_a.xlsx,2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881,きのうの記録,k.md L5
+k06,16 進でない,genpon,hyou_a.xlsx,zz711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881,履歴,k.md L6
+k07,65 文字,genpon,hyou_a.xlsx,2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a48810,履歴,k.md L7
+k08,空の字,genpon,hyou_a.xlsx,,履歴,k.md L8

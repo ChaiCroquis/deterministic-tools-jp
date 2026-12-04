@@ -1,0 +1,150 @@
+{
+ "article": "73_seal_recount.md",
+ "numbers": [
+  {
+   "value": "28",
+   "what": "実行の記録に名前つきで書かれた指紋の数(上流の JSON 6 + 公式の原本 21 + 出力 1)/ 字のまま当てる読み方で、記録の字と同じファイルの本数",
+   "source": "テスト実走 2026-12-04(tools/seal_recount、test_measure_table_size, test_measure_strict_reading)"
+  },
+  {
+   "value": "63",
+   "what": "登録した 5 つの置き場に在ったファイルの本数",
+   "source": "テスト実走 2026-12-04(tools/seal_recount、test_measure_table_size)"
+  },
+  {
+   "value": "35",
+   "what": "字のまま当てる読み方で、記録に指紋が無いファイルの本数(区分 D)",
+   "source": "テスト実走 2026-12-04(tools/seal_recount、test_measure_strict_reading)"
+  },
+  {
+   "value": "21",
+   "what": "公式の原本の記録の数 / 公式の原本の置き場 3 つで記録の字と同じファイルの本数",
+   "source": "テスト実走 2026-12-04(tools/seal_recount、test_measure_table_size, test_measure_strict_reading)"
+  },
+  {
+   "value": "27",
+   "what": "公式の原本の置き場 3 つに在ったファイルの本数",
+   "source": "テスト実走 2026-12-04(tools/seal_recount、test_measure_strict_reading)"
+  },
+  {
+   "value": "17",
+   "what": "上流の JSON の置き場に在ったファイルの本数",
+   "source": "テスト実走 2026-12-04(tools/seal_recount、test_measure_strict_reading)"
+  },
+  {
+   "value": "11",
+   "what": "上流の JSON の置き場で記録に指紋が無いファイルの本数 / 履歴の行数 / 合成の記録の行数",
+   "source": "テスト実走 2026-12-04(tools/seal_recount、test_measure_strict_reading, test_local_recount_equals_saved_scan, test_gousei_strict_reading)"
+  },
+  {
+   "value": "19",
+   "what": "いちばん上の階層に在ったファイルの本数",
+   "source": "テスト実走 2026-12-04(tools/seal_recount、test_measure_strict_reading)"
+  },
+  {
+   "value": "18",
+   "what": "いちばん上の階層で、名前の在る記録に指紋が無いファイルの本数",
+   "source": "テスト実走 2026-12-04(tools/seal_recount、test_measure_strict_reading)"
+  },
+  {
+   "value": "1681",
+   "what": "統一行の行数",
+   "source": "テスト実走 2026-12-04(tools/seal_recount、test_local_recount_equals_saved_scan。手元の置き場で実走)/ 私の記録の manifest.json output.rows"
+  },
+  {
+   "value": "329",
+   "what": "指紋の欄を持つ統一行の数(行の欄の記録の数)",
+   "source": "テスト実走 2026-12-04(tools/seal_recount、test_measure_table_size, test_measure_loose_reading)"
+  },
+  {
+   "value": "1352",
+   "what": "指紋の欄を持たない統一行の数",
+   "source": "テスト実走 2026-12-04(tools/seal_recount、test_local_recount_equals_saved_scan。手元の置き場で実走)"
+  },
+  {
+   "value": "370",
+   "what": "私が起こした記録の表の行数",
+   "source": "テスト実走 2026-12-04(tools/seal_recount、test_measure_table_size)"
+  },
+  {
+   "value": "64",
+   "what": "sha256 を 16 進で書いた字の数",
+   "source": "テスト実走 2026-12-04(tools/seal_recount、seal_recount.py の FULL。test_kowashita_side_entries で 65 文字が別枠になる)"
+  },
+  {
+   "value": "16",
+   "what": "16 進(基数の名前)",
+   "source": "sha256 の字の書き方(計測値ではない)"
+  },
+  {
+   "value": "66",
+   "what": "字のまま当てる読み方で並んだ行の数",
+   "source": "テスト実走 2026-12-04(tools/seal_recount、test_measure_strict_reading)"
+  },
+  {
+   "value": "31",
+   "what": "字のまま当てる読み方の、記録の側の区分 A の数",
+   "source": "テスト実走 2026-12-04(tools/seal_recount、test_measure_strict_reading)"
+  },
+  {
+   "value": "339",
+   "what": "ファイルの名前を持たない記録の数(当て先を持たない記録)",
+   "source": "テスト実走 2026-12-04(tools/seal_recount、test_measure_strict_reading)"
+  },
+  {
+   "value": "407",
+   "what": "寄せて当てる読み方で並んだ行の数",
+   "source": "テスト実走 2026-12-04(tools/seal_recount、test_measure_loose_reading)"
+  },
+  {
+   "value": "363",
+   "what": "寄せて当てる読み方の、記録の側の区分 A の数",
+   "source": "テスト実走 2026-12-04(tools/seal_recount、test_measure_loose_reading)"
+  },
+  {
+   "value": "29",
+   "what": "寄せて当てる読み方の、置き場の側の区分 A の本数",
+   "source": "テスト実走 2026-12-04(tools/seal_recount、test_measure_loose_reading)"
+  },
+  {
+   "value": "34",
+   "what": "寄せて当てる読み方の、置き場の側の区分 D の本数",
+   "source": "テスト実走 2026-12-04(tools/seal_recount、test_measure_loose_reading)"
+  },
+  {
+   "value": "94",
+   "what": "xlsx 1 本に当たった行の欄の記録の数(2 本とも)",
+   "source": "テスト実走 2026-12-04(tools/seal_recount、test_measure_loose_reading)"
+  },
+  {
+   "value": "141",
+   "what": "xlsx 1 本に当たった行の欄の記録の数",
+   "source": "テスト実走 2026-12-04(tools/seal_recount、test_measure_loose_reading)"
+  },
+  {
+   "value": "12",
+   "what": "作業状況の文書に書かれた指紋の字の数",
+   "source": "テスト実走 2026-12-04(tools/seal_recount、test_measure_table_size)"
+  },
+  {
+   "value": "14",
+   "what": "合成の置き場で、寄せて当てる読み方で並んだ行の数",
+   "source": "テスト実走 2026-12-04(tools/seal_recount、test_gousei_loose_reading)"
+  },
+  {
+   "value": "10",
+   "what": "合成の置き場で、字のまま当てる読み方で並んだ行の数 / 崩した表の別枠の件数",
+   "source": "テスト実走 2026-12-04(tools/seal_recount、test_gousei_strict_reading, test_kowashita_side_entries)"
+  },
+  {
+   "value": "200",
+   "what": "性質テストで通す通りの数(max_examples、固定の乱数)",
+   "source": "テスト実走 2026-12-04(tools/seal_recount、test_seal_recount_property.py の @settings)"
+  },
+  {
+   "value": "20",
+   "what": "テストの本数(20 passed)",
+   "source": "テスト実走 2026-12-04(python -m pytest tools/seal_recount -q)"
+  }
+ ]
+}

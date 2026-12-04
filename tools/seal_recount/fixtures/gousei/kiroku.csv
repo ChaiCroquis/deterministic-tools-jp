@@ -1,0 +1,12 @@
+記録のid,記録の在り所,置き場,ファイル,指紋の字,記録の種類,出典
+g01,kiroku.json inputs.hyou_a.xlsx,genpon,hyou_a.xlsx,a7268fbcd335aec10ee5fafbc1c086da01c76dfc463c0d3f3d3dc2392812f256,最後の回の入力,kiroku.json L3
+g02,kiroku.json inputs.hyou_b.xlsx,genpon,hyou_b.xlsx,E9294D7F41F4F19E9C2A3778A72744A9EC3364E2E7C4260104D61CF6F564738A,最後の回の入力,kiroku.json L4
+g03,kiroku.json inputs.sub/hyou_c.pdf,genpon,sub/hyou_c.pdf,74cb06b2752c67dcc6f2ef59a7311017beb2cd51fb55c10fd5b954567204974d,最後の回の入力,kiroku.json L5
+g04,kiroku.json inputs.kae.pdf,genpon,kae.pdf,14d3762ce8967d7f3e88119210ea429811a11030f189b3ec2bb6046bab7cef4e,最後の回の入力,kiroku.json L6
+g05,kiroku.json inputs.nai.pdf,genpon,nai.pdf,32000e140c9ebe9ba78269ff479b586faf77ac0ade3f0f7f7b5a854e5583a7a6,最後の回の入力,kiroku.json L7
+g06,kiroku.json output.sha256,shutsuryoku,out.json,32a461613f889715441938eab4ee87cd6a246bbb6139a2249757b70ed8af3665,最後の回の出力,kiroku.json L9
+g07,joukyou.md の 12 文字,,,32a461613f88,文書の字,joukyou.md L20
+g08,rireki.jsonl 1 行目 sha256,,,f79e067be0e8e75bef8a7d8b58b731598d8cec4af0955a2119aa85d374185d93,履歴,rireki.jsonl L1
+g09,rireki.jsonl 2 行目 sha256,,,32a461613f889715441938eab4ee87cd6a246bbb6139a2249757b70ed8af3665,履歴,rireki.jsonl L2
+g10,out.json rows[0].meta.moto_sha256,,,2c5f5d3cfb64a7eafc82ecf81df902c712b7c8b8105f5bc520b35279b1b218db,行の欄,out.json rows[0]
+g11,out.json rows[1].meta.moto_sha256,genpon,,a7268fbcd335aec10ee5fafbc1c086da01c76dfc463c0d3f3d3dc2392812f256,行の欄,out.json rows[1]

@@ -1,0 +1,6 @@
+置き場,ディレクトリ,下の階層を辿る,数えない名前,出典
+上流のJSON,sharoushi-rules/jp-payroll-mcp/src/data,いいえ,,sharoushi-rules README.md L18「`src/data/*.json` を読むだけ」
+原本_kyoukaikenpo,sharoushi-rules/sources/kyoukaikenpo,いいえ,,sharoushi-rules sources_manifest.json datasets.kyoukaikenpo.dir
+原本_mhlw,sharoushi-rules/sources/mhlw,いいえ,,sharoushi-rules sources_manifest.json datasets.koyou_kyufu.dir
+原本_nenkin,sharoushi-rules/sources/nenkin,いいえ,,sharoushi-rules sources_manifest.json datasets.nenkin.dir
+いちばん上,sharoushi-rules,いいえ,,sharoushi-rules README.md の構成表(L8〜L18)が並べる階層

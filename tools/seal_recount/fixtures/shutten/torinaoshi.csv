@@ -1,0 +1,64 @@
+置き場,ファイル,取り直した字,出典
+いちばん上,CHANGELOG.jsonl,47dc2db478bd75b01fbaccc557aa7dbeffaa0f4054e5000dd44b4f05266c2dbd,sharoushi-rules README.md の構成表(L8〜L18)が並べる階層
+いちばん上,README.md,e8b11bb0c03d9a1ebc286440e2cd7758acae0c3fd569092e12fb320dd00b93dc,sharoushi-rules README.md の構成表(L8〜L18)が並べる階層
+いちばん上,STATUS_2026-09-20.md,2ce1d19463da34e26eb2d69a9266ed4c0c96ddd9035049651a852730b4d74815,sharoushi-rules README.md の構成表(L8〜L18)が並べる階層
+いちばん上,extract_koyou.py,093c5fc7a80c09266d3639ac2f912cc713d963143f7eff0424e8df2db03de142,sharoushi-rules README.md の構成表(L8〜L18)が並べる階層
+いちばん上,extract_kyoukaikenpo.py,87328c13bece07222ae0ac9a7af217178ca2a6e2d4a36fe2dbd21538f9ffdd2d,sharoushi-rules README.md の構成表(L8〜L18)が並べる階層
+いちばん上,extract_nenkin.py,9ed07897a37f67bdbbe28c8e1706a128ed1491388500c440dfa0d4e1995422a0,sharoushi-rules README.md の構成表(L8〜L18)が並べる階層
+いちばん上,formulas.json,57fdee433e4a941c4ce7cc0afaadbcef31d16f5a3d5711b74bd5bd78c9c137d2,sharoushi-rules README.md の構成表(L8〜L18)が並べる階層
+いちばん上,formulas.py,ec650d62bd54b120b05747a8bd192c4559ca191a69c99db2294738f789489446,sharoushi-rules README.md の構成表(L8〜L18)が並べる階層
+いちばん上,manifest.json,d39f8a9013282c6dfa32848661520aa9226d388ac8a499851756fcf9000ccd6f,sharoushi-rules README.md の構成表(L8〜L18)が並べる階層
+いちばん上,pipeline.py,f8f992214f65112b10146d1f65c869099b2d78771666baa9a742945430e3e7df,sharoushi-rules README.md の構成表(L8〜L18)が並べる階層
+いちばん上,register_task.ps1,3ff90b887f504a62ba4ec1cc967e77af1896b076dc8b5fc9b4434a6fcd3a2675,sharoushi-rules README.md の構成表(L8〜L18)が並べる階層
+いちばん上,rule_catalog.md,1808bfae65ce9f46aa6be5cf0e2de05e36ae4d0089c9c48cbdc2685a79a4e620,sharoushi-rules README.md の構成表(L8〜L18)が並べる階層
+いちばん上,rulematrix_demo.py,b98c4400899b2e8af0b9c27bdd7f15bcef860ae001834471bbec34025f7cb526,sharoushi-rules README.md の構成表(L8〜L18)が並べる階層
+いちばん上,rulematrix_v2.py,af416f202f426ec1d92f5538b5a62d5d9a1074c74014c1706d0b0a55378f083a,sharoushi-rules README.md の構成表(L8〜L18)が並べる階層
+いちばん上,rules_cli.py,077cf1fd71d0ba8de39f6f8ee84df76f711359839a3e1626ecfe40d1b1b000ae,sharoushi-rules README.md の構成表(L8〜L18)が並べる階層
+いちばん上,rules_unified.json,151d31f0661e95ead2e0c8935429ad95df52cfdcbb547adf16ffb907dd8f95c9,sharoushi-rules README.md の構成表(L8〜L18)が並べる階層
+いちばん上,rules_unified.prev.json,151d31f0661e95ead2e0c8935429ad95df52cfdcbb547adf16ffb907dd8f95c9,sharoushi-rules README.md の構成表(L8〜L18)が並べる階層
+いちばん上,sources_manifest.json,76235bb0f404e2a4e028086a9d7dd40e4c4388690c03e764c255b7df4178123e,sharoushi-rules README.md の構成表(L8〜L18)が並べる階層
+いちばん上,unify.py,3c4759d5fc9088235b3d684cb276399ebc8916cdf32c60835621ffcf94b7ae13,sharoushi-rules README.md の構成表(L8〜L18)が並べる階層
+上流のJSON,bonus-r8.json,c0bc112bdecfdb5332c8b8ad0758719f5e77ba162951f1710e814240bb89b943,sharoushi-rules README.md L18「`src/data/*.json` を読むだけ」
+上流のJSON,consumption-tax.json,51f0f53886623fc989e5b34eb57166cde689ffae6bc7bf2d89f1b986b00f7306,sharoushi-rules README.md L18「`src/data/*.json` を読むだけ」
+上流のJSON,employment-insurance.json,4ef21eafa4f458b847840f5149e1079e4d002f2e7d69f30c83f9307b801162bc,sharoushi-rules README.md L18「`src/data/*.json` を読むだけ」
+上流のJSON,freshness.json,526d9df0a5e6b9a2d4150016bc31a10da65b3582ee267ef4b0e8cec390fec52a,sharoushi-rules README.md L18「`src/data/*.json` を読むだけ」
+上流のJSON,holidays.json,3011ce837e29f777ba73109d8a3bfcf5b3bc708553b1794c5f646b783bb37ca2,sharoushi-rules README.md L18「`src/data/*.json` を読むだけ」
+上流のJSON,insurance-r8.json,86479e77a79c0529a51f6d4a0161858b4bbdd9034711bb515ae126ec38e8e6c1,sharoushi-rules README.md L18「`src/data/*.json` を読むだけ」
+上流のJSON,minimum-wage.json,0e58ce8d6a969e0ba4cb7870795adf3aa4f843e4deaca4339a9c4cf8a880ac51,sharoushi-rules README.md L18「`src/data/*.json` を読むだけ」
+上流のJSON,openapi-gpt.json,e51a9cdee051de64b4dfbb7e8ddfdfa87b289241960aaac366b807671b91409d,sharoushi-rules README.md L18「`src/data/*.json` を読むだけ」
+上流のJSON,openapi.json,dba433830a877ba683dc179a792227cb2e03a83495f4e5c7c7312b87d7069e79,sharoushi-rules README.md L18「`src/data/*.json` を読むだけ」
+上流のJSON,resident-tax.json,f3ef43f8d83216a002bec1cba504c752dcbdc7eaa77299a8eecb18d970262593,sharoushi-rules README.md L18「`src/data/*.json` を読むだけ」
+上流のJSON,statutes.json,3d9361e76f0def31975c02259119c607a77d7bd8981534ce099f1a99c90d24f1,sharoushi-rules README.md L18「`src/data/*.json` を読むだけ」
+上流のJSON,withholding-computer-r8.json,c30f3022ef131bb1d03bf59bfcc9e90c08f60d2e9e5dabd642b64231ef265aa1,sharoushi-rules README.md L18「`src/data/*.json` を読むだけ」
+上流のJSON,withholding-daily-r8.json,33de063dd40e89ac0326797af258ba2f0c211aec4e416d28c4d041ef41071cb6,sharoushi-rules README.md L18「`src/data/*.json` を読むだけ」
+上流のJSON,withholding-r8.json,08bbf864e0f9f3dbdc1a37a85fcdb5b869b803f0cf4352c4161e7f855953c7fb,sharoushi-rules README.md L18「`src/data/*.json` を読むだけ」
+上流のJSON,workers-comp-r6.json,468216ea4cb2909db76a14ee573bbc5ab9cc98214492454ba657f5b5389dd66d,sharoushi-rules README.md L18「`src/data/*.json` を読むだけ」
+上流のJSON,year-end-r7.json,729ffaf1858ca0bb52a2cdf94be1ef50d9fc3c98eea59693a743bd4ef861f80d,sharoushi-rules README.md L18「`src/data/*.json` を読むだけ」
+上流のJSON,year-end-r8.json,584480d075c722d1a4e5ab34eac7c9e40c30286a678b1e8a2a372563c15d7b02,sharoushi-rules README.md L18「`src/data/*.json` を読むだけ」
+原本_kyoukaikenpo,extracted.json,9465b8ab891b2facd7b65bdfdfeee248f17ecc941945ffad86372625763e95f4,sharoushi-rules sources_manifest.json datasets.kyoukaikenpo.dir
+原本_kyoukaikenpo,r6ippan3.xlsx,53143ae9e7447dc5ee0a900a6b324c41ef30a156991859e54376e846ec10a459,sharoushi-rules sources_manifest.json datasets.kyoukaikenpo.dir
+原本_kyoukaikenpo,r7ippan3.xlsx,738000a0fd31dcfa45a3a78dcf3f38b5240960e79a28ad525fa8b70350318c4f,sharoushi-rules sources_manifest.json datasets.kyoukaikenpo.dir
+原本_kyoukaikenpo,r8ippan3.xlsx,00d4549fbe9a4cfd9c5bf655fb64e2be77d7065ebd450c648e99275f67f6d46a,sharoushi-rules sources_manifest.json datasets.kyoukaikenpo.dir
+原本_mhlw,001281481.pdf,b8a805b1b2b2d01f4f1ad29aafec1af8cf3431d42537bb87d233bc8a6435dd5c,sharoushi-rules sources_manifest.json datasets.koyou_kyufu.dir
+原本_mhlw,001281483.pdf,cb7cf2758ffd365ab8085dee6ffd4b33c16d2c5b9bd66749336183b2b9d8e435,sharoushi-rules sources_manifest.json datasets.koyou_kyufu.dir
+原本_mhlw,001520023.pdf,0cae2df02fd4732816933fdacab5b1221b1e20e47745ac60fb484a1bbfaea96d,sharoushi-rules sources_manifest.json datasets.koyou_kyufu.dir
+原本_mhlw,001520033.pdf,671b05460b2fc271946761d58dbbb175c7bc68fc7c1266090c18e77edd975d1d,sharoushi-rules sources_manifest.json datasets.koyou_kyufu.dir
+原本_mhlw,001726934.pdf,9a0b3893dac44d415ca78a5ef48d5cc75167d11a9938e91641a54f4b79b4dfb5,sharoushi-rules sources_manifest.json datasets.koyou_kyufu.dir
+原本_mhlw,001726936.pdf,eb848235101b4671887fa2172832696e0f96d796af16987dd42c3fa8e5c67944,sharoushi-rules sources_manifest.json datasets.koyou_kyufu.dir
+原本_mhlw,001728499.pdf,88d741e14a71a67db9c99b1b4338f095d8bc7a24b49f3c2bc73ba839c4e904b4,sharoushi-rules sources_manifest.json datasets.koyou_kyufu.dir
+原本_mhlw,extracted_koyou.json,66a4665c816dd19c0bc082fb7f9dbf75d82ef884ddfbd8ac049d766915913e16,sharoushi-rules sources_manifest.json datasets.koyou_kyufu.dir
+原本_mhlw,hw_basicbenefit.html,951eb9fc99efab6209f3d60f0aa35ebfdcdbabbf9e03b55e5ff0b6f95eaf3038,sharoushi-rules sources_manifest.json datasets.koyou_kyufu.dir
+原本_mhlw,hw_benefitdays.html,10620e8c1c0d3cf3fb24bc8fd6b5e9be0ac2193a9d2da340e4b2a2459cc67c6c,sharoushi-rules sources_manifest.json datasets.koyou_kyufu.dir
+原本_mhlw,kihonteate_r6.html,4755af05351c3efe8a04c1cfabeb8cd4fdd2a422353662be80b2dec2b223d493,sharoushi-rules sources_manifest.json datasets.koyou_kyufu.dir
+原本_mhlw,kihonteate_r7.html,7f9a9d6155ea090d1e84fc89d9a1153fb77909017000a0f50d86881f93af175d,sharoushi-rules sources_manifest.json datasets.koyou_kyufu.dir
+原本_mhlw,kihonteate_r8.html,478bcc141c9253b0fe7546e68d2e982ab4c8c5c141bcf8e294b57c803d9ba06f,sharoushi-rules sources_manifest.json datasets.koyou_kyufu.dir
+原本_nenkin,7_kounen.pdf,011fec8cc83bdcf5f86b04accd053186c07e96ca43ff87246cf2f6c103c9b4d4,sharoushi-rules sources_manifest.json datasets.nenkin.dir
+原本_nenkin,8_kounen.pdf,4c57ef7ff97c68182619a21dc968e61a0c75747a6f585287c5a34d1f27bde2c5,sharoushi-rules sources_manifest.json datasets.nenkin.dir
+原本_nenkin,extracted_nenkin.json,6cedcb59f1e32781ad97814a06e6f24a646180776e85852372671195a5e4462d,sharoushi-rules sources_manifest.json datasets.nenkin.dir
+原本_nenkin,hirei.pdf,1c50981e21f06b66393ed944236773e050615805b2903e874f4f0e00e760d58c,sharoushi-rules sources_manifest.json datasets.nenkin.dir
+原本_nenkin,juzengaku.pdf,d53c211eb9ef015d119e14eabcf973fce7b95efa918d2fcc0cc3e682120186fd,sharoushi-rules sources_manifest.json datasets.nenkin.dir
+原本_nenkin,kaitei_r8_tokusetsu.html,182f318e37aa846e2a898aa6a516f31a5919d6400dfefce44d52ff24991d6b41,sharoushi-rules sources_manifest.json datasets.nenkin.dir
+原本_nenkin,mhlw_nenkin_r8_press.pdf,b3682a45109a862446d931ececab8f4964cafca2a404be64d449d6b8c87f18a2,sharoushi-rules sources_manifest.json datasets.nenkin.dir
+原本_nenkin,nenkingaku_r8.html,8fe1cae103352575c4bd0769d72ff47997483ff24fe4d06172d9e7d4382bf11d,sharoushi-rules sources_manifest.json datasets.nenkin.dir
+原本_nenkin,nenkingaku_suuchi.html,92d8cc6f5af963552ece68ba14497752a639b0485319a9b9887a1c503d784250,sharoushi-rules sources_manifest.json datasets.nenkin.dir
+原本_nenkin,teigaku.pdf,e82926188143b5bf40af15766ab011675fd7ebaa04d6eb5b44de67d10a437199,sharoushi-rules sources_manifest.json datasets.nenkin.dir
