@@ -1,5 +1,9 @@
 # unit_marks — 値ごとに、単位の印がどこに書いてあるかを並べる
 
+<!-- article-links:begin (publish/readme_links.py が台帳から生成。手で直さない) -->
+解説記事: [値の隣に単位の欄が在る表でも全部の値に単位が書いてあるとは限らないので、単位の印の在り所ごとに線の内と外を並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/12/blog-post_04.html)(2026-12-05 公開)
+<!-- article-links:end -->
+
 数表の値ごとに、**単位がどこに書いてあるか**を在り所の軸(単位の欄 / 名前の語尾 / 名前の語 / 定義の種別 / セルの欄の名前 / どこにも無い)で
 1 行 1 件に並べる部品。
 
