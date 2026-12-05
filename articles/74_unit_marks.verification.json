@@ -1,0 +1,150 @@
+{
+ "article": "74_unit_marks.md",
+ "numbers": [
+  {
+   "value": "1681",
+   "what": "数表の行数",
+   "source": "テスト実走 2026-12-05(数表が手元に在る環境で走る 1 本が、数表を読み直して == で確かめる)"
+  },
+  {
+   "value": "45",
+   "what": "数表の項目の数",
+   "source": "テスト実走 2026-12-05(数表が手元に在る環境で走る 1 本が、数表を読み直して == で確かめる)"
+  },
+  {
+   "value": "1638",
+   "what": "値を 1 つ持つ行の数 = 値の表の「行の値」の数",
+   "source": "テスト実走 2026-12-05(tools/unit_marks/tests/test_unit_marks.py の == で固定。22 passed)"
+  },
+  {
+   "value": "39",
+   "what": "値を 1 つ持つ行の項目の数",
+   "source": "テスト実走 2026-12-05(tools/unit_marks/tests/test_unit_marks.py の == で固定。22 passed)"
+  },
+  {
+   "value": "40",
+   "what": "表を持つ行の数",
+   "source": "テスト実走 2026-12-05(数表が手元に在る環境で走る 1 本が、数表を読み直して == で確かめる)"
+  },
+  {
+   "value": "1210",
+   "what": "単位の欄に字が在る値の数(区分 A)",
+   "source": "テスト実走 2026-12-05(tools/unit_marks/tests/test_unit_marks.py の == で固定。22 passed)"
+  },
+  {
+   "value": "27",
+   "what": "単位の欄に字が在る項目の数",
+   "source": "テスト実走 2026-12-05(tools/unit_marks/tests/test_unit_marks.py の == で固定。22 passed)"
+  },
+  {
+   "value": "428",
+   "what": "行の値のうち単位の欄が空の値の数 / 種別 rate に当たった値の数",
+   "source": "テスト実走 2026-12-05(tools/unit_marks/tests/test_unit_marks.py の == で固定。22 passed)"
+  },
+  {
+   "value": "12",
+   "what": "単位の欄が空の項目の数(全部の名前に「率」)",
+   "source": "テスト実走 2026-12-05(tools/unit_marks/tests/test_unit_marks.py の == で固定。22 passed)"
+  },
+  {
+   "value": "405",
+   "what": "線の外の行の値のうち 1 未満の帯に入った値の数",
+   "source": "テスト実走 2026-12-05(tools/unit_marks/tests/test_unit_marks.py の == で固定。22 passed)"
+  },
+  {
+   "value": "22",
+   "what": "同じく 1 以上 2 未満の帯に入った値の数 / テストの本数(22 passed)",
+   "source": "テスト実走 2026-12-05(tools/unit_marks/tests/test_unit_marks.py の == で固定。22 passed)"
+  },
+  {
+   "value": "10",
+   "what": "値が全部 1 未満の帯に入った項目の数 / 欄の字と名前の印が指す単位が同じでない値の項目の数",
+   "source": "テスト実走 2026-12-05(tools/unit_marks/tests/test_unit_marks.py の == で固定。22 passed)"
+  },
+  {
+   "value": "21",
+   "what": "名前の語が「乗率」の項目の値の数",
+   "source": "テスト実走 2026-12-05(tools/unit_marks/tests/test_unit_marks.py の == で固定。22 passed)"
+  },
+  {
+   "value": "100",
+   "what": "抽出の側のコードが「％」の前の数を割る数(私の道具のコードを読んだ。2026-12-05)。冒頭の「100 倍」は同じ 100 の言い換え",
+   "source": "私の道具の抽出のコード(読み取り 2026-12-05)"
+  },
+  {
+   "value": "10000",
+   "what": "抽出の側のコードが「万円」の前の数に掛ける数",
+   "source": "私の道具の抽出のコード(読み取り 2026-12-05)"
+  },
+  {
+   "value": "3852",
+   "what": "手で起こした値の表の行数",
+   "source": "テスト実走 2026-12-05(tools/unit_marks/tests/test_unit_marks.py の == で固定。22 passed)"
+  },
+  {
+   "value": "2214",
+   "what": "値の表のうち表のセルの数",
+   "source": "テスト実走 2026-12-05(tools/unit_marks/tests/test_unit_marks.py の == で固定。22 passed)"
+  },
+  {
+   "value": "95",
+   "what": "出典の欄に書いた欄の道の例(rows[95].payload.value)",
+   "source": "tools/unit_marks/README.md と fixtures/shutten/atai.csv の出典の欄"
+  },
+  {
+   "value": "426",
+   "what": "線の外・区分 B・名前の語+定義の種別 の値の数",
+   "source": "テスト実走 2026-12-05(tools/unit_marks/tests/test_unit_marks.py の == で固定。22 passed)"
+  },
+  {
+   "value": "1296",
+   "what": "欄の名前が「率」のセルの数",
+   "source": "テスト実走 2026-12-05(tools/unit_marks/tests/test_unit_marks.py の == で固定。22 passed)"
+  },
+  {
+   "value": "16",
+   "what": "率のセルの最大の値 16.068 の整数部 / 持たせない経路の語の数(16 語)",
+   "source": "テスト実走 2026-12-05(tools/unit_marks/tests/test_unit_marks.py の == で固定。22 passed)"
+  },
+  {
+   "value": "122",
+   "what": "率のセルのうち 1 未満の帯の数",
+   "source": "テスト実走 2026-12-05(tools/unit_marks/tests/test_unit_marks.py の == で固定。22 passed)"
+  },
+  {
+   "value": "820",
+   "what": "率のセルのうち 1 以上 2 未満の帯の数",
+   "source": "テスト実走 2026-12-05(tools/unit_marks/tests/test_unit_marks.py の == で固定。22 passed)"
+  },
+  {
+   "value": "354",
+   "what": "率のセルのうち 2 以上の帯の数",
+   "source": "テスト実走 2026-12-05(tools/unit_marks/tests/test_unit_marks.py の == で固定。22 passed)"
+  },
+  {
+   "value": "44",
+   "what": "欄の字と名前の印が指す単位が同じでない値の数",
+   "source": "テスト実走 2026-12-05(tools/unit_marks/tests/test_unit_marks.py の == で固定。22 passed)"
+  },
+  {
+   "value": "200",
+   "what": "性質テストの通り数(max_examples=200、固定の乱数)",
+   "source": "tools/unit_marks/tests/test_unit_marks_property.py の @settings。テスト実走 2026-12-05"
+  },
+  {
+   "value": "18",
+   "what": "文書の側が厚年保険料率を百分率で書いた字(18.3%)の整数部(コードブロック内の引用)",
+   "source": "私の道具の項目の一覧の文書(読み取り 2026-12-05)"
+  },
+  {
+   "value": "17",
+   "what": "合成の値の表の行数(コードブロック内の出力)",
+   "source": "テスト実走 2026-12-05(tools/unit_marks/tests/test_unit_marks.py の == で固定。22 passed)"
+  },
+  {
+   "value": "13",
+   "what": "合成の表で並んだ値の数(コードブロック内の出力)",
+   "source": "テスト実走 2026-12-05(tools/unit_marks/tests/test_unit_marks.py の == で固定。22 passed)"
+  }
+ ]
+}
