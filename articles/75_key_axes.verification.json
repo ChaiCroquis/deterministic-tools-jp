@@ -1,0 +1,180 @@
+{
+ "article": "75_key_axes.md",
+ "numbers": [
+  {
+   "value": "58",
+   "what": "棚卸しの表から写した項目の数",
+   "source": "テスト実走 2026-12-06(tools/key_axes、test_measure_tanaoroshi_sizes)。原本との照合スクリプト実走 2026-12-06(58 行、外れ 0)"
+  },
+  {
+   "value": "24",
+   "what": "軸の欄が「—」の項目の数",
+   "source": "テスト実走 2026-12-06(tools/key_axes、test_measure_tanaoroshi_sizes)"
+  },
+  {
+   "value": "34",
+   "what": "軸を持つ項目の数",
+   "source": "テスト実走 2026-12-06(tools/key_axes、test_measure_tanaoroshi_sizes)"
+  },
+  {
+   "value": "42",
+   "what": "切り出した軸の行数 / 棚卸しの表の行番号",
+   "source": "テスト実走 2026-12-06(tools/key_axes、test_measure_tanaoroshi_sizes)。行番号は私の記録(非公開)"
+  },
+  {
+   "value": "45",
+   "what": "行の表の rule の数",
+   "source": "テスト実走 2026-12-06(tools/key_axes、test_measure_tanaoroshi_sizes)。生成物との照合スクリプト実走 2026-12-06(45 rule、外れ 0)"
+  },
+  {
+   "value": "1681",
+   "what": "行の表の行数の合計(本文の表記は 1,681)",
+   "source": "テスト実走 2026-12-06(tools/key_axes、test_measure_tanaoroshi_sizes)"
+  },
+  {
+   "value": "29",
+   "what": "絞り込みの欄が無い rule の数",
+   "source": "テスト実走 2026-12-06(tools/key_axes、test_measure_tanaoroshi_sizes)"
+  },
+  {
+   "value": "15",
+   "what": "絞り込みの欄が 1 つの rule の数",
+   "source": "テスト実走 2026-12-06(tools/key_axes、test_measure_tanaoroshi_sizes)"
+  },
+  {
+   "value": "22",
+   "what": "対応表に登録した行数",
+   "source": "テスト実走 2026-12-06(tools/key_axes、test_measure_tanaoroshi_sizes)"
+  },
+  {
+   "value": "13",
+   "what": "項目の名前と rule の名前が字のまま同じ対の数",
+   "source": "テスト実走 2026-12-06(tools/key_axes、test_measure_tanaoroshi_sizes, test_measure_tanaoroshi_same_name_13)"
+  },
+  {
+   "value": "83",
+   "what": "左右の表の行数",
+   "source": "テスト実走 2026-12-06(tools/key_axes、test_measure_tanaoroshi_categories)"
+  },
+  {
+   "value": "10",
+   "what": "区分 A の行数",
+   "source": "テスト実走 2026-12-06(tools/key_axes、test_measure_tanaoroshi_categories)"
+  },
+  {
+   "value": "61",
+   "what": "区分 F の行数",
+   "source": "テスト実走 2026-12-06(tools/key_axes、test_measure_tanaoroshi_categories)"
+  },
+  {
+   "value": "38",
+   "what": "棚卸しにしか無い項目の数",
+   "source": "テスト実走 2026-12-06(tools/key_axes、test_measure_tanaoroshi_categories)"
+  },
+  {
+   "value": "23",
+   "what": "行にしか無い rule の数",
+   "source": "テスト実走 2026-12-06(tools/key_axes、test_measure_tanaoroshi_categories)"
+  },
+  {
+   "value": "20",
+   "what": "基準日の種別の字が同じ行の数 / 再評価率の行数",
+   "source": "テスト実走 2026-12-06(tools/key_axes、test_measure_tanaoroshi_categories, test_measure_tanaoroshi_rows_named_in_article)"
+  },
+  {
+   "value": "16",
+   "what": "表の形の字と payload の種別が同じ行の数 / 棚卸しの表の行番号",
+   "source": "テスト実走 2026-12-06(tools/key_axes、test_measure_tanaoroshi_categories)。行番号は私の記録(非公開)"
+  },
+  {
+   "value": "141",
+   "what": "介護の料率と健保の料率の行数",
+   "source": "テスト実走 2026-12-06(tools/key_axes、test_measure_tanaoroshi_rows_named_in_article)。47 × 3 年の内訳は照合スクリプト実走 2026-12-06"
+  },
+  {
+   "value": "47",
+   "what": "都道府県の数(介護の料率の行の内訳)",
+   "source": "照合スクリプト実走 2026-12-06(生成物の介護の料率 141 行 = 都道府県 47 通り × 開始日 3 通り、開始日ごとの値は 1 通り)"
+  },
+  {
+   "value": "55",
+   "what": "労災の料率の行数",
+   "source": "テスト実走 2026-12-06(tools/key_axes、test_measure_tanaoroshi_rows_named_in_article)"
+  },
+  {
+   "value": "54",
+   "what": "棚卸しの表 34 行目の軸の欄に書かれた字「業種 (54 分類)」の中の数",
+   "source": "私の記録(非公開)の記載を字のまま写したもの"
+  },
+  {
+   "value": "39",
+   "what": "所定給付日数の行数",
+   "source": "テスト実走 2026-12-06(tools/key_axes、test_measure_tanaoroshi_rows_named_in_article)"
+  },
+  {
+   "value": "12",
+   "what": "賃金日額の上限の行数",
+   "source": "テスト実走 2026-12-06(tools/key_axes、test_measure_tanaoroshi_rows_named_in_article)"
+  },
+  {
+   "value": "33",
+   "what": "軸の名前の通り数",
+   "source": "テスト実走 2026-12-06(tools/key_axes、test_measure_tanaoroshi_axis_names)"
+  },
+  {
+   "value": "25",
+   "what": "棚卸しの側だけに出る軸の名前の数",
+   "source": "テスト実走 2026-12-06(tools/key_axes、test_measure_tanaoroshi_axis_names)"
+  },
+  {
+   "value": "75",
+   "what": "離職時年齢の欄を持つ rule の行数の合計",
+   "source": "テスト実走 2026-12-06(tools/key_axes、test_measure_tanaoroshi_axis_names)"
+  },
+  {
+   "value": "46",
+   "what": "生年月日の欄を持つ rule の行数の合計",
+   "source": "テスト実走 2026-12-06(tools/key_axes、test_measure_tanaoroshi_axis_names)"
+  },
+  {
+   "value": "1408",
+   "what": "都道府県の欄を持つ rule の行数の合計(本文の表記は 1,408)",
+   "source": "テスト実走 2026-12-06(tools/key_axes、test_measure_tanaoroshi_axis_names)"
+  },
+  {
+   "value": "21",
+   "what": "通ったテストの数",
+   "source": "テスト実走 2026-12-06(21 passed)"
+  },
+  {
+   "value": "300",
+   "what": "性質テストの例の数",
+   "source": "tools/key_axes/tests/test_key_axes_property.py の max_examples"
+  },
+  {
+   "value": "17",
+   "what": "棚卸しの表の行番号",
+   "source": "私の記録(非公開)の行番号"
+  },
+  {
+   "value": "44",
+   "what": "棚卸しの表の行番号",
+   "source": "私の記録(非公開)の行番号"
+  },
+  {
+   "value": "59",
+   "what": "棚卸しの表の行番号",
+   "source": "私の記録(非公開)の行番号"
+  },
+  {
+   "value": "60",
+   "what": "棚卸しの表の行番号",
+   "source": "私の記録(非公開)の行番号"
+  },
+  {
+   "value": "67",
+   "what": "行の rule の名前「育児休業給付_支給上限額_67」の中の数",
+   "source": "生成物の rule の名前を字のまま写したもの"
+  }
+ ]
+}

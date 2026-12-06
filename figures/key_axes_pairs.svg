@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1548" height="1556" viewBox="0 0 1548 1556" font-family="'BIZ UDPGothic', 'Yu Gothic UI', 'Meiryo UI', sans-serif">
+<defs><filter id="shadow" x="-5%" y="-5%" width="110%" height="120%"><feGaussianBlur in="SourceAlpha" stdDeviation="3" result="blur"/><feOffset in="blur" dx="0" dy="2" result="off"/><feFlood flood-color="#1b1f2a" flood-opacity="0.10" result="col"/><feComposite in="col" in2="off" operator="in" result="sh"/><feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.5 L7,4 L0,7.5" fill="none" stroke="#5b6272" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect width="1548" height="1556" fill="#f5f6fa"/>
+<text x="36" y="48" font-size="24" font-weight="bold" fill="#1b1f2a">書いた軸と行が持つ軸の対応表 — 左右の表 83 行から代表 9 項目</text>
+<text x="36" y="74" font-size="14" fill="#5b6272">左は値を取る前に書かれた記載(同じ文書の 3〜4 行目)。軸の対は対応表に私が書いた読み。右は生成物(2026-09-19)から私が写したもので、写し漏れは出ない。見た日 2026-12-06。</text>
+<text x="405.0" y="118" font-size="16" font-weight="bold" text-anchor="middle" fill="#1b1f2a">左 = 方針の文書にどう書いてあるか</text>
+<text x="851.0" y="118" font-size="16" font-weight="bold" text-anchor="middle" fill="#1b1f2a">右 = 行が実際に持つ欄の名前</text>
+<text x="1297.0" y="118" font-size="16" font-weight="bold" text-anchor="middle" fill="#1b1f2a">区分と印</text>
+<text x="172" y="207.0" font-size="15" font-weight="bold" text-anchor="end" fill="#1b1f2a">A  L16</text>
+<rect x="190" y="132" width="430" height="140" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="212" y="168" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">健保料率_協会けんぽ</text>
+<circle cx="216" cy="195" r="2.5" fill="#5b6272"/>
+<text x="228" y="200" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">sel: 都道府県</text>
+<circle cx="216" cy="219" r="2.5" fill="#5b6272"/>
+<text x="228" y="224" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">棚卸しの表 L16</text>
+<rect x="636" y="132" width="430" height="140" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="658" y="168" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">健保料率_協会けんぽ</text>
+<circle cx="662" cy="195" r="2.5" fill="#5b6272"/>
+<text x="674" y="200" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">欄: 都道府県</text>
+<circle cx="662" cy="219" r="2.5" fill="#5b6272"/>
+<text x="674" y="224" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">param 141 行</text>
+<rect x="1082" y="132" width="430" height="140" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1104" y="168" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">A 字のまま同じ</text>
+<circle cx="1108" cy="195" r="2.5" fill="#5b6272"/>
+<text x="1120" y="200" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">印なし</text>
+<text x="172" y="363.0" font-size="15" font-weight="bold" text-anchor="end" fill="#1b1f2a">A  L18</text>
+<rect x="190" y="288" width="430" height="140" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="212" y="324" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">厚年保険料率</text>
+<circle cx="216" cy="351" r="2.5" fill="#5b6272"/>
+<text x="228" y="356" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">sel: —</text>
+<circle cx="216" cy="375" r="2.5" fill="#5b6272"/>
+<text x="228" y="380" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">棚卸しの表 L18</text>
+<rect x="636" y="288" width="430" height="140" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="658" y="324" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">厚年保険料率</text>
+<circle cx="662" cy="351" r="2.5" fill="#5b6272"/>
+<text x="674" y="356" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">欄: なし</text>
+<circle cx="662" cy="375" r="2.5" fill="#5b6272"/>
+<text x="674" y="380" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">param 3 行</text>
+<rect x="1082" y="288" width="430" height="140" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1104" y="324" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">A 字のまま同じ</text>
+<circle cx="1108" cy="351" r="2.5" fill="#5b6272"/>
+<text x="1120" y="356" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">印: 両側とも軸なし</text>
+<text x="172" y="519.0" font-size="15" font-weight="bold" text-anchor="end" fill="#1b1f2a">B  L34</text>
+<rect x="190" y="444" width="430" height="140" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="212" y="480" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">労災保険率</text>
+<circle cx="216" cy="507" r="2.5" fill="#3b5bdb"/>
+<text x="228" y="512" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">sel: 業種 (54 分類)</text>
+<circle cx="216" cy="531" r="2.5" fill="#3b5bdb"/>
+<text x="228" y="536" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">棚卸しの表 L34</text>
+<rect x="636" y="444" width="430" height="140" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="658" y="480" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">労災保険率</text>
+<circle cx="662" cy="507" r="2.5" fill="#3b5bdb"/>
+<text x="674" y="512" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">欄: 業種番号</text>
+<circle cx="662" cy="531" r="2.5" fill="#3b5bdb"/>
+<text x="674" y="536" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">param 55 行</text>
+<rect x="1082" y="444" width="430" height="140" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1104" y="480" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">B 字は違うが対が在る</text>
+<circle cx="1108" cy="507" r="2.5" fill="#3b5bdb"/>
+<text x="1120" y="512" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">対: 業種=業種番号</text>
+<text x="172" y="675.0" font-size="15" font-weight="bold" text-anchor="end" fill="#1b1f2a">B  L44</text>
+<rect x="190" y="600" width="430" height="140" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="212" y="636" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">所定給付日数</text>
+<circle cx="216" cy="663" r="2.5" fill="#3b5bdb"/>
+<text x="228" y="668" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">sel: 離職理由区分 × 年齢区分 × 被保険者期間帯</text>
+<circle cx="216" cy="687" r="2.5" fill="#3b5bdb"/>
+<text x="228" y="692" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">table (3 次元) L44</text>
+<rect x="636" y="600" width="430" height="140" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="658" y="636" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">所定給付日数</text>
+<circle cx="662" cy="663" r="2.5" fill="#3b5bdb"/>
+<text x="674" y="668" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">欄: 離職理由区分 ; 離職時年齢 ; 算定基礎期間年</text>
+<circle cx="662" cy="687" r="2.5" fill="#3b5bdb"/>
+<text x="674" y="692" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">param 39 行</text>
+<rect x="1082" y="600" width="430" height="140" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1104" y="636" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">B 字は違うが対が在る</text>
+<circle cx="1108" cy="663" r="2.5" fill="#3b5bdb"/>
+<text x="1120" y="668" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">印: 表の形と種別が別</text>
+<text x="172" y="831.0" font-size="15" font-weight="bold" text-anchor="end" fill="#1b1f2a">B  L61</text>
+<rect x="190" y="756" width="430" height="140" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="212" y="792" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">再評価率表</text>
+<circle cx="216" cy="819" r="2.5" fill="#3b5bdb"/>
+<text x="228" y="824" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">sel: 生年月日帯</text>
+<circle cx="216" cy="843" r="2.5" fill="#3b5bdb"/>
+<text x="228" y="848" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">basis: 被保険者期間月初日 L61</text>
+<rect x="636" y="756" width="430" height="140" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="658" y="792" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">再評価率</text>
+<circle cx="662" cy="819" r="2.5" fill="#3b5bdb"/>
+<text x="674" y="824" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">欄: 生年月日 / basis: 請求日</text>
+<circle cx="662" cy="843" r="2.5" fill="#3b5bdb"/>
+<text x="674" y="848" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">table 20 行</text>
+<rect x="1082" y="756" width="430" height="140" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1104" y="792" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">B 字は違うが対が在る</text>
+<circle cx="1108" cy="819" r="2.5" fill="#3b5bdb"/>
+<text x="1120" y="824" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">印: 基準日の種別が別</text>
+<text x="172" y="987.0" font-size="15" font-weight="bold" text-anchor="end" fill="#1b1f2a">C  L17</text>
+<rect x="190" y="912" width="430" height="140" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="212" y="948" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">介護保険料率_協会けんぽ</text>
+<circle cx="216" cy="975" r="2.5" fill="#3b5bdb"/>
+<text x="228" y="980" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">sel: 介護該当区分 (依存 rule で導出)</text>
+<circle cx="216" cy="999" r="2.5" fill="#3b5bdb"/>
+<text x="228" y="1004" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">棚卸しの表 L17</text>
+<rect x="636" y="912" width="430" height="140" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="658" y="948" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">介護保険料率_協会けんぽ</text>
+<circle cx="662" cy="975" r="2.5" fill="#3b5bdb"/>
+<text x="674" y="980" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">欄: 都道府県</text>
+<circle cx="662" cy="999" r="2.5" fill="#3b5bdb"/>
+<text x="674" y="1004" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">param 141 行</text>
+<rect x="1082" y="912" width="430" height="140" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1104" y="948" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">C 対が無い軸が在る</text>
+<circle cx="1108" cy="975" r="2.5" fill="#3b5bdb"/>
+<text x="1120" y="980" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">対は登録していない</text>
+<text x="172" y="1143.0" font-size="15" font-weight="bold" text-anchor="end" fill="#1b1f2a">C  L60</text>
+<rect x="190" y="1068" width="430" height="140" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="212" y="1104" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">老齢基礎年金_満額</text>
+<circle cx="216" cy="1131" r="2.5" fill="#3b5bdb"/>
+<text x="228" y="1136" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">sel: 新規裁定 / 既裁定</text>
+<circle cx="216" cy="1155" r="2.5" fill="#3b5bdb"/>
+<text x="228" y="1160" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">棚卸しの表 L60</text>
+<rect x="636" y="1068" width="430" height="140" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="658" y="1104" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">老齢基礎年金_満額_月額</text>
+<circle cx="662" cy="1131" r="2.5" fill="#3b5bdb"/>
+<text x="674" y="1136" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">欄: 生年月日</text>
+<circle cx="662" cy="1155" r="2.5" fill="#3b5bdb"/>
+<text x="674" y="1160" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">param 3 行</text>
+<rect x="1082" y="1068" width="430" height="140" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1104" y="1104" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">C 対が無い軸が在る</text>
+<circle cx="1108" cy="1131" r="2.5" fill="#3b5bdb"/>
+<text x="1120" y="1136" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">対は登録していない</text>
+<text x="172" y="1299.0" font-size="15" font-weight="bold" text-anchor="end" fill="#1b1f2a">D  L24</text>
+<rect x="190" y="1224" width="430" height="140" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="212" y="1260" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">保険料_端数処理</text>
+<circle cx="216" cy="1287" r="2.5" fill="#3b5bdb"/>
+<text x="228" y="1292" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">sel: 徴収方法 (給与控除/現金)</text>
+<circle cx="216" cy="1311" r="2.5" fill="#3b5bdb"/>
+<text x="228" y="1316" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">棚卸しの表 L24</text>
+<rect x="636" y="1224" width="430" height="140" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="658" y="1260" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">保険料_端数処理</text>
+<circle cx="662" cy="1287" r="2.5" fill="#3b5bdb"/>
+<text x="674" y="1292" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">欄: なし</text>
+<circle cx="662" cy="1311" r="2.5" fill="#3b5bdb"/>
+<text x="674" y="1316" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">formula 3 行</text>
+<rect x="1082" y="1224" width="430" height="140" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1104" y="1260" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">D 軸の数が違う</text>
+<circle cx="1108" cy="1287" r="2.5" fill="#3b5bdb"/>
+<text x="1120" y="1292" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">印なし</text>
+<text x="172" y="1455.0" font-size="15" font-weight="bold" text-anchor="end" fill="#1b1f2a">E  L42</text>
+<rect x="190" y="1380" width="430" height="140" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="212" y="1416" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">賃金日額_上下限</text>
+<circle cx="216" cy="1443" r="2.5" fill="#3b5bdb"/>
+<text x="228" y="1448" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">sel: 年齢区分</text>
+<circle cx="216" cy="1467" r="2.5" fill="#3b5bdb"/>
+<text x="228" y="1472" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">棚卸しの表 L42</text>
+<rect x="636" y="1380" width="430" height="140" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="658" y="1416" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">賃金日額_上限 / 賃金日額_下限</text>
+<circle cx="662" cy="1443" r="2.5" fill="#3b5bdb"/>
+<text x="674" y="1448" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">欄: 離職時年齢 / なし</text>
+<circle cx="662" cy="1467" r="2.5" fill="#3b5bdb"/>
+<text x="674" y="1472" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">param 12 行 / 3 行</text>
+<rect x="1082" y="1380" width="430" height="140" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1104" y="1416" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">E 1 項目に rule が 2 つ</text>
+<circle cx="1108" cy="1443" r="2.5" fill="#3b5bdb"/>
+<text x="1120" y="1448" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">左右の表では 2 行</text>
+</svg>
