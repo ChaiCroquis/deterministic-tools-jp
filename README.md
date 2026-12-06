@@ -92,6 +92,7 @@
 | 2026-12-03 | [道具は統一行を引くと書いてあっても本番と呼ばれたファイルを開いているとは限らないので、入口から開くファイルまでを下の層へ辿って並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/12/blog-post_02.html) | [`tools/open_trail`](tools/open_trail) |
 | 2026-12-04 | [記録の指紋が全部一致したと出ても置き場のファイルが全部確かめられたとは限らないので、記録の側と置き場の側の両方から並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/12/blog-post_03.html) | [`tools/seal_recount`](tools/seal_recount) |
 | 2026-12-05 | [値の隣に単位の欄が在る表でも全部の値に単位が書いてあるとは限らないので、単位の印の在り所ごとに線の内と外を並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/12/blog-post_04.html) | [`tools/unit_marks`](tools/unit_marks) |
+| 2026-12-06 | [棚卸しの表に引く軸が書いてあっても表の行が同じ軸を持っているとは限らないので、書いた軸と行が持つ軸を項目ごとに左右に並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/12/blog-post_05.html) | [`tools/key_axes`](tools/key_axes) |
 <!-- article-links:end -->
 
 ## この repo に入っているもの
