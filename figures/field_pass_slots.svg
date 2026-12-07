@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1548" height="1556" viewBox="0 0 1548 1556" font-family="'BIZ UDPGothic', 'Yu Gothic UI', 'Meiryo UI', sans-serif">
+<defs><filter id="shadow" x="-5%" y="-5%" width="110%" height="120%"><feGaussianBlur in="SourceAlpha" stdDeviation="3" result="blur"/><feOffset in="blur" dx="0" dy="2" result="off"/><feFlood flood-color="#1b1f2a" flood-opacity="0.10" result="col"/><feComposite in="col" in2="off" operator="in" result="sh"/><feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.5 L7,4 L0,7.5" fill="none" stroke="#5b6272" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect width="1548" height="1556" fill="#f5f6fa"/>
+<text x="36" y="48" font-size="24" font-weight="bold" fill="#1b1f2a">行が持つ欄と出力に並ぶ欄の対応表 — 行を 1 本引く呼び出しの 38 行から代表 9 行</text>
+<text x="36" y="74" font-size="14" fill="#5b6272">左は生成物(2026-09-19)から 1 回数えた件数。右はコードの字からの読みで、実例の束は当てていない。対は対応表に私が書いた読み。見た日 2026-12-07。</text>
+<text x="405.0" y="118" font-size="16" font-weight="bold" text-anchor="middle" fill="#1b1f2a">左 = 行が持つ欄</text>
+<text x="851.0" y="118" font-size="16" font-weight="bold" text-anchor="middle" fill="#1b1f2a">右 = 出力に並ぶ欄</text>
+<text x="1297.0" y="118" font-size="16" font-weight="bold" text-anchor="middle" fill="#1b1f2a">区分と印</text>
+<text x="172" y="207.0" font-size="15" font-weight="bold" text-anchor="end" fill="#1b1f2a">A  rule</text>
+<rect x="190" y="132" width="430" height="140" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="212" y="168" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">rule</text>
+<circle cx="216" cy="195" r="2.5" fill="#5b6272"/>
+<text x="228" y="200" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">1,681 行 / 45 rule</text>
+<circle cx="216" cy="219" r="2.5" fill="#5b6272"/>
+<text x="228" y="224" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">値 45 通り</text>
+<rect x="636" y="132" width="430" height="140" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="658" y="168" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">rule</text>
+<circle cx="662" cy="195" r="2.5" fill="#5b6272"/>
+<text x="674" y="200" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">常に / そのまま</text>
+<circle cx="662" cy="219" r="2.5" fill="#5b6272"/>
+<text x="674" y="224" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">51 行目</text>
+<rect x="1082" y="132" width="430" height="140" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1104" y="168" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">A そのまま出る</text>
+<circle cx="1108" cy="195" r="2.5" fill="#5b6272"/>
+<text x="1120" y="200" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">印なし</text>
+<text x="172" y="363.0" font-size="15" font-weight="bold" text-anchor="end" fill="#1b1f2a">A  priority</text>
+<rect x="190" y="288" width="430" height="140" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="212" y="324" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">priority</text>
+<circle cx="216" cy="351" r="2.5" fill="#5b6272"/>
+<text x="228" y="356" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">1,681 行 / 45 rule</text>
+<circle cx="216" cy="375" r="2.5" fill="#5b6272"/>
+<text x="228" y="380" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">値 1 通り</text>
+<rect x="636" y="288" width="430" height="140" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="658" y="324" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">priority</text>
+<circle cx="662" cy="351" r="2.5" fill="#5b6272"/>
+<text x="674" y="356" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">常に / そのまま</text>
+<circle cx="662" cy="375" r="2.5" fill="#5b6272"/>
+<text x="674" y="380" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">53 行目</text>
+<rect x="1082" y="288" width="430" height="140" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1104" y="324" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">A そのまま出る</text>
+<circle cx="1108" cy="351" r="2.5" fill="#5b6272"/>
+<text x="1120" y="356" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">印: 値の通りの数が 1</text>
+<text x="172" y="519.0" font-size="15" font-weight="bold" text-anchor="end" fill="#1b1f2a">A  unit</text>
+<rect x="190" y="444" width="430" height="140" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="212" y="480" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">payload.unit</text>
+<circle cx="216" cy="507" r="2.5" fill="#5b6272"/>
+<text x="228" y="512" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">1,210 行 / 27 rule</text>
+<circle cx="216" cy="531" r="2.5" fill="#5b6272"/>
+<text x="228" y="536" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">値 6 通り</text>
+<rect x="636" y="444" width="430" height="140" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="658" y="480" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">unit</text>
+<circle cx="662" cy="507" r="2.5" fill="#5b6272"/>
+<text x="674" y="512" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">常に / そのまま</text>
+<circle cx="662" cy="531" r="2.5" fill="#5b6272"/>
+<text x="674" y="536" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">52 行目</text>
+<rect x="1082" y="444" width="430" height="140" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1104" y="480" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">A そのまま出る</text>
+<circle cx="1108" cy="507" r="2.5" fill="#5b6272"/>
+<text x="1120" y="512" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">印: 持つ行が全行でない</text>
+<text x="172" y="675.0" font-size="15" font-weight="bold" text-anchor="end" fill="#1b1f2a">B  valid</text>
+<rect x="190" y="600" width="430" height="140" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="212" y="636" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">valid_from と valid_to</text>
+<circle cx="216" cy="663" r="2.5" fill="#3b5bdb"/>
+<text x="228" y="668" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">どちらも 1,681 行 / 45 rule</text>
+<circle cx="216" cy="687" r="2.5" fill="#3b5bdb"/>
+<text x="228" y="692" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">値 250 通りと 238 通り</text>
+<rect x="636" y="600" width="430" height="140" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="658" y="636" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">valid</text>
+<circle cx="662" cy="663" r="2.5" fill="#3b5bdb"/>
+<text x="674" y="668" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">常に / 形を変える</text>
+<circle cx="662" cy="687" r="2.5" fill="#3b5bdb"/>
+<text x="674" y="692" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">52 行目</text>
+<rect x="1082" y="600" width="430" height="140" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1104" y="636" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">B 形を変えて出る</text>
+<circle cx="1108" cy="663" r="2.5" fill="#3b5bdb"/>
+<text x="1120" y="668" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">印: 2 欄が 1 欄に入る</text>
+<text x="172" y="831.0" font-size="15" font-weight="bold" text-anchor="end" fill="#1b1f2a">B  id</text>
+<rect x="190" y="756" width="430" height="140" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="212" y="792" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">payload.id</text>
+<circle cx="216" cy="819" r="2.5" fill="#3b5bdb"/>
+<text x="228" y="824" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">3 行 / 1 rule</text>
+<circle cx="216" cy="843" r="2.5" fill="#3b5bdb"/>
+<text x="228" y="848" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">値 1 通り</text>
+<rect x="636" y="756" width="430" height="140" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="658" y="792" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">value</text>
+<circle cx="662" cy="819" r="2.5" fill="#3b5bdb"/>
+<text x="674" y="824" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">常に / 形を変える</text>
+<circle cx="662" cy="843" r="2.5" fill="#3b5bdb"/>
+<text x="674" y="848" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">51 行目</text>
+<rect x="1082" y="756" width="430" height="140" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1104" y="792" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">B 形を変えて出る</text>
+<circle cx="1108" cy="819" r="2.5" fill="#3b5bdb"/>
+<text x="1120" y="824" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">印: 同じ欄に A と B の対</text>
+<text x="172" y="987.0" font-size="15" font-weight="bold" text-anchor="end" fill="#1b1f2a">C  cells</text>
+<rect x="190" y="912" width="430" height="140" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="212" y="948" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">payload.cells</text>
+<circle cx="216" cy="975" r="2.5" fill="#3b5bdb"/>
+<text x="228" y="980" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">40 行 / 5 rule</text>
+<circle cx="216" cy="999" r="2.5" fill="#3b5bdb"/>
+<text x="228" y="1004" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">値 38 通り</text>
+<rect x="636" y="912" width="430" height="140" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="658" y="948" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">cells</text>
+<circle cx="662" cy="975" r="2.5" fill="#3b5bdb"/>
+<text x="674" y="980" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">印つき / そのまま</text>
+<circle cx="662" cy="999" r="2.5" fill="#3b5bdb"/>
+<text x="674" y="1004" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">70 行目</text>
+<rect x="1082" y="912" width="430" height="140" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1104" y="948" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">C 条件つきで出る</text>
+<circle cx="1108" cy="975" r="2.5" fill="#3b5bdb"/>
+<text x="1120" y="980" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">value へも形を変えて入る</text>
+<text x="172" y="1143.0" font-size="15" font-weight="bold" text-anchor="end" fill="#1b1f2a">D  text_cash</text>
+<rect x="190" y="1068" width="430" height="140" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="212" y="1104" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">payload.text_cash</text>
+<circle cx="216" cy="1131" r="2.5" fill="#3b5bdb"/>
+<text x="228" y="1136" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">3 行 / 1 rule</text>
+<circle cx="216" cy="1155" r="2.5" fill="#3b5bdb"/>
+<text x="228" y="1160" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">値 1 通り</text>
+<rect x="636" y="1068" width="430" height="140" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="658" y="1104" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">(対なし)</text>
+<circle cx="662" cy="1131" r="2.5" fill="#3b5bdb"/>
+<text x="674" y="1136" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">対応表に</text>
+<circle cx="662" cy="1155" r="2.5" fill="#3b5bdb"/>
+<text x="674" y="1160" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">対を登録していない</text>
+<rect x="1082" y="1068" width="430" height="140" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1104" y="1104" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">D 出力に対が無い</text>
+<circle cx="1108" cy="1131" r="2.5" fill="#3b5bdb"/>
+<text x="1120" y="1136" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">印: 値の通りの数が 1</text>
+<text x="172" y="1299.0" font-size="15" font-weight="bold" text-anchor="end" fill="#1b1f2a">D  known_from</text>
+<rect x="190" y="1224" width="430" height="140" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="212" y="1260" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">known_from</text>
+<circle cx="216" cy="1287" r="2.5" fill="#3b5bdb"/>
+<text x="228" y="1292" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">1,681 行 / 45 rule</text>
+<circle cx="216" cy="1311" r="2.5" fill="#3b5bdb"/>
+<text x="228" y="1316" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">値 248 通り</text>
+<rect x="636" y="1224" width="430" height="140" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="658" y="1260" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">(対なし)</text>
+<circle cx="662" cy="1287" r="2.5" fill="#3b5bdb"/>
+<text x="674" y="1292" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">対応表に</text>
+<circle cx="662" cy="1311" r="2.5" fill="#3b5bdb"/>
+<text x="674" y="1316" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">対を登録していない</text>
+<rect x="1082" y="1224" width="430" height="140" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1104" y="1260" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">D 出力に対が無い</text>
+<circle cx="1108" cy="1287" r="2.5" fill="#3b5bdb"/>
+<text x="1120" y="1292" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">印なし</text>
+<text x="172" y="1455.0" font-size="15" font-weight="bold" text-anchor="end" fill="#1b1f2a">E  as_of</text>
+<rect x="190" y="1380" width="430" height="140" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="212" y="1416" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">(対なし)</text>
+<circle cx="216" cy="1443" r="2.5" fill="#3b5bdb"/>
+<text x="228" y="1448" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">対応表に</text>
+<circle cx="216" cy="1467" r="2.5" fill="#3b5bdb"/>
+<text x="228" y="1472" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">対を登録していない</text>
+<rect x="636" y="1380" width="430" height="140" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="658" y="1416" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">as_of</text>
+<circle cx="662" cy="1443" r="2.5" fill="#3b5bdb"/>
+<text x="674" y="1448" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">常に</text>
+<circle cx="662" cy="1467" r="2.5" fill="#3b5bdb"/>
+<text x="674" y="1472" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">71 行目</text>
+<rect x="1082" y="1380" width="430" height="140" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1104" y="1416" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">E 行の欄に対が無い</text>
+<circle cx="1108" cy="1443" r="2.5" fill="#3b5bdb"/>
+<text x="1120" y="1448" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">印なし</text>
+</svg>

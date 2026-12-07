@@ -1,0 +1,10 @@
+欄の道筋,呼び出し,出力の欄,写し方,出典
+item,1 件引く,item,そのまま,私の読み(hiku.py 12 行目)
+detail.amount,1 件引く,amount,そのまま,私の読み(hiku.py 12 行目)
+detail.code,1 件引く,amount,形を変える,私の読み(hiku.py 12 行目)
+start,1 件引く,period,形を変える,私の読み(hiku.py 13 行目)
+end,1 件引く,period,形を変える,私の読み(hiku.py 13 行目)
+detail.zones,1 件引く,zones,そのまま,私の読み(hiku.py 20 行目)
+detail.zones,1 件引く,amount,形を変える,私の読み(hiku.py 19 行目)
+detail.tier,1 件引く,tier,そのまま,私の読み(hiku.py 21 行目)
+item,一覧,item,そのまま,私の読み(hiku.py 30 行目)

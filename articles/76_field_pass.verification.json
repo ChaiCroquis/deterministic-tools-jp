@@ -1,0 +1,185 @@
+{
+ "article": "76_field_pass.md",
+ "numbers": [
+  {
+   "value": "1681",
+   "what": "表の全行の数 / 全行が持つ欄の行数(本文の表記は 1,681)",
+   "source": "テスト実走 2026-12-07(tools/field_pass、test_measure_kazuhyou_sizes, test_measure_kazuhyou_ledger_rows_named_in_article)"
+  },
+  {
+   "value": "45",
+   "what": "rule の数 / rule の欄の値の通りの数",
+   "source": "テスト実走 2026-12-07(tools/field_pass、test_measure_kazuhyou_sizes, test_measure_kazuhyou_ledger_rows_named_in_article)"
+  },
+  {
+   "value": "35",
+   "what": "行の欄の台帳の行数 / 依存の並びの並べた表の行数 / 対応表を空にしたときの D",
+   "source": "テスト実走 2026-12-07(tools/field_pass、test_measure_kazuhyou_sizes, test_measure_kazuhyou_categories, test_measure_kazuhyou_empty_taiou)"
+  },
+  {
+   "value": "12",
+   "what": "いちばん上の欄の数 / meta の中の欄の数 / meta の中で出力に対が無い欄の数",
+   "source": "テスト実走 2026-12-07(tools/field_pass、test_measure_kazuhyou_sizes, test_measure_kazuhyou_categories)"
+  },
+  {
+   "value": "11",
+   "what": "payload の中の欄の数",
+   "source": "テスト実走 2026-12-07(tools/field_pass、test_measure_kazuhyou_sizes)"
+  },
+  {
+   "value": "13",
+   "what": "行を 1 本引く呼び出しの出力の欄の数 / 対応表を空にしたときの E",
+   "source": "テスト実走 2026-12-07(tools/field_pass、test_measure_kazuhyou_sizes, test_measure_kazuhyou_empty_taiou)"
+  },
+  {
+   "value": "16",
+   "what": "出力の欄の台帳の行数",
+   "source": "テスト実走 2026-12-07(tools/field_pass、test_measure_kazuhyou_sizes)"
+  },
+  {
+   "value": "17",
+   "what": "対応表に登録した対の数",
+   "source": "テスト実走 2026-12-07(tools/field_pass、test_measure_kazuhyou_sizes)"
+  },
+  {
+   "value": "14",
+   "what": "行を 1 本引く呼び出しに登録した対の数 / 出力に対が無い欄のうち一部の行だけが持つ欄の数",
+   "source": "テスト実走 2026-12-07(tools/field_pass、test_measure_kazuhyou_sizes, test_measure_kazuhyou_marks)"
+  },
+  {
+   "value": "38",
+   "what": "行を 1 本引く呼び出しの並べた表の行数 / payload.cells の値の通りの数",
+   "source": "テスト実走 2026-12-07(tools/field_pass、test_measure_kazuhyou_categories, test_measure_kazuhyou_ledger_rows_named_in_article)"
+  },
+  {
+   "value": "73",
+   "what": "並べた表の行数(2 つの呼び出しの合計)",
+   "source": "テスト実走 2026-12-07(tools/field_pass、test_measure_kazuhyou_categories)"
+  },
+  {
+   "value": "22",
+   "what": "行を 1 本引く呼び出しで出力に対が無い欄の数 / テストの本数(pytest 実走 2026-12-07 の 22 passed)",
+   "source": "テスト実走 2026-12-07(tools/field_pass、test_measure_kazuhyou_categories)"
+  },
+  {
+   "value": "32",
+   "what": "依存の並びで出力に対が無い欄の数",
+   "source": "テスト実走 2026-12-07(tools/field_pass、test_measure_kazuhyou_categories)"
+  },
+  {
+   "value": "37",
+   "what": "payload.cells から value への 1 対を外したときの、行を 1 本引く呼び出しの行数",
+   "source": "テスト実走 2026-12-07(tools/field_pass、test_measure_kazuhyou_without_cells_to_value_pair)"
+  },
+  {
+   "value": "48",
+   "what": "対応表を空にしたときの、行を 1 本引く呼び出しの行数",
+   "source": "テスト実走 2026-12-07(tools/field_pass、test_measure_kazuhyou_empty_taiou)"
+  },
+  {
+   "value": "1638",
+   "what": "payload.value を持つ行数(本文の表記は 1,638)",
+   "source": "テスト実走 2026-12-07(tools/field_pass、test_measure_kazuhyou_ledger_rows_named_in_article)"
+  },
+  {
+   "value": "39",
+   "what": "payload.value を持つ rule の数",
+   "source": "テスト実走 2026-12-07(tools/field_pass、test_measure_kazuhyou_ledger_rows_named_in_article)"
+  },
+  {
+   "value": "600",
+   "what": "payload.value の値の通りの数",
+   "source": "テスト実走 2026-12-07(tools/field_pass、test_measure_kazuhyou_ledger_rows_named_in_article)"
+  },
+  {
+   "value": "1210",
+   "what": "payload.unit を持つ行数(本文の表記は 1,210)",
+   "source": "テスト実走 2026-12-07(tools/field_pass、test_measure_kazuhyou_ledger_rows_named_in_article)"
+  },
+  {
+   "value": "27",
+   "what": "payload.unit を持つ rule の数",
+   "source": "テスト実走 2026-12-07(tools/field_pass、test_measure_kazuhyou_ledger_rows_named_in_article)"
+  },
+  {
+   "value": "471",
+   "what": "payload.unit を持たない行数",
+   "source": "テスト実走 2026-12-07(tools/field_pass、test_measure_kazuhyou_ledger_rows_named_in_article)"
+  },
+  {
+   "value": "18",
+   "what": "payload.unit を持たない rule の数",
+   "source": "テスト実走 2026-12-07(tools/field_pass、test_measure_kazuhyou_ledger_rows_named_in_article)"
+  },
+  {
+   "value": "40",
+   "what": "payload.cells を持つ行数",
+   "source": "テスト実走 2026-12-07(tools/field_pass、test_measure_kazuhyou_ledger_rows_named_in_article)"
+  },
+  {
+   "value": "248",
+   "what": "known_from の値の通りの数",
+   "source": "テスト実走 2026-12-07(tools/field_pass、test_measure_kazuhyou_ledger_rows_named_in_article)"
+  },
+  {
+   "value": "250",
+   "what": "valid_from の値の通りの数",
+   "source": "テスト実走 2026-12-07(tools/field_pass、test_measure_kazuhyou_ledger_rows_named_in_article)"
+  },
+  {
+   "value": "238",
+   "what": "valid_to の値の通りの数(図 1 に記載)",
+   "source": "テスト実走 2026-12-07(tools/field_pass、test_measure_kazuhyou_ledger_rows_named_in_article)"
+  },
+  {
+   "value": "10",
+   "what": "合成の表の欄の数",
+   "source": "テスト実走 2026-12-07(tools/field_pass、test_gousei_categories_and_marks)"
+  },
+  {
+   "value": "23",
+   "what": "合成の表の並べた表の行数",
+   "source": "テスト実走 2026-12-07(tools/field_pass、test_gousei_categories_and_marks)"
+  },
+  {
+   "value": "20",
+   "what": "合成の表の全行の数(コマンド例の --zengyou)",
+   "source": "テスト実走 2026-12-07(tools/field_pass、test_gousei_categories_and_marks)"
+  },
+  {
+   "value": "300",
+   "what": "性質テストの通り数(max_examples)",
+   "source": "テスト実走 2026-12-07(tools/field_pass、tests/test_field_pass_property.py の settings)"
+  },
+  {
+   "value": "51",
+   "what": "出力を組み立てるコードの 51 行目",
+   "source": "私の記録(非公開)のコードの行番号を、出力の欄の台帳の出典として写したもの(tools/field_pass/fixtures/kazuhyou/shutsu.csv)"
+  },
+  {
+   "value": "52",
+   "what": "出力を組み立てるコードの 52 行目",
+   "source": "私の記録(非公開)のコードの行番号を、出力の欄の台帳の出典として写したもの(tools/field_pass/fixtures/kazuhyou/shutsu.csv)"
+  },
+  {
+   "value": "53",
+   "what": "出力を組み立てるコードの 53 行目",
+   "source": "私の記録(非公開)のコードの行番号を、出力の欄の台帳の出典として写したもの(tools/field_pass/fixtures/kazuhyou/shutsu.csv)"
+  },
+  {
+   "value": "70",
+   "what": "出力を組み立てるコードの 70 行目",
+   "source": "私の記録(非公開)のコードの行番号を、出力の欄の台帳の出典として写したもの(tools/field_pass/fixtures/kazuhyou/shutsu.csv)"
+  },
+  {
+   "value": "71",
+   "what": "出力を組み立てるコードの 71 行目",
+   "source": "私の記録(非公開)のコードの行番号を、出力の欄の台帳の出典として写したもの(tools/field_pass/fixtures/kazuhyou/shutsu.csv)"
+  },
+  {
+   "value": "77",
+   "what": "出力を組み立てるコードの 77 行目",
+   "source": "私の記録(非公開)のコードの行番号を、出力の欄の台帳の出典として写したもの(tools/field_pass/fixtures/kazuhyou/shutsu.csv)"
+  }
+ ]
+}

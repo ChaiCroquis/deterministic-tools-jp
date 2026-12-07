@@ -1,0 +1,9 @@
+呼び出し,出力の欄,出る条件,条件の字,出典
+1 件引く,item,常に,,hiku.py 12 行目
+1 件引く,amount,常に,,hiku.py 12 行目
+1 件引く,period,常に,,hiku.py 13 行目
+1 件引く,zones,印つき,zones if full else None,hiku.py 20 行目
+1 件引く,tier,種別つき,"if kind == ""step""",hiku.py 21 行目
+1 件引く,asked_at,常に,,hiku.py 22 行目
+一覧,item,常に,,hiku.py 30 行目
+一覧,count,常に,,hiku.py 30 行目

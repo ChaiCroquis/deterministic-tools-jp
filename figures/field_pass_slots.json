@@ -1,0 +1,253 @@
+{
+ "title": "行が持つ欄と出力に並ぶ欄の対応表 — 行を 1 本引く呼び出しの 38 行から代表 9 行",
+ "subtitle": "左は生成物(2026-09-19)から 1 回数えた件数。右はコードの字からの読みで、実例の束は当てていない。対は対応表に私が書いた読み。見た日 2026-12-07。",
+ "x_axis": {
+  "label": "",
+  "cols": [
+   "左 = 行が持つ欄",
+   "右 = 出力に並ぶ欄",
+   "区分と印"
+  ]
+ },
+ "y_axis": {
+  "label": "",
+  "rows": [
+   "A  rule",
+   "A  priority",
+   "A  unit",
+   "B  valid",
+   "B  id",
+   "C  cells",
+   "D  text_cash",
+   "D  known_from",
+   "E  as_of"
+  ]
+ },
+ "cells": [
+  [
+   {
+    "name": "rule",
+    "items": [
+     "1,681 行 / 45 rule",
+     "値 45 通り"
+    ],
+    "tone": "muted"
+   },
+   {
+    "name": "rule",
+    "items": [
+     "常に / そのまま",
+     "51 行目"
+    ],
+    "tone": "muted"
+   },
+   {
+    "name": "A そのまま出る",
+    "items": [
+     "印なし"
+    ],
+    "tone": "muted"
+   }
+  ],
+  [
+   {
+    "name": "priority",
+    "items": [
+     "1,681 行 / 45 rule",
+     "値 1 通り"
+    ],
+    "tone": "muted"
+   },
+   {
+    "name": "priority",
+    "items": [
+     "常に / そのまま",
+     "53 行目"
+    ],
+    "tone": "muted"
+   },
+   {
+    "name": "A そのまま出る",
+    "items": [
+     "印: 値の通りの数が 1"
+    ],
+    "tone": "muted"
+   }
+  ],
+  [
+   {
+    "name": "payload.unit",
+    "items": [
+     "1,210 行 / 27 rule",
+     "値 6 通り"
+    ],
+    "tone": "muted"
+   },
+   {
+    "name": "unit",
+    "items": [
+     "常に / そのまま",
+     "52 行目"
+    ],
+    "tone": "muted"
+   },
+   {
+    "name": "A そのまま出る",
+    "items": [
+     "印: 持つ行が全行でない"
+    ],
+    "tone": "muted"
+   }
+  ],
+  [
+   {
+    "name": "valid_from と valid_to",
+    "items": [
+     "どちらも 1,681 行 / 45 rule",
+     "値 250 通りと 238 通り"
+    ],
+    "tone": "accent"
+   },
+   {
+    "name": "valid",
+    "items": [
+     "常に / 形を変える",
+     "52 行目"
+    ],
+    "tone": "accent"
+   },
+   {
+    "name": "B 形を変えて出る",
+    "items": [
+     "印: 2 欄が 1 欄に入る"
+    ],
+    "tone": "accent"
+   }
+  ],
+  [
+   {
+    "name": "payload.id",
+    "items": [
+     "3 行 / 1 rule",
+     "値 1 通り"
+    ],
+    "tone": "accent"
+   },
+   {
+    "name": "value",
+    "items": [
+     "常に / 形を変える",
+     "51 行目"
+    ],
+    "tone": "accent"
+   },
+   {
+    "name": "B 形を変えて出る",
+    "items": [
+     "印: 同じ欄に A と B の対"
+    ],
+    "tone": "accent"
+   }
+  ],
+  [
+   {
+    "name": "payload.cells",
+    "items": [
+     "40 行 / 5 rule",
+     "値 38 通り"
+    ],
+    "tone": "accent"
+   },
+   {
+    "name": "cells",
+    "items": [
+     "印つき / そのまま",
+     "70 行目"
+    ],
+    "tone": "accent"
+   },
+   {
+    "name": "C 条件つきで出る",
+    "items": [
+     "value へも形を変えて入る"
+    ],
+    "tone": "accent"
+   }
+  ],
+  [
+   {
+    "name": "payload.text_cash",
+    "items": [
+     "3 行 / 1 rule",
+     "値 1 通り"
+    ],
+    "tone": "accent"
+   },
+   {
+    "name": "(対なし)",
+    "items": [
+     "対応表に",
+     "対を登録していない"
+    ],
+    "tone": "accent"
+   },
+   {
+    "name": "D 出力に対が無い",
+    "items": [
+     "印: 値の通りの数が 1"
+    ],
+    "tone": "accent"
+   }
+  ],
+  [
+   {
+    "name": "known_from",
+    "items": [
+     "1,681 行 / 45 rule",
+     "値 248 通り"
+    ],
+    "tone": "accent"
+   },
+   {
+    "name": "(対なし)",
+    "items": [
+     "対応表に",
+     "対を登録していない"
+    ],
+    "tone": "accent"
+   },
+   {
+    "name": "D 出力に対が無い",
+    "items": [
+     "印なし"
+    ],
+    "tone": "accent"
+   }
+  ],
+  [
+   {
+    "name": "(対なし)",
+    "items": [
+     "対応表に",
+     "対を登録していない"
+    ],
+    "tone": "accent"
+   },
+   {
+    "name": "as_of",
+    "items": [
+     "常に",
+     "71 行目"
+    ],
+    "tone": "accent"
+   },
+   {
+    "name": "E 行の欄に対が無い",
+    "items": [
+     "印なし"
+    ],
+    "tone": "accent"
+   }
+  ]
+ ]
+}

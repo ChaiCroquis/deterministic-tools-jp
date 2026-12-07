@@ -1,0 +1,11 @@
+欄の道筋,行数,rule数,値の通り数,出典
+item,20,4,4,送料の表メモ L2
+start,20,4,3,送料の表メモ L3
+end,20,4,3,送料の表メモ L4
+note,20,4,1,送料の表メモ L5
+detail.amount,18,3,7,送料の表メモ L6
+detail.code,2,1,2,送料の表メモ L7
+detail.zones,5,1,5,送料の表メモ L8
+detail.memo,3,1,,送料の表メモ L9
+detail.tier,4,1,3,送料の表メモ L10
+origin.checked_by,20,4,2,送料の表メモ L11
