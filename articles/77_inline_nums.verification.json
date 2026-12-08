@@ -1,0 +1,130 @@
+{
+ "article": "77_inline_nums.md",
+ "numbers": [
+  {
+   "value": "1681",
+   "what": "数表の全行の数(本文の表記は 1,681)",
+   "source": "写す手伝いの実走出力 2026-12-08(tools/inline_nums/fixtures/utsusu.py が数表から数えて表示)"
+  },
+  {
+   "value": "45",
+   "what": "数表の rule の数",
+   "source": "写す手伝いの実走出力 2026-12-08(tools/inline_nums/fixtures/utsusu.py が数表から数えて表示)"
+  },
+  {
+   "value": "14",
+   "what": "式の一覧の式の数 / 式の字の表のうち式の一覧の行数",
+   "source": "テスト実走 2026-12-08(tools/inline_nums、test_measure_shutten_table_sizes, test_measure_shutten_formula_list_side)"
+  },
+  {
+   "value": "65",
+   "what": "式の字の表の行数 / 年齢の帯の名前「60歳以上65歳未満」の中の字",
+   "source": "テスト実走 2026-12-08(tools/inline_nums、test_measure_shutten_table_sizes) / 帯の名前は写した表の絞り込みの欄の字 verbatim"
+  },
+  {
+   "value": "60",
+   "what": "年齢の帯の名前「60歳以上65歳未満」の中の字",
+   "source": "写した表(tools/inline_nums/fixtures/shutten/shiki.csv)の絞り込みの欄の字 verbatim"
+  },
+  {
+   "value": "51",
+   "what": "行の式の字の本数",
+   "source": "テスト実走 2026-12-08(tools/inline_nums、test_measure_shutten_table_sizes)"
+  },
+  {
+   "value": "12",
+   "what": "基本手当の rule の行数 / 1 つの開始日にだけ出る数の種類と行数 / 0.5 が並ぶ行数",
+   "source": "テスト実走 2026-12-08(tools/inline_nums、test_measure_shutten_table_sizes, test_measure_shutten_row_side_kinds_and_days)"
+  },
+  {
+   "value": "48",
+   "what": "帯の数(1 本目の式の字の本数)",
+   "source": "テスト実走 2026-12-08(tools/inline_nums、test_measure_shutten_table_sizes)"
+  },
+  {
+   "value": "113",
+   "what": "並べた数の行数",
+   "source": "テスト実走 2026-12-08(tools/inline_nums、test_measure_shutten_categories)"
+  },
+  {
+   "value": "105",
+   "what": "行の式の字の数(A + B)/ 帯の端の列を空にしたときの B",
+   "source": "テスト実走 2026-12-08(tools/inline_nums、test_measure_shutten_categories, test_measure_shutten_experiments)"
+  },
+  {
+   "value": "39",
+   "what": "区分 A(帯の端と同じ数)",
+   "source": "テスト実走 2026-12-08(tools/inline_nums、test_measure_shutten_categories)"
+  },
+  {
+   "value": "66",
+   "what": "区分 B(帯の端に無い数)/ 式を評価する側のコードの行番号(66 行目)",
+   "source": "テスト実走 2026-12-08(tools/inline_nums、test_measure_shutten_categories) / 行番号は私の記録(非公開)のコードの字"
+  },
+  {
+   "value": "19",
+   "what": "帯の端に無い数の種類",
+   "source": "テスト実走 2026-12-08(tools/inline_nums、test_measure_shutten_row_side_kinds_and_days)"
+  },
+  {
+   "value": "54",
+   "what": "帯の端に無い数のうち、全部の開始日に出る数の行数",
+   "source": "テスト実走 2026-12-08(tools/inline_nums、test_measure_shutten_row_side_kinds_and_days)"
+  },
+  {
+   "value": "10",
+   "what": "式の字に数が無い式の数 / 関数の登録表を外したときの数が並ばない式の数",
+   "source": "テスト実走 2026-12-08(tools/inline_nums、test_measure_shutten_formula_list_side, test_measure_shutten_experiments)"
+  },
+  {
+   "value": "180",
+   "what": "式の一覧の式の字の中の数(賃金日額の式)",
+   "source": "写した表(tools/inline_nums/fixtures/shutten/shiki.csv)の式の字 verbatim / テスト実走 2026-12-08(tools/inline_nums、test_measure_shutten_formula_list_side)"
+  },
+  {
+   "value": "50",
+   "what": "端数の決まりの本文の字(50 銭)",
+   "source": "写した対の登録表(tools/inline_nums/fixtures/shutten/tsui.csv)の理由の欄に引いた字 verbatim"
+  },
+  {
+   "value": "5480",
+   "what": "行の式の字の中の数の例(帯の端と同じ数)",
+   "source": "写した表(tools/inline_nums/fixtures/shutten/shiki.csv)の式の字 verbatim"
+  },
+  {
+   "value": "12120",
+   "what": "行の式の字の中の数の例(帯の端と同じ数)",
+   "source": "写した表(tools/inline_nums/fixtures/shutten/shiki.csv)の式の字 verbatim"
+  },
+  {
+   "value": "7830",
+   "what": "行の式の字の中の数の例(上限の額)",
+   "source": "写した表(tools/inline_nums/fixtures/shutten/shiki.csv)の式の字 verbatim"
+  },
+  {
+   "value": "7845",
+   "what": "行の式の字の中の数の例(上限の額)",
+   "source": "写した表(tools/inline_nums/fixtures/shutten/shiki.csv)の式の字 verbatim"
+  },
+  {
+   "value": "24",
+   "what": "0.8 が並ぶ行数(出力の例の中)",
+   "source": "テスト実走 2026-12-08(tools/inline_nums、test_measure_shutten_row_side_kinds_and_days)"
+  },
+  {
+   "value": "26",
+   "what": "テストの本数(26 passed)",
+   "source": "テスト実走 2026-12-08(python -m pytest tools/inline_nums -q の出力)"
+  },
+  {
+   "value": "300",
+   "what": "性質テストの通り数",
+   "source": "テスト実走 2026-12-08(tools/inline_nums、test_inline_nums_property.py の @settings(max_examples=300))"
+  },
+  {
+   "value": "15",
+   "what": "合成の表で並ぶ数の行数",
+   "source": "テスト実走 2026-12-08(tools/inline_nums、test_gousei_categories_and_rows)"
+  }
+ ]
+}

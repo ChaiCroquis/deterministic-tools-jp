@@ -1,0 +1,2 @@
+関数,数,場所の字,出典
+round50,0.5,"frac <= Decimal(""0.5"")",formulas.py 31 行目
