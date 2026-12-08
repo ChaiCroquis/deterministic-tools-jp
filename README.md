@@ -94,6 +94,7 @@
 | 2026-12-05 | [値の隣に単位の欄が在る表でも全部の値に単位が書いてあるとは限らないので、単位の印の在り所ごとに線の内と外を並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/12/blog-post_04.html) | [`tools/unit_marks`](tools/unit_marks) |
 | 2026-12-06 | [棚卸しの表に引く軸が書いてあっても表の行が同じ軸を持っているとは限らないので、書いた軸と行が持つ軸を項目ごとに左右に並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/12/blog-post_05.html) | [`tools/key_axes`](tools/key_axes) |
 | 2026-12-07 | [数表の行に欄が載っていても引いた出力にその欄が出てくるとは限らないので、行が持つ欄と出力に出る欄を 1 欄 1 行で並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/12/1-1.html) | [`tools/field_pass`](tools/field_pass) |
+| 2026-12-08 | [計算に使う数が数表の行に在っても式の字の中の数まで行に在るとは限らないので、式に書かれた数を在り所ごとに並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/12/blog-post_07.html) | [`tools/inline_nums`](tools/inline_nums) |
 <!-- article-links:end -->
 
 ## この repo に入っているもの
