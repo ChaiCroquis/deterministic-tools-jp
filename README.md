@@ -95,6 +95,7 @@
 | 2026-12-06 | [棚卸しの表に引く軸が書いてあっても表の行が同じ軸を持っているとは限らないので、書いた軸と行が持つ軸を項目ごとに左右に並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/12/blog-post_05.html) | [`tools/key_axes`](tools/key_axes) |
 | 2026-12-07 | [数表の行に欄が載っていても引いた出力にその欄が出てくるとは限らないので、行が持つ欄と出力に出る欄を 1 欄 1 行で並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/12/1-1.html) | [`tools/field_pass`](tools/field_pass) |
 | 2026-12-08 | [計算に使う数が数表の行に在っても式の字の中の数まで行に在るとは限らないので、式に書かれた数を在り所ごとに並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/12/blog-post_07.html) | [`tools/inline_nums`](tools/inline_nums) |
+| 2026-12-09 | [数表が何行あると書いてあっても行の数が引ける値の数とは限らないので、行の数と値の数を項目ごとに左右に並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/12/blog-post_08.html) | [`tools/row_grain`](tools/row_grain) |
 <!-- article-links:end -->
 
 ## この repo に入っているもの
