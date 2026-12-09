@@ -1,0 +1,255 @@
+{
+ "article": "78_row_grain.md",
+ "numbers": [
+  {
+   "value": "1681",
+   "what": "数表の全行の数 = 行の数の全体の合計(本文の表記は 1,681)",
+   "source": "テスト実走 2026-12-09(tools/row_grain、test_measure_shutten_size) / 文書の字は STATUS_2026-09-20.md 58 行目と 20 行目 verbatim"
+  },
+  {
+   "value": "45",
+   "what": "数表の項目(rule)の数 / 行の数での順と引ける単位の数での順が違う項目の数 / 端数処理の決まりの中に書かれた数の個数での順",
+   "source": "テスト実走 2026-12-09(tools/row_grain、test_measure_shutten_size, test_measure_shutten_table_items)"
+  },
+  {
+   "value": "3269",
+   "what": "引ける単位の数の全体の合計(本文の表記は 3,269)",
+   "source": "テスト実走 2026-12-09(tools/row_grain、test_measure_shutten_size)"
+  },
+  {
+   "value": "4151",
+   "what": "中に書かれた数の個数の全体の合計(本文の表記は 4,151)",
+   "source": "テスト実走 2026-12-09(tools/row_grain、test_measure_shutten_size)"
+  },
+  {
+   "value": "9930",
+   "what": "葉の数の全体の合計(本文の表記は 9,930)",
+   "source": "テスト実走 2026-12-09(tools/row_grain、test_measure_shutten_size)"
+  },
+  {
+   "value": "40",
+   "what": "表を持つ行(種別 table)の行の数",
+   "source": "テスト実走 2026-12-09(tools/row_grain、test_measure_shutten_kinds, test_measure_shutten_marks)"
+  },
+  {
+   "value": "1628",
+   "what": "表を持つ行の引ける単位の数(本文の表記は 1,628)",
+   "source": "テスト実走 2026-12-09(tools/row_grain、test_measure_shutten_kinds)"
+  },
+  {
+   "value": "2498",
+   "what": "表を持つ行の中に書かれた数の個数(本文の表記は 2,498)",
+   "source": "テスト実走 2026-12-09(tools/row_grain、test_measure_shutten_kinds)"
+  },
+  {
+   "value": "1638",
+   "what": "種別 param の行の数(本文の表記は 1,638)",
+   "source": "テスト実走 2026-12-09(tools/row_grain、test_measure_shutten_kinds)"
+  },
+  {
+   "value": "1653",
+   "what": "種別 param の中に書かれた数の個数(本文の表記は 1,653)",
+   "source": "テスト実走 2026-12-09(tools/row_grain、test_measure_shutten_kinds)"
+  },
+  {
+   "value": "15",
+   "what": "param の数の個数が行の数より多い分",
+   "source": "テスト実走 2026-12-09(tools/row_grain、test_measure_shutten_kinds)"
+  },
+  {
+   "value": "49",
+   "what": "表を持つ行の引ける単位の数の割合 49.8% の整数部",
+   "source": "テスト実走 2026-12-09(tools/row_grain、test_measure_shutten_kinds。道具の出力の百分率の字 49.8%)"
+  },
+  {
+   "value": "60",
+   "what": "表を持つ行の中に書かれた数の個数の割合 60.2% の整数部",
+   "source": "テスト実走 2026-12-09(tools/row_grain、test_measure_shutten_kinds。道具の出力の百分率の字 60.2%)"
+  },
+  {
+   "value": "97",
+   "what": "param の行の数の割合 97.4% の整数部",
+   "source": "テスト実走 2026-12-09(tools/row_grain、test_measure_shutten_kinds。道具の出力の百分率の字 97.4%)"
+  },
+  {
+   "value": "50",
+   "what": "param の引ける単位の数の割合 50.1% の整数部 / 等級表(健保)の 1 行あたりの単位の数",
+   "source": "テスト実走 2026-12-09(tools/row_grain、test_measure_shutten_kinds, test_measure_shutten_table_items)"
+  },
+  {
+   "value": "39",
+   "what": "param の中に書かれた数の個数の割合 39.8% の整数部",
+   "source": "テスト実走 2026-12-09(tools/row_grain、test_measure_shutten_kinds。道具の出力の百分率の字 39.8%)"
+  },
+  {
+   "value": "1079",
+   "what": "地域別最低賃金の行の数・引ける単位の数・中に書かれた数の個数(本文の表記は 1,079)",
+   "source": "テスト実走 2026-12-09(tools/row_grain、test_measure_shutten_table_items)"
+  },
+  {
+   "value": "1250",
+   "what": "再評価率の引ける単位の数・中に書かれた数の個数(本文の表記は 1,250)",
+   "source": "テスト実走 2026-12-09(tools/row_grain、test_measure_shutten_table_items)"
+  },
+  {
+   "value": "20",
+   "what": "再評価率の行の数 / 文書の 20 行目(結果の欄)",
+   "source": "テスト実走 2026-12-09(tools/row_grain、test_measure_shutten_table_items) / 行番号は STATUS_2026-09-20.md を開いて確認 2026-12-09"
+  },
+  {
+   "value": "62",
+   "what": "再評価率の 1 行あたりの単位の数・数の個数の最小",
+   "source": "テスト実走 2026-12-09(tools/row_grain、test_measure_shutten_table_items, test_measure_shutten_per_row)"
+  },
+  {
+   "value": "63",
+   "what": "再評価率の 1 行あたりの単位の数・数の個数の最大",
+   "source": "テスト実走 2026-12-09(tools/row_grain、test_measure_shutten_table_items, test_measure_shutten_per_row)"
+  },
+  {
+   "value": "10",
+   "what": "62 個・63 個の数を持つ行の数(それぞれ)/ 従前額保障_再評価率の引ける単位の数での順",
+   "source": "テスト実走 2026-12-09(tools/row_grain、test_measure_shutten_per_row, test_measure_shutten_table_items)"
+  },
+  {
+   "value": "24",
+   "what": "等級表(健保)の行の数での順",
+   "source": "テスト実走 2026-12-09(tools/row_grain、test_measure_shutten_table_items)"
+  },
+  {
+   "value": "150",
+   "what": "等級表(健保)の引ける単位の数",
+   "source": "テスト実走 2026-12-09(tools/row_grain、test_measure_shutten_table_items)"
+  },
+  {
+   "value": "594",
+   "what": "等級表(健保)の中に書かれた数の個数",
+   "source": "テスト実走 2026-12-09(tools/row_grain、test_measure_shutten_table_items)"
+  },
+  {
+   "value": "198",
+   "what": "等級表(健保)の 1 行が持つ数の個数",
+   "source": "テスト実走 2026-12-09(tools/row_grain、test_measure_shutten_table_items, test_measure_shutten_per_row)"
+  },
+  {
+   "value": "14",
+   "what": "等級表(厚年)の行の数での順",
+   "source": "テスト実走 2026-12-09(tools/row_grain、test_measure_shutten_table_items)"
+  },
+  {
+   "value": "134",
+   "what": "等級表(厚年)の引ける単位の数 / 1 行が持つ数の個数の 1 つ",
+   "source": "テスト実走 2026-12-09(tools/row_grain、test_measure_shutten_table_items, test_measure_shutten_per_row)"
+  },
+  {
+   "value": "524",
+   "what": "等級表(厚年)の中に書かれた数の個数",
+   "source": "テスト実走 2026-12-09(tools/row_grain、test_measure_shutten_table_items)"
+  },
+  {
+   "value": "32",
+   "what": "等級表(厚年)の 1 行あたりの単位の数の最小",
+   "source": "テスト実走 2026-12-09(tools/row_grain、test_measure_shutten_table_items)"
+  },
+  {
+   "value": "35",
+   "what": "等級表(厚年)の 1 行あたりの単位の数の最大",
+   "source": "テスト実走 2026-12-09(tools/row_grain、test_measure_shutten_table_items)"
+  },
+  {
+   "value": "128",
+   "what": "等級表(厚年)の 1 行が持つ数の個数の 1 つ",
+   "source": "テスト実走 2026-12-09(tools/row_grain、test_measure_shutten_per_row)"
+  },
+  {
+   "value": "130",
+   "what": "等級表(厚年)の 1 行が持つ数の個数の 1 つ",
+   "source": "テスト実走 2026-12-09(tools/row_grain、test_measure_shutten_per_row)"
+  },
+  {
+   "value": "132",
+   "what": "等級表(厚年)の 1 行が持つ数の個数の 1 つ",
+   "source": "テスト実走 2026-12-09(tools/row_grain、test_measure_shutten_per_row)"
+  },
+  {
+   "value": "12",
+   "what": "基本手当日額_計算式の行の数 / 数を 7 つ持つ行の数",
+   "source": "テスト実走 2026-12-09(tools/row_grain、test_measure_shutten_table_items, test_measure_shutten_per_row)"
+  },
+  {
+   "value": "48",
+   "what": "基本手当日額_計算式の引ける単位の数",
+   "source": "テスト実走 2026-12-09(tools/row_grain、test_measure_shutten_table_items)"
+  },
+  {
+   "value": "84",
+   "what": "基本手当日額_計算式の中に書かれた数の個数",
+   "source": "テスト実走 2026-12-09(tools/row_grain、test_measure_shutten_table_items)"
+  },
+  {
+   "value": "46",
+   "what": "従前額保障_再評価率の引ける単位の数・中に書かれた数の個数・1 行が持つ数の個数",
+   "source": "テスト実走 2026-12-09(tools/row_grain、test_measure_shutten_table_items, test_measure_shutten_per_row)"
+  },
+  {
+   "value": "42",
+   "what": "従前額保障_再評価率の行の数での順",
+   "source": "テスト実走 2026-12-09(tools/row_grain、test_measure_shutten_table_items)"
+  },
+  {
+   "value": "1633",
+   "what": "数を 1 つ持つ行の数(本文の表記は 1,633)",
+   "source": "テスト実走 2026-12-09(tools/row_grain、test_measure_shutten_per_row)"
+  },
+  {
+   "value": "1641",
+   "what": "表を持つ 40 行を抜いたときの行の数と引ける単位の数(本文の表記は 1,641)",
+   "source": "テスト実走 2026-12-09(tools/row_grain、test_measure_shutten_without_table_rows)"
+  },
+  {
+   "value": "31",
+   "what": "本文に「1,681」の字を持つ公開済みの記事の数 / 道具のテストの通過数(31 passed)",
+   "source": "grep 実走 2026-12-09(articles/ の記事ファイルのうち「1,681」を含むものを数えた)/ pytest 実走 2026-12-09(python -m pytest tools/row_grain -q → 31 passed)"
+  },
+  {
+   "value": "58",
+   "what": "文書の 58 行目(収録範囲の見出し)",
+   "source": "STATUS_2026-09-20.md を開いて行番号を確認 2026-12-09"
+  },
+  {
+   "value": "26",
+   "what": "文書の 26 行目(行形式の見出し)",
+   "source": "STATUS_2026-09-20.md を開いて行番号を確認 2026-12-09"
+  },
+  {
+   "value": "36",
+   "what": "文書の 36 行目(payload の種別の行)",
+   "source": "STATUS_2026-09-20.md を開いて行番号を確認 2026-12-09"
+  },
+  {
+   "value": "16",
+   "what": "合成の表の行の数",
+   "source": "テスト実走 2026-12-09(tools/row_grain、test_gousei_zentai)"
+  },
+  {
+   "value": "21",
+   "what": "合成の表の引ける単位の数",
+   "source": "テスト実走 2026-12-09(tools/row_grain、test_gousei_zentai)"
+  },
+  {
+   "value": "29",
+   "what": "合成の表の中に書かれた数の個数",
+   "source": "テスト実走 2026-12-09(tools/row_grain、test_gousei_zentai)"
+  },
+  {
+   "value": "55",
+   "what": "合成の表の葉の数",
+   "source": "テスト実走 2026-12-09(tools/row_grain、test_gousei_zentai)"
+  },
+  {
+   "value": "300",
+   "what": "性質テストが毎回通す入力の通り数",
+   "source": "tools/row_grain/tests/test_row_grain_property.py の @settings(max_examples=300, derandomize=True)"
+  }
+ ]
+}

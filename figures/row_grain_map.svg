@@ -1,0 +1,209 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1994" height="1952" viewBox="0 0 1994 1952" font-family="'BIZ UDPGothic', 'Yu Gothic UI', 'Meiryo UI', sans-serif">
+<defs><filter id="shadow" x="-5%" y="-5%" width="110%" height="120%"><feGaussianBlur in="SourceAlpha" stdDeviation="3" result="blur"/><feOffset in="blur" dx="0" dy="2" result="off"/><feFlood flood-color="#1b1f2a" flood-opacity="0.10" result="col"/><feComposite in="col" in2="off" operator="in" result="sh"/><feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.5 L7,4 L0,7.5" fill="none" stroke="#5b6272" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect width="1994" height="1952" fill="#f5f6fa"/>
+<text x="36" y="48" font-size="24" font-weight="bold" fill="#1b1f2a">行の数・引ける単位の数・中に書かれた数の個数を、項目ごとに左右に並べる</text>
+<text x="36" y="74" font-size="14" fill="#5b6272">藍の淡色が、表を持つ 5 項目(数え方で数そのものが変わる)。数え方は登録した 4 通りだけで、ここには 3 つを置いた。文字列の中の数は数えていない。生成物(2026-09-19)を 1 回数えたもの。見た日 2026-12-09。</text>
+<text x="1074.0" y="92" font-size="13" font-weight="normal" text-anchor="middle" fill="#5b6272">「1,681 行」は行の数としては合っている。セルの数は確かめた値の数ではない。表を持つ行のほうが大事という意味でもない。手元の 1 回の生成物だけ</text>
+<text x="405.0" y="118" font-size="16" font-weight="bold" text-anchor="middle" fill="#1b1f2a">行の数(順)</text>
+<text x="851.0" y="118" font-size="16" font-weight="bold" text-anchor="middle" fill="#1b1f2a">引ける単位の数(順)</text>
+<text x="1297.0" y="118" font-size="16" font-weight="bold" text-anchor="middle" fill="#1b1f2a">中に書かれた数の個数(順)</text>
+<text x="1743.0" y="118" font-size="16" font-weight="bold" text-anchor="middle" fill="#1b1f2a">1 行あたりの単位の最小〜最大</text>
+<text x="172" y="219.0" font-size="15" font-weight="bold" text-anchor="end" fill="#1b1f2a">全体と種別</text>
+<rect x="190" y="132" width="430" height="164" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="212" y="168" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">1,681</text>
+<circle cx="216" cy="195" r="2.5" fill="#5b6272"/>
+<text x="228" y="200" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">param 1,638 / table 40</text>
+<circle cx="216" cy="219" r="2.5" fill="#5b6272"/>
+<text x="228" y="224" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">formula 3</text>
+<circle cx="216" cy="243" r="2.5" fill="#5b6272"/>
+<text x="228" y="248" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">table は 2.4%</text>
+<rect x="636" y="132" width="430" height="164" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="658" y="168" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">3,269</text>
+<circle cx="662" cy="195" r="2.5" fill="#5b6272"/>
+<text x="674" y="200" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">param 1,638 / table 1,628</text>
+<circle cx="662" cy="219" r="2.5" fill="#5b6272"/>
+<text x="674" y="224" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">formula 3</text>
+<circle cx="662" cy="243" r="2.5" fill="#5b6272"/>
+<text x="674" y="248" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">table は 49.8%</text>
+<rect x="1082" y="132" width="430" height="164" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1104" y="168" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">4,151</text>
+<circle cx="1108" cy="195" r="2.5" fill="#5b6272"/>
+<text x="1120" y="200" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">param 1,653 / table 2,498</text>
+<circle cx="1108" cy="219" r="2.5" fill="#5b6272"/>
+<text x="1120" y="224" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">formula 0</text>
+<circle cx="1108" cy="243" r="2.5" fill="#5b6272"/>
+<text x="1120" y="248" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">table は 60.2%</text>
+<rect x="1528" y="132" width="430" height="164" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1550" y="168" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">文書の書き方</text>
+<circle cx="1554" cy="195" r="2.5" fill="#5b6272"/>
+<text x="1566" y="200" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">「現在の収録範囲 (1,681 行 / 45 rule)」</text>
+<circle cx="1554" cy="219" r="2.5" fill="#5b6272"/>
+<text x="1566" y="224" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">「行形式 (1 行 = 1 条項適用単位)」</text>
+<circle cx="1554" cy="243" r="2.5" fill="#5b6272"/>
+<text x="1566" y="248" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">行の数としては合っている</text>
+<text x="172" y="399.0" font-size="15" font-weight="bold" text-anchor="end" fill="#1b1f2a">再評価率</text>
+<rect x="190" y="312" width="430" height="164" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="212" y="348" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">20(8 位)</text>
+<circle cx="216" cy="375" r="2.5" fill="#3b5bdb"/>
+<text x="228" y="380" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">表を持つ行 20</text>
+<rect x="636" y="312" width="430" height="164" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="658" y="348" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">1,250(1 位)</text>
+<circle cx="662" cy="375" r="2.5" fill="#3b5bdb"/>
+<text x="674" y="380" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">帯 1 つを 1 と数えた</text>
+<rect x="1082" y="312" width="430" height="164" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1104" y="348" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">1,250(1 位)</text>
+<circle cx="1108" cy="375" r="2.5" fill="#3b5bdb"/>
+<text x="1120" y="380" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">帯 1 つに数が 1 つ</text>
+<rect x="1528" y="312" width="430" height="164" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1550" y="348" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">62〜63</text>
+<circle cx="1554" cy="375" r="2.5" fill="#3b5bdb"/>
+<text x="1566" y="380" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">年度で帯の数が違う</text>
+<text x="172" y="579.0" font-size="15" font-weight="bold" text-anchor="end" fill="#1b1f2a">等級表_健保</text>
+<rect x="190" y="492" width="430" height="164" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="212" y="528" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">3(24 位)</text>
+<circle cx="216" cy="555" r="2.5" fill="#3b5bdb"/>
+<text x="228" y="560" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">標準報酬月額等級表_健保</text>
+<rect x="636" y="492" width="430" height="164" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="658" y="528" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">150(3 位)</text>
+<circle cx="662" cy="555" r="2.5" fill="#3b5bdb"/>
+<text x="674" y="560" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">等級 1 つを 1 と数えた</text>
+<rect x="1082" y="492" width="430" height="164" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1104" y="528" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">594(3 位)</text>
+<circle cx="1108" cy="555" r="2.5" fill="#3b5bdb"/>
+<text x="1120" y="560" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">等級 1 つに数が 3〜4</text>
+<rect x="1528" y="492" width="430" height="164" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1550" y="528" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">50〜50</text>
+<circle cx="1554" cy="555" r="2.5" fill="#3b5bdb"/>
+<text x="1566" y="560" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">3 行とも同じ</text>
+<text x="172" y="759.0" font-size="15" font-weight="bold" text-anchor="end" fill="#1b1f2a">等級表_厚年</text>
+<rect x="190" y="672" width="430" height="164" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="212" y="708" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">4(14 位)</text>
+<circle cx="216" cy="735" r="2.5" fill="#3b5bdb"/>
+<text x="228" y="740" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">標準報酬月額等級表_厚年</text>
+<rect x="636" y="672" width="430" height="164" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="658" y="708" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">134(6 位)</text>
+<circle cx="662" cy="735" r="2.5" fill="#3b5bdb"/>
+<text x="674" y="740" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">等級 1 つを 1 と数えた</text>
+<rect x="1082" y="672" width="430" height="164" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1104" y="708" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">524(4 位)</text>
+<circle cx="1108" cy="735" r="2.5" fill="#3b5bdb"/>
+<text x="1120" y="740" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">等級 1 つに数が 3〜4</text>
+<rect x="1528" y="672" width="430" height="164" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1550" y="708" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">32〜35</text>
+<circle cx="1554" cy="735" r="2.5" fill="#3b5bdb"/>
+<text x="1566" y="740" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">行ごとに等級の数が違う</text>
+<text x="172" y="939.0" font-size="15" font-weight="bold" text-anchor="end" fill="#1b1f2a">基本手当_計算式</text>
+<rect x="190" y="852" width="430" height="164" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="212" y="888" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">12(9 位)</text>
+<circle cx="216" cy="915" r="2.5" fill="#3b5bdb"/>
+<text x="228" y="920" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">基本手当日額_計算式</text>
+<rect x="636" y="852" width="430" height="164" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="658" y="888" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">48(8 位)</text>
+<circle cx="662" cy="915" r="2.5" fill="#3b5bdb"/>
+<text x="674" y="920" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">帯 1 つを 1 と数えた</text>
+<rect x="1082" y="852" width="430" height="164" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1104" y="888" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">84(7 位)</text>
+<circle cx="1108" cy="915" r="2.5" fill="#3b5bdb"/>
+<text x="1120" y="920" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">式の字の中の数は数えていない</text>
+<rect x="1528" y="852" width="430" height="164" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1550" y="888" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">4〜4</text>
+<circle cx="1554" cy="915" r="2.5" fill="#3b5bdb"/>
+<text x="1566" y="920" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">12 行とも同じ</text>
+<text x="172" y="1119.0" font-size="15" font-weight="bold" text-anchor="end" fill="#1b1f2a">従前額保障</text>
+<rect x="190" y="1032" width="430" height="164" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="212" y="1068" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">1(42 位)</text>
+<circle cx="216" cy="1095" r="2.5" fill="#3b5bdb"/>
+<text x="228" y="1100" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">従前額保障_再評価率</text>
+<rect x="636" y="1032" width="430" height="164" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="658" y="1068" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">46(10 位)</text>
+<circle cx="662" cy="1095" r="2.5" fill="#3b5bdb"/>
+<text x="674" y="1100" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">帯 1 つを 1 と数えた</text>
+<rect x="1082" y="1032" width="430" height="164" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1104" y="1068" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">46(10 位)</text>
+<circle cx="1108" cy="1095" r="2.5" fill="#3b5bdb"/>
+<text x="1120" y="1100" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">帯 1 つに数が 1 つ</text>
+<rect x="1528" y="1032" width="430" height="164" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1550" y="1068" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">46〜46</text>
+<circle cx="1554" cy="1095" r="2.5" fill="#3b5bdb"/>
+<text x="1566" y="1100" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">1 行だけ</text>
+<text x="172" y="1299.0" font-size="15" font-weight="bold" text-anchor="end" fill="#1b1f2a">地域別最低賃金</text>
+<rect x="190" y="1212" width="430" height="164" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="212" y="1248" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">1,079(1 位)</text>
+<circle cx="216" cy="1275" r="2.5" fill="#5b6272"/>
+<text x="228" y="1280" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">値 1 つの行</text>
+<rect x="636" y="1212" width="430" height="164" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="658" y="1248" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">1,079(2 位)</text>
+<circle cx="662" cy="1275" r="2.5" fill="#5b6272"/>
+<text x="674" y="1280" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">数は変わらない</text>
+<rect x="1082" y="1212" width="430" height="164" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1104" y="1248" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">1,079(2 位)</text>
+<circle cx="1108" cy="1275" r="2.5" fill="#5b6272"/>
+<text x="1120" y="1280" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">数は変わらない</text>
+<rect x="1528" y="1212" width="430" height="164" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1550" y="1248" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">1〜1</text>
+<circle cx="1554" cy="1275" r="2.5" fill="#5b6272"/>
+<text x="1566" y="1280" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">どの行も 1</text>
+<text x="172" y="1479.0" font-size="15" font-weight="bold" text-anchor="end" fill="#1b1f2a">健保料率・介護料率</text>
+<rect x="190" y="1392" width="430" height="164" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="212" y="1428" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">141 ずつ(2 位)</text>
+<circle cx="216" cy="1455" r="2.5" fill="#5b6272"/>
+<text x="228" y="1460" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">値 1 つの行。2 項目が同じ順</text>
+<rect x="636" y="1392" width="430" height="164" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="658" y="1428" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">141 ずつ(4 位)</text>
+<circle cx="662" cy="1455" r="2.5" fill="#5b6272"/>
+<text x="674" y="1460" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">数は変わらない</text>
+<rect x="1082" y="1392" width="430" height="164" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1104" y="1428" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">141 ずつ(5 位)</text>
+<circle cx="1108" cy="1455" r="2.5" fill="#5b6272"/>
+<text x="1120" y="1460" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">数は変わらない</text>
+<rect x="1528" y="1392" width="430" height="164" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1550" y="1428" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">1〜1</text>
+<circle cx="1554" cy="1455" r="2.5" fill="#5b6272"/>
+<text x="1566" y="1460" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">どの行も 1</text>
+<text x="172" y="1659.0" font-size="15" font-weight="bold" text-anchor="end" fill="#1b1f2a">ほかの 37 項目</text>
+<rect x="190" y="1572" width="430" height="164" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="212" y="1608" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">280</text>
+<circle cx="216" cy="1635" r="2.5" fill="#5b6272"/>
+<text x="228" y="1640" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">値 1 つの行と、字だけの行</text>
+<rect x="636" y="1572" width="430" height="164" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="658" y="1608" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">280</text>
+<circle cx="662" cy="1635" r="2.5" fill="#5b6272"/>
+<text x="674" y="1640" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">数は変わらない</text>
+<rect x="1082" y="1572" width="430" height="164" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1104" y="1608" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">292</text>
+<circle cx="1108" cy="1635" r="2.5" fill="#5b6272"/>
+<text x="1120" y="1640" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">内訳を持つ 5 行で 15 増え</text>
+<circle cx="1108" cy="1659" r="2.5" fill="#5b6272"/>
+<text x="1120" y="1664" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">数が無い 3 行で 3 減る</text>
+<rect x="1528" y="1572" width="430" height="164" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1550" y="1608" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">1〜1</text>
+<circle cx="1554" cy="1635" r="2.5" fill="#5b6272"/>
+<text x="1566" y="1640" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">どの行も 1</text>
+<text x="172" y="1839.0" font-size="15" font-weight="bold" text-anchor="end" fill="#1b1f2a">1 行が持つ個数</text>
+<rect x="190" y="1752" width="430" height="164" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="212" y="1788" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">どの行も 1</text>
+<circle cx="216" cy="1815" r="2.5" fill="#5b6272"/>
+<text x="228" y="1820" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">1,681 行</text>
+<rect x="636" y="1752" width="430" height="164" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="658" y="1788" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">1 が 1,641 行</text>
+<circle cx="662" cy="1815" r="2.5" fill="#5b6272"/>
+<text x="674" y="1820" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">4 が 12 行 / 32〜35 が 1 行ずつ</text>
+<circle cx="662" cy="1839" r="2.5" fill="#5b6272"/>
+<text x="674" y="1844" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">46 が 1 行 / 50 が 3 行</text>
+<circle cx="662" cy="1863" r="2.5" fill="#5b6272"/>
+<text x="674" y="1868" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">62 と 63 が 10 行ずつ</text>
+<rect x="1082" y="1752" width="430" height="164" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1104" y="1788" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">1 が 1,633 行 / 0 が 3 行</text>
+<circle cx="1108" cy="1815" r="2.5" fill="#5b6272"/>
+<text x="1120" y="1820" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">4 が 5 行 / 7 が 12 行 / 46 が 1 行</text>
+<circle cx="1108" cy="1839" r="2.5" fill="#5b6272"/>
+<text x="1120" y="1844" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">62 と 63 が 10 行ずつ</text>
+<circle cx="1108" cy="1863" r="2.5" fill="#5b6272"/>
+<text x="1120" y="1868" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">128・130・132・134 が 1 行ずつ / 198 が 3 行</text>
+<rect x="1528" y="1752" width="430" height="164" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1550" y="1788" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">並べるだけ</text>
+<circle cx="1554" cy="1815" r="2.5" fill="#5b6272"/>
+<text x="1566" y="1820" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">良し悪しは付けない</text>
+<circle cx="1554" cy="1839" r="2.5" fill="#5b6272"/>
+<text x="1566" y="1844" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">勧める数え方も出さない</text>
+</svg>
