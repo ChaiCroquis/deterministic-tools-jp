@@ -1,0 +1,12 @@
+印のid,印の字,当てる欄,当てる向き,理由,出典
+INFの字,INF,,上,書く側が、いちばん遠い日付を持つ端を INF の字で書き出している,unify.py 247 行目・250 行目 / rulematrix_v2.py 17 行目 / rules_cli.py 43 行目
+遠い過去の日付,1800-01-01,selector.生年月日,下,書く側が、下の端が無い帯にこの日付を置いている,unify.py 207 行目
+遠い未来の日付,2200-01-01,selector.生年月日,上,書く側が、上の端が無い帯にこの日付を置いている,unify.py 207 行目
+年齢の200,200,selector.離職時年齢,上,書く側が、全年齢の帯の上の端に 200 を置いている,unify.py 162 行目
+期間の200,200,selector.算定基礎期間年,上,書く側が、20年以上の帯の上の端に 200 を置いている,unify.py 164 行目
+年齢の0,0,selector.離職時年齢,下,0 歳は実際の下の端とも読める。印として読む場合の登録(私の読み 2026-12-10),unify.py 162 行目
+期間の0,0,selector.算定基礎期間年,下,0 年は実際の下の端とも読める。印として読む場合の登録(私の読み 2026-12-10),unify.py 164 行目
+下限のnull,null,cells.下限,下,最初の等級のセルは下限の欄が null(私の読み 2026-12-10),rules_unified.json rows[95].payload.cells[0].下限
+上限のnull,null,cells.上限,上,最後の等級のセルは上限の欄が null(私の読み 2026-12-10),rules_unified.json rows[95].payload.cells[49].上限
+w_toのnull,null,cells.w_to,上,最後の帯は w_to の欄が null(私の読み 2026-12-10),rules_unified.json rows[1502].payload.cells[3].w_to
+期間_fromのnull,null,cells.期間_from,下,最初のセルは 期間_from の欄が null(私の読み 2026-12-10),rules_unified.json rows[1648].payload.cells[0].期間_from

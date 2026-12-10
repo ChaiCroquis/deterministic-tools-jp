@@ -1,0 +1,305 @@
+{
+ "article": "79_open_ends.md",
+ "numbers": [
+  {
+   "value": "10300",
+   "what": "私の記録から写した端の数(本文の表記は 10,300)",
+   "source": "テスト実走 2026-12-10(tools/open_ends、test_measure_shutten_size, test_measure_shutten_recount_without_tool)"
+  },
+  {
+   "value": "1681",
+   "what": "known_to が INF の端の数 / 数表の行の数(本文の表記は 1,681)",
+   "source": "テスト実走 2026-12-10(tools/open_ends、test_measure_shutten_marks_by_column)"
+  },
+  {
+   "value": "2066",
+   "what": "0 を印に入れない読みで、印の登録に当たった端(区分 C)の数(本文の表記は 2,066)",
+   "source": "テスト実走 2026-12-10(tools/open_ends、test_measure_shutten_kubun)"
+  },
+  {
+   "value": "2097",
+   "what": "0 を印に入れる読みで、印の登録に当たった端(区分 C)の数(本文の表記は 2,097)",
+   "source": "テスト実走 2026-12-10(tools/open_ends、test_measure_shutten_kubun)"
+  },
+  {
+   "value": "7384",
+   "what": "印を読む読み方での区分 A の数(本文の表記は 7,384)",
+   "source": "テスト実走 2026-12-10(tools/open_ends、test_measure_shutten_kubun)"
+  },
+  {
+   "value": "7395",
+   "what": "印を読まないときの区分 A の数(本文の表記は 7,395)",
+   "source": "テスト実走 2026-12-10(tools/open_ends、test_measure_shutten_kubun)"
+  },
+  {
+   "value": "850",
+   "what": "0 を印に入れない読みでの区分 B の数",
+   "source": "テスト実走 2026-12-10(tools/open_ends、test_measure_shutten_kubun)"
+  },
+  {
+   "value": "819",
+   "what": "0 を印に入れる読みでの区分 B の数",
+   "source": "テスト実走 2026-12-10(tools/open_ends、test_measure_shutten_kubun)"
+  },
+  {
+   "value": "862",
+   "what": "印を読まないときの区分 B の数",
+   "source": "テスト実走 2026-12-10(tools/open_ends、test_measure_shutten_kubun)"
+  },
+  {
+   "value": "2043",
+   "what": "印を読まないときの区分 D の数(本文の表記は 2,043)",
+   "source": "テスト実走 2026-12-10(tools/open_ends、test_measure_shutten_kubun, test_measure_shutten_all_columns_shelf)"
+  },
+  {
+   "value": "2012",
+   "what": "INF の字の端の数 = known_to 1,681 + valid_to 331(本文の表記は 2,012)",
+   "source": "テスト実走 2026-12-10(tools/open_ends、test_measure_shutten_all_columns_shelf)"
+  },
+  {
+   "value": "31",
+   "what": "null の字の端の数 / 0 の読みで B と C の間を動く端の数(23 + 8)",
+   "source": "テスト実走 2026-12-10(tools/open_ends、test_measure_shutten_recount_without_tool, test_measure_shutten_kubun)"
+  },
+  {
+   "value": "1800",
+   "what": "印の字 1800-01-01 の年 / 字のまま並べた棚の最初の年",
+   "source": "書く側のコード unify.py 207 行目 verbatim / テスト実走 2026-12-10(tools/open_ends、test_measure_shutten_birth_shelf)"
+  },
+  {
+   "value": "2200",
+   "what": "印の字 2200-01-01 の年 / 字のまま並べた棚の最後の年",
+   "source": "書く側のコード unify.py 207 行目 verbatim / テスト実走 2026-12-10(tools/open_ends、test_measure_shutten_birth_shelf)"
+  },
+  {
+   "value": "01",
+   "what": "印の字 1800-01-01 と 2200-01-01 の月と日",
+   "source": "書く側のコード unify.py 207 行目 verbatim"
+  },
+  {
+   "value": "401",
+   "what": "生年月日の帯の端を字のまま並べた棚の段の数",
+   "source": "テスト実走 2026-12-10(tools/open_ends、test_measure_shutten_birth_shelf)"
+  },
+  {
+   "value": "378",
+   "what": "同じ棚で、端が 0 個の段の数",
+   "source": "テスト実走 2026-12-10(tools/open_ends、test_measure_shutten_birth_shelf)"
+  },
+  {
+   "value": "30",
+   "what": "生年月日の帯の端を、印を先に読んで並べた棚の段の数",
+   "source": "テスト実走 2026-12-10(tools/open_ends、test_measure_shutten_birth_shelf)"
+  },
+  {
+   "value": "81",
+   "what": "生年月日の帯の実際の端の数",
+   "source": "テスト実走 2026-12-10(tools/open_ends、test_measure_shutten_birth_shelf, test_measure_shutten_recount_without_tool)"
+  },
+  {
+   "value": "92",
+   "what": "生年月日の帯の端の数(46 行 × 2)",
+   "source": "テスト実走 2026-12-10(tools/open_ends、test_measure_shutten_birth_shelf)"
+  },
+  {
+   "value": "46",
+   "what": "生年月日の帯を持つ行の数",
+   "source": "テスト実走 2026-12-10(tools/open_ends、test_measure_shutten_pairs)"
+  },
+  {
+   "value": "11",
+   "what": "生年月日の帯で印に当たった端の数(5 + 6)/ 印の登録の行の数",
+   "source": "テスト実走 2026-12-10(tools/open_ends、test_measure_shutten_birth_shelf, test_measure_shutten_size)"
+  },
+  {
+   "value": "35",
+   "what": "生年月日の帯で、両端とも実際の日付の行の数",
+   "source": "テスト実走 2026-12-10(tools/open_ends、test_measure_shutten_pairs)"
+  },
+  {
+   "value": "21",
+   "what": "生年月日の帯の実際の端の、日付の通りの数",
+   "source": "テスト実走 2026-12-10(tools/open_ends、test_measure_shutten_recount_without_tool)"
+  },
+  {
+   "value": "04",
+   "what": "生年月日の帯の実際の端の月(04-02)",
+   "source": "テスト実走 2026-12-10(tools/open_ends、test_measure_shutten_recount_without_tool)"
+  },
+  {
+   "value": "02",
+   "what": "生年月日の帯の実際の端の日(04-02)",
+   "source": "テスト実走 2026-12-10(tools/open_ends、test_measure_shutten_recount_without_tool)"
+  },
+  {
+   "value": "33",
+   "what": "valid_to の棚の段の数",
+   "source": "テスト実走 2026-12-10(tools/open_ends、test_measure_shutten_all_columns_shelf)"
+  },
+  {
+   "value": "12",
+   "what": "数の 200 の印に当たった端の数(5 + 7)/ w_to が null の端の数",
+   "source": "テスト実走 2026-12-10(tools/open_ends、test_measure_shutten_kubun, test_measure_shutten_marks_by_column)"
+  },
+  {
+   "value": "331",
+   "what": "valid_to が INF の行の数",
+   "source": "テスト実走 2026-12-10(tools/open_ends、test_measure_shutten_marks_by_column, test_measure_shutten_open_valid_to_by_start_year)"
+  },
+  {
+   "value": "45",
+   "what": "数表の項目(rule)の数",
+   "source": "テスト実走 2026-12-10(tools/open_ends、test_measure_shutten_size)"
+  },
+  {
+   "value": "37",
+   "what": "valid_to が INF の行を持つ項目の数",
+   "source": "テスト実走 2026-12-10(tools/open_ends、test_measure_shutten_marks_by_column)"
+  },
+  {
+   "value": "39",
+   "what": "valid_to が INF で開始日が 2017 年の行の数 / 年数の帯を持つ行の数",
+   "source": "テスト実走 2026-12-10(tools/open_ends、test_measure_shutten_open_valid_to_by_start_year, test_measure_shutten_pairs)"
+  },
+  {
+   "value": "55",
+   "what": "valid_to が INF で開始日が 2024 年の行の数",
+   "source": "テスト実走 2026-12-10(tools/open_ends、test_measure_shutten_open_valid_to_by_start_year)"
+  },
+  {
+   "value": "42",
+   "what": "valid_to が INF で開始日が 2025 年の行の数",
+   "source": "テスト実走 2026-12-10(tools/open_ends、test_measure_shutten_open_valid_to_by_start_year)"
+  },
+  {
+   "value": "191",
+   "what": "valid_to が INF で開始日が 2026 年の行の数",
+   "source": "テスト実走 2026-12-10(tools/open_ends、test_measure_shutten_open_valid_to_by_start_year)"
+  },
+  {
+   "value": "75",
+   "what": "年齢の帯を持つ行の数",
+   "source": "テスト実走 2026-12-10(tools/open_ends、test_measure_shutten_pairs)"
+  },
+  {
+   "value": "70",
+   "what": "0 を印に入れない読みで、年齢の帯の両端とも実際の数の行の数",
+   "source": "テスト実走 2026-12-10(tools/open_ends、test_measure_shutten_pairs)"
+  },
+  {
+   "value": "52",
+   "what": "0 を印に入れる読みで、年齢の帯の両端とも実際の数の行の数",
+   "source": "テスト実走 2026-12-10(tools/open_ends、test_measure_shutten_pairs)"
+  },
+  {
+   "value": "18",
+   "what": "0 を印に入れる読みで、年齢の帯の下の端だけ印の行の数",
+   "source": "テスト実走 2026-12-10(tools/open_ends、test_measure_shutten_pairs)"
+  },
+  {
+   "value": "24",
+   "what": "0 を印に入れる読みで、年数の帯のどちらの端も印でない行の数",
+   "source": "テスト実走 2026-12-10(tools/open_ends、test_measure_shutten_pairs)"
+  },
+  {
+   "value": "23",
+   "what": "年齢の帯の下の端が 0 の端の数",
+   "source": "テスト実走 2026-12-10(tools/open_ends、test_measure_shutten_marks_by_column)"
+  },
+  {
+   "value": "38",
+   "what": "合成の表の端の数",
+   "source": "テスト実走 2026-12-10(tools/open_ends、test_gousei_size)"
+  },
+  {
+   "value": "9999",
+   "what": "合成の表で、印を使わない読み方の棚の最後の年",
+   "source": "テスト実走 2026-12-10(tools/open_ends、test_gousei_empty_registration_puts_date_shaped_marks_into_a)"
+  },
+  {
+   "value": "300",
+   "what": "性質テストが毎回通す通りの数",
+   "source": "tools/open_ends/tests/test_open_ends_property.py の max_examples=300 / テスト実走 2026-12-10"
+  },
+  {
+   "value": "32",
+   "what": "文書の行番号(valid_from / valid_to の行)",
+   "source": "STATUS_2026-09-20.md 32 行目 verbatim(2026-12-10 に開いて確認)"
+  },
+  {
+   "value": "207",
+   "what": "書く側のコードの行番号(生年月日の帯の端を置く行)",
+   "source": "unify.py 207 行目 verbatim(2026-12-10 に開いて確認)"
+  },
+  {
+   "value": "162",
+   "what": "書く側のコードの行番号(全年齢の帯)",
+   "source": "unify.py 162 行目 verbatim(2026-12-10 に開いて確認)"
+  },
+  {
+   "value": "164",
+   "what": "書く側のコードの行番号(20年以上の帯)",
+   "source": "unify.py 164 行目 verbatim(2026-12-10 に開いて確認)"
+  },
+  {
+   "value": "200",
+   "what": "書く側のコードが帯の上の端に置く数(全年齢 (0, 200) / 20年以上 (20, 200))",
+   "source": "unify.py 162 行目・164 行目 verbatim"
+  },
+  {
+   "value": "20",
+   "what": "20年以上の帯の下の端の数",
+   "source": "unify.py 164 行目 verbatim"
+  },
+  {
+   "value": "247",
+   "what": "書く側のコードの行番号(INF の字を書く行)",
+   "source": "unify.py 247 行目 verbatim(2026-12-10 に開いて確認)"
+  },
+  {
+   "value": "250",
+   "what": "書く側のコードの行番号(INF の字を書く行)",
+   "source": "unify.py 250 行目 verbatim(2026-12-10 に開いて確認)"
+  },
+  {
+   "value": "17",
+   "what": "別のファイルの行番号(INF の元を決める行)",
+   "source": "rulematrix_v2.py 17 行目 verbatim(2026-12-10 に開いて確認)"
+  },
+  {
+   "value": "43",
+   "what": "表を引く側の行番号(同じ日を INF の字で出す行)",
+   "source": "rules_cli.py 43 行目 verbatim(2026-12-10 に開いて確認)"
+  },
+  {
+   "value": "3309",
+   "what": "端の表の行の id の数(コードブロック内の出力)",
+   "source": "テスト実走 2026-12-10(tools/open_ends、test_measure_shutten_size)"
+  },
+  {
+   "value": "1350",
+   "what": "valid_to の実際の端の数(コードブロック内の出力)",
+   "source": "テスト実走 2026-12-10(tools/open_ends、test_measure_shutten_all_columns_shelf)"
+  },
+  {
+   "value": "103",
+   "what": "全部の欄の棚の段の数(コードブロック内の出力)",
+   "source": "テスト実走 2026-12-10(tools/open_ends、test_measure_shutten_all_columns_shelf)"
+  },
+  {
+   "value": "126",
+   "what": "図 1 の、1801〜1926 の端が 0 個の年の数",
+   "source": "テスト実走 2026-12-10(tools/open_ends、test_measure_shutten_birth_shelf)"
+  },
+  {
+   "value": "243",
+   "what": "図 1 の、1957〜2199 の端が 0 個の年の数",
+   "source": "テスト実走 2026-12-10(tools/open_ends、test_measure_shutten_birth_shelf)"
+  },
+  {
+   "value": "31 passed",
+   "what": "道具のテストの結果",
+   "source": "テスト実走 2026-12-10(python -m pytest tools/open_ends -q)"
+  }
+ ]
+}
