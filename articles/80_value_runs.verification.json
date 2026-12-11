@@ -1,0 +1,200 @@
+{
+ "article": "80_value_runs.md",
+ "numbers": [
+  {
+   "value": "1681",
+   "what": "数表の行の数 / 出典の字も入れる比べ方の値のかたまり(本文の表記は 1,681)",
+   "source": "テスト実走 2026-12-11(tools/value_runs、test_measure_shutten_size, test_measure_shutten_kubun, test_measure_shutten_recount_without_tool)"
+  },
+  {
+   "value": "366",
+   "what": "連なりの数 = 区分 A の数",
+   "source": "テスト実走 2026-12-11(tools/value_runs、test_measure_shutten_size, test_measure_shutten_kubun)"
+  },
+  {
+   "value": "45",
+   "what": "項目の数",
+   "source": "テスト実走 2026-12-11(tools/value_runs、test_measure_shutten_size)"
+  },
+  {
+   "value": "1315",
+   "what": "行の境目(B + C)/ 出典の字も入れる比べ方の区分 B(本文の表記は 1,315)",
+   "source": "テスト実走 2026-12-11(tools/value_runs、test_measure_shutten_kubun)"
+  },
+  {
+   "value": "1292",
+   "what": "値の境目(payload だけの比べ方の区分 B。本文の表記は 1,292)",
+   "source": "テスト実走 2026-12-11(tools/value_runs、test_measure_shutten_kubun, test_measure_shutten_recount_without_tool)"
+  },
+  {
+   "value": "23",
+   "what": "値の字が同じままの境目(区分 C)",
+   "source": "テスト実走 2026-12-11(tools/value_runs、test_measure_shutten_kubun, test_measure_shutten_recount_without_tool)"
+  },
+  {
+   "value": "1658",
+   "what": "値のかたまり(A + B。本文の表記は 1,658)",
+   "source": "テスト実走 2026-12-11(tools/value_runs、test_measure_shutten_items_left_right)"
+  },
+  {
+   "value": "18",
+   "what": "文書の行番号(棚卸しの文書 18 行目)",
+   "source": "私の棚卸し記録(非公開)の文書 18 行目を読んだ(2026-12-11)"
+  },
+  {
+   "value": "64",
+   "what": "文書の行番号(状況のまとめ 64 行目)",
+   "source": "私の棚卸し記録(非公開)の文書 64 行目を読んだ(2026-12-11)"
+  },
+  {
+   "value": "109",
+   "what": "文書の行番号(状況のまとめ 109 行目)",
+   "source": "私の棚卸し記録(非公開)の文書 109 行目を読んだ(2026-12-11)"
+  },
+  {
+   "value": "94",
+   "what": "健保料率の行の境目",
+   "source": "テスト実走 2026-12-11(tools/value_runs、test_measure_shutten_items_left_right)"
+  },
+  {
+   "value": "86",
+   "what": "健保料率の値の境目",
+   "source": "テスト実走 2026-12-11(tools/value_runs、test_measure_shutten_items_left_right)"
+  },
+  {
+   "value": "141",
+   "what": "健保料率の行の数",
+   "source": "テスト実走 2026-12-11(tools/value_runs、test_measure_shutten_items_left_right)"
+  },
+  {
+   "value": "133",
+   "what": "健保料率の値のかたまり",
+   "source": "テスト実走 2026-12-11(tools/value_runs、test_measure_shutten_items_left_right)"
+  },
+  {
+   "value": "47",
+   "what": "健保料率・地域別最低賃金の連なりの数 / 2002・2025 の回の行の数 / 2004・2009 年の行の境目",
+   "source": "テスト実走 2026-12-11(tools/value_runs、test_measure_shutten_items_left_right, test_measure_shutten_rows_per_round, test_measure_shutten_shelf)"
+  },
+  {
+   "value": "1032",
+   "what": "地域別最低賃金の行の境目(本文の表記は 1,032)",
+   "source": "テスト実走 2026-12-11(tools/value_runs、test_measure_shutten_items_left_right)"
+  },
+  {
+   "value": "1027",
+   "what": "地域別最低賃金の値の境目(本文の表記は 1,027)",
+   "source": "テスト実走 2026-12-11(tools/value_runs、test_measure_shutten_items_left_right)"
+  },
+  {
+   "value": "1079",
+   "what": "地域別最低賃金の行の数(本文の表記は 1,079)",
+   "source": "テスト実走 2026-12-11(tools/value_runs、test_measure_shutten_items_left_right)"
+  },
+  {
+   "value": "1074",
+   "what": "地域別最低賃金の値のかたまり(本文の表記は 1,074)",
+   "source": "テスト実走 2026-12-11(tools/value_runs、test_measure_shutten_items_left_right)"
+  },
+  {
+   "value": "38",
+   "what": "行の境目と値の境目が同じ数の項目の数",
+   "source": "テスト実走 2026-12-11(tools/value_runs、test_measure_shutten_items_left_right)"
+  },
+  {
+   "value": "179",
+   "what": "左右が同じ 38 項目の行の境目の合計",
+   "source": "テスト実走 2026-12-11(tools/value_runs、test_measure_shutten_items_left_right)"
+  },
+  {
+   "value": "10",
+   "what": "どの連なりも行が 1 本だけで境目が 0 の項目の数",
+   "source": "テスト実走 2026-12-11(tools/value_runs、test_measure_shutten_items_left_right)"
+  },
+  {
+   "value": "171",
+   "what": "行が 1 本だけの連なりの数",
+   "source": "テスト実走 2026-12-11(tools/value_runs、test_measure_shutten_items_left_right, test_measure_shutten_recount_without_tool)"
+  },
+  {
+   "value": "33",
+   "what": "年ごとの棚の段の数(1997〜2029)",
+   "source": "テスト実走 2026-12-11(tools/value_runs、test_measure_shutten_shelf)"
+  },
+  {
+   "value": "12",
+   "what": "2026 年の同じままの境目",
+   "source": "テスト実走 2026-12-11(tools/value_runs、test_measure_shutten_shelf)"
+  },
+  {
+   "value": "164",
+   "what": "2025 年の行の境目",
+   "source": "テスト実走 2026-12-11(tools/value_runs、test_measure_shutten_shelf)"
+  },
+  {
+   "value": "158",
+   "what": "2025 年の値の境目",
+   "source": "テスト実走 2026-12-11(tools/value_runs、test_measure_shutten_shelf)"
+  },
+  {
+   "value": "151",
+   "what": "2026 年の行の境目",
+   "source": "テスト実走 2026-12-11(tools/value_runs、test_measure_shutten_shelf)"
+  },
+  {
+   "value": "139",
+   "what": "2026 年の値の境目",
+   "source": "テスト実走 2026-12-11(tools/value_runs、test_measure_shutten_shelf)"
+  },
+  {
+   "value": "696",
+   "what": "ある地域の 2008 と 2009 の回の行の値の字",
+   "source": "テスト実走 2026-12-11(tools/value_runs、test_measure_shutten_two_ways_examples)"
+  },
+  {
+   "value": "611",
+   "what": "別の地域の 2002 と 2004 の回の行の値の字",
+   "source": "テスト実走 2026-12-11(tools/value_runs、test_measure_shutten_two_ways_examples)"
+  },
+  {
+   "value": "24",
+   "what": "回の登録に入れた地域別最低賃金の回の数 / テストの数(24 passed)",
+   "source": "テスト実走 2026-12-11(tools/value_runs、test_measure_shutten_rows_per_round) / python -m pytest tools/value_runs -q → 24 passed"
+  },
+  {
+   "value": "42",
+   "what": "2003 の回に行の無い地域の数",
+   "source": "テスト実走 2026-12-11(tools/value_runs、test_measure_shutten_missing_rounds)"
+  },
+  {
+   "value": "40",
+   "what": "2020 の回の行の数 / 2020 年の行の境目",
+   "source": "テスト実走 2026-12-11(tools/value_runs、test_measure_shutten_rows_per_round, test_measure_shutten_shelf)"
+  },
+  {
+   "value": "49",
+   "what": "行の無い回の組の数 / 行の無い回をはさんだ境目の数",
+   "source": "テスト実走 2026-12-11(tools/value_runs、test_measure_shutten_missing_rounds, test_measure_shutten_flags)"
+  },
+  {
+   "value": "39",
+   "what": "2004 年の行の無い回をはさんだ境目のうち値の字が替わったもの",
+   "source": "テスト実走 2026-12-11(tools/value_runs、test_measure_shutten_missing_rounds)"
+  },
+  {
+   "value": "46",
+   "what": "行の無い回をはさんで値の字が替わった境目(39 + 7)",
+   "source": "テスト実走 2026-12-11(tools/value_runs、test_measure_shutten_missing_rounds)"
+  },
+  {
+   "value": "11",
+   "what": "合成の表の行の数",
+   "source": "テスト実走 2026-12-11(tools/value_runs、test_gousei_items_and_missing_round。fixtures/gousei/gyou.csv の行 11 本)"
+  },
+  {
+   "value": "300",
+   "what": "性質テストで通す例の数(max_examples=300)",
+   "source": "テスト実走 2026-12-11(tools/value_runs、test_value_runs_property.py)"
+  }
+ ]
+}

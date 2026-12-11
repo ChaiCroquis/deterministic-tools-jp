@@ -1,0 +1,3 @@
+比べ方のid,比べる欄,理由,出典
+payloadだけ,payload,引く側が使う値は payload に在る。payload 全体を鍵の順をそろえた JSON の字にして比べる(私の読み 2026-12-11),rules_unified.json の行の形(payload の欄)
+payloadと出典の字,payload;source,出典の字も入れると、回ごとに出典の欄が別の行は同じままに数えない。比べ方で件数が動くかを見るための読み(私の読み 2026-12-11),rules_unified.json の行の形(payload と source の欄)
