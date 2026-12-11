@@ -97,6 +97,7 @@
 | 2026-12-08 | [計算に使う数が数表の行に在っても式の字の中の数まで行に在るとは限らないので、式に書かれた数を在り所ごとに並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/12/blog-post_07.html) | [`tools/inline_nums`](tools/inline_nums) |
 | 2026-12-09 | [数表が何行あると書いてあっても行の数が引ける値の数とは限らないので、行の数と値の数を項目ごとに左右に並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/12/blog-post_08.html) | [`tools/row_grain`](tools/row_grain) |
 | 2026-12-10 | [帯の端に日付が書いてあってもその日が実際の端とは限らないので、端の印を読んでから年ごとの棚に並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/12/blog-post_09.html) | [`tools/open_ends`](tools/open_ends) |
+| 2026-12-11 | [新しい行が始まっていても値が動いたとは限らないので、行の境目と値の境目を項目ごとに左右に並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/12/blog-post_10.html) | [`tools/value_runs`](tools/value_runs) |
 <!-- article-links:end -->
 
 ## この repo に入っているもの
