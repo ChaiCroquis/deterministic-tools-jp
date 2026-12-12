@@ -1,0 +1,125 @@
+{
+ "article": "81_class_bridge.md",
+ "numbers": [
+  {
+   "value": "55",
+   "what": "労災保険率の行の数 = A の表の行の数 = 業種番号の数",
+   "source": "テスト実走 2026-12-12(tools/class_bridge、test_measure_shutten_size, test_measure_shutten_recount_without_tool)"
+  },
+  {
+   "value": "54",
+   "what": "労災保険率の名前(label_ja)の数 / 棚卸しの文書 34 行目の「業種 (54 分類)」",
+   "source": "テスト実走 2026-12-12(tools/class_bridge、test_measure_shutten_size, test_measure_shutten_recount_without_tool) / rule_catalog.md(手元の文書。私の棚卸し記録(非公開)) 34 行目"
+  },
+  {
+   "value": "13",
+   "what": "区分 (3) 登録なし・手がかりで 1 つ の行の数",
+   "source": "テスト実走 2026-12-12(tools/class_bridge、test_measure_shutten_kubun)"
+  },
+  {
+   "value": "42",
+   "what": "区分 (5) どれにも当たらない行の数",
+   "source": "テスト実走 2026-12-12(tools/class_bridge、test_measure_shutten_kubun, test_measure_shutten_recount_without_tool)"
+  },
+  {
+   "value": "12",
+   "what": "上の分類の欄の手がかりで当たった行の数 / 手がかりの行の数 / 定置網漁業の業種番号",
+   "source": "テスト実走 2026-12-12(tools/class_bridge、test_measure_shutten_two_columns, test_measure_shutten_words, test_measure_shutten_flags)"
+  },
+  {
+   "value": "49",
+   "what": "名前の欄の手がかりだけの経路で当たらない行の数",
+   "source": "テスト実走 2026-12-12(tools/class_bridge、test_measure_shutten_two_columns)"
+  },
+  {
+   "value": "43",
+   "what": "上の分類の欄の手がかりだけの経路で当たらない行の数",
+   "source": "テスト実走 2026-12-12(tools/class_bridge、test_measure_shutten_two_columns)"
+  },
+  {
+   "value": "24",
+   "what": "製造業の行の数",
+   "source": "テスト実走 2026-12-12(tools/class_bridge、test_measure_shutten_category_rows)"
+  },
+  {
+   "value": "02",
+   "what": "林業の業種番号(同じ名前の 2 行の 1 本目)",
+   "source": "テスト実走 2026-12-12(tools/class_bridge、test_measure_shutten_flags, test_measure_shutten_two_columns)"
+  },
+  {
+   "value": "03",
+   "what": "林業の業種番号(同じ名前の 2 行の 2 本目)",
+   "source": "テスト実走 2026-12-12(tools/class_bridge、test_measure_shutten_flags, test_measure_shutten_two_columns)"
+  },
+  {
+   "value": "11",
+   "what": "海面漁業の業種番号(名前の欄で当たった行)",
+   "source": "テスト実走 2026-12-12(tools/class_bridge、test_measure_shutten_two_columns)"
+  },
+  {
+   "value": "31",
+   "what": "名前の欄と上の分類の欄で食い違う行の業種番号(31〜36 の始め)",
+   "source": "テスト実走 2026-12-12(tools/class_bridge、test_measure_shutten_flags)"
+  },
+  {
+   "value": "33",
+   "what": "ほ装工事業の業種番号(食い違う行 / 工事 で当たる行)",
+   "source": "テスト実走 2026-12-12(tools/class_bridge、test_measure_shutten_flags, test_measure_shutten_adding_word_moves_counts)"
+  },
+  {
+   "value": "34",
+   "what": "棚卸しの文書の行番号(労災保険率の行)",
+   "source": "rule_catalog.md(手元の文書。私の棚卸し記録(非公開)) 34 行目"
+  },
+  {
+   "value": "35",
+   "what": "建築事業の業種番号(工事 で当たる行)",
+   "source": "テスト実走 2026-12-12(tools/class_bridge、test_measure_shutten_adding_word_moves_counts)"
+  },
+  {
+   "value": "36",
+   "what": "食い違う行の業種番号(31〜36 の終わり)",
+   "source": "テスト実走 2026-12-12(tools/class_bridge、test_measure_shutten_flags)"
+  },
+  {
+   "value": "37",
+   "what": "その他の建設事業の業種番号(名前に 建設 の字を持つ唯一の行)",
+   "source": "テスト実走 2026-12-12(tools/class_bridge、test_measure_shutten_two_columns, test_measure_shutten_words)"
+  },
+  {
+   "value": "38",
+   "what": "既設建築物設備工事業の業種番号(食い違う行 / 工事 で当たる行)",
+   "source": "テスト実走 2026-12-12(tools/class_bridge、test_measure_shutten_flags, test_measure_shutten_adding_word_moves_counts)"
+  },
+  {
+   "value": "95",
+   "what": "農業又は海面漁業以外の漁業の業種番号(名前の欄でだけ当たる行)",
+   "source": "テスト実走 2026-12-12(tools/class_bridge、test_measure_shutten_flags, test_measure_shutten_two_columns)"
+  },
+  {
+   "value": "33",
+   "what": "棚卸しの文書の行番号(雇用保険料率の行)",
+   "source": "rule_catalog.md(手元の文書。私の棚卸し記録(非公開)) 33 行目"
+  },
+  {
+   "value": "70",
+   "what": "状況のまとめの文書の行番号(収録した行の数の記載)",
+   "source": "STATUS_2026-09-20.md(手元の文書。私の棚卸し記録(非公開))70 行目"
+  },
+  {
+   "value": "121",
+   "what": "棚卸しの文書で「対応」の字に当たった唯一の行の行番号(「未対応 (次の課題)」)",
+   "source": "grep 実走 2026-12-12(rule_catalog.md / STATUS_2026-09-20.md / README.md を 対応|読み替え で検索、当たり 1 行)"
+  },
+  {
+   "value": "300",
+   "what": "性質テストで毎回通す入力の数(max_examples)",
+   "source": "tools/class_bridge/tests/test_class_bridge_property.py の @settings(max_examples=300)"
+  },
+  {
+   "value": "23",
+   "what": "テストの通過数",
+   "source": "pytest 実走 2026-12-12(python -m pytest tools/class_bridge -q → 23 passed)"
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+鍵,名前,出典
+general,一般の事業,rules_unified.json rows[350]
+agriculture_forestry_fishery_sake,農林水産・清酒製造の事業,rules_unified.json rows[352]
+construction,建設の事業,rules_unified.json rows[354]
