@@ -98,6 +98,7 @@
 | 2026-12-09 | [数表が何行あると書いてあっても行の数が引ける値の数とは限らないので、行の数と値の数を項目ごとに左右に並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/12/blog-post_08.html) | [`tools/row_grain`](tools/row_grain) |
 | 2026-12-10 | [帯の端に日付が書いてあってもその日が実際の端とは限らないので、端の印を読んでから年ごとの棚に並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/12/blog-post_09.html) | [`tools/open_ends`](tools/open_ends) |
 | 2026-12-11 | [新しい行が始まっていても値が動いたとは限らないので、行の境目と値の境目を項目ごとに左右に並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/12/blog-post_10.html) | [`tools/value_runs`](tools/value_runs) |
+| 2026-12-12 | [同じ事業の種類という言葉でも数表ごとに分け方は別なので、一方の表の行をもう一方の分け方の軸で並べ直す](https://chronicles-of-solo-parenting.blogspot.com/2026/12/blog-post_11.html) | [`tools/class_bridge`](tools/class_bridge) |
 <!-- article-links:end -->
 
 ## この repo に入っているもの
