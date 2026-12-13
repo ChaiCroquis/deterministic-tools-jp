@@ -1,0 +1,10 @@
+置き場,パス,出典
+手元,make_price.py,合成
+手元,shared.py,合成
+上流,shared.py,合成
+上流,tools/fetch-ship.py,合成
+上流,tools/fetch-area.py,合成
+上流,tools/fetch-holiday.py,合成
+手元,dup_path.py,合成
+手元,dup_path.py,合成
+手元,nosrc_file.py,

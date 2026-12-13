@@ -1,0 +1,7 @@
+字,種類,置き場,パス,理由,出典
+make_price.py,ファイル,手元,make_price.py,字がそのまま手元のファイル名,合成
+shared.py,ファイル,手元,shared.py,字がそのまま手元のファイル名,合成
+tools/fetch-ship.py,ファイル,上流,tools/fetch-ship.py,字がそのまま上流のパス,合成
+Webページから手入力,手入力,,,字に手入力と書いてある,合成
+人の手で写した,手入力,,,字に手で写したと書いてある,合成
+tools/gone.py,ファイル,上流,tools/gone.py,字がそのまま上流のパス,合成

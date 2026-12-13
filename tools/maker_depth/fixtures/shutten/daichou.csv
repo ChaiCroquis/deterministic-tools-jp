@@ -1,0 +1,8 @@
+記録の名前,作り手の字,出典
+consumption_tax,国税庁タックスアンサーから手入力,freshness.json datasets.consumption_tax.extractor
+corporate_number,,freshness.json datasets.corporate_number.extractor
+employment_insurance,厚生労働省のPDFから手入力,freshness.json datasets.employment_insurance.extractor
+holidays,scripts/extract-holidays.py,freshness.json datasets.holidays.extractor
+minimum_wage,scripts/extract-minimum-wage.py,freshness.json datasets.minimum_wage.extractor
+pension_grade_table,scripts/extract-insurance.py(等級は協会けんぽの保険料額表から),freshness.json datasets.pension_grade_table.extractor
+social_insurance,scripts/extract-insurance.py,freshness.json datasets.social_insurance.extractor

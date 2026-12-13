@@ -1,0 +1,95 @@
+{
+ "article": "82_maker_depth.md",
+ "numbers": [
+  {
+   "value": "1681",
+   "what": "私の記録の数表の行の数 = 行の表の行の数の合計",
+   "source": "テスト実走 2026-12-13(tools/maker_depth、16 passed) test_写した表_字のままの登録, test_写した表_道具を通さずに数え直す / rules_unified.json(generated 2026-09-19)/ STATUS_2026-09-20.md「1,681 行 / 45 rule」"
+  },
+  {
+   "value": "45",
+   "what": "rule の数 / 行の表の組の数 / 層の表の rule × 字の組の数",
+   "source": "テスト実走 2026-12-13(tools/maker_depth、16 passed) test_写した表_字のままの登録, test_写した表_道具を通さずに数え直す / STATUS_2026-09-20.md"
+  },
+  {
+   "value": "526",
+   "what": "区分 (1) 手元のファイルに当たる行の数(自前の抽出器 3 本の合計)",
+   "source": "テスト実走 2026-12-13(tools/maker_depth、16 passed) test_写した表_字のままの登録, test_写した表_道具を通さずに数え直す"
+  },
+  {
+   "value": "1079",
+   "what": "区分 (2) 上流の clone のファイルに当たる行の数(字のままの登録)= scripts/extract-minimum-wage.py の行の数",
+   "source": "テスト実走 2026-12-13(tools/maker_depth、16 passed) test_写した表_字のままの登録, test_写した表_作り手の字ごとの行の数"
+  },
+  {
+   "value": "1083",
+   "what": "括弧の前までを登録した回の区分 (2) の行の数",
+   "source": "テスト実走 2026-12-13(tools/maker_depth、16 passed) test_写した表_括弧の前までを登録, test_写した表_道具を通さずに数え直す"
+  },
+  {
+   "value": "17",
+   "what": "区分 (3) 手入力と登録した字の行の数",
+   "source": "テスト実走 2026-12-13(tools/maker_depth、16 passed) test_写した表_字のままの登録, test_写した表_道具を通さずに数え直す"
+  },
+  {
+   "value": "55",
+   "what": "区分 (4) 空の行の数(労災保険率)",
+   "source": "テスト実走 2026-12-13(tools/maker_depth、16 passed) test_写した表_字のままの登録, test_写した表_道具を通さずに数え直す"
+  },
+  {
+   "value": "26",
+   "what": "ファイルの一覧の行の数(手元 3 + 上流 23)",
+   "source": "テスト実走 2026-12-13(tools/maker_depth、16 passed) test_写した表_作り手の字ごとの行の数"
+  },
+  {
+   "value": "23",
+   "what": "ファイルの一覧のうち上流の置き場の行の数",
+   "source": "テスト実走 2026-12-13(tools/maker_depth、16 passed) test_写した表_作り手の字ごとの行の数"
+  },
+  {
+   "value": "10",
+   "what": "合成の表の rule の数(架空の店の料金表)",
+   "source": "テスト実走 2026-12-13(tools/maker_depth、16 passed) test_合成_区分5つがどれも出る"
+  },
+  {
+   "value": "300",
+   "what": "性質テストの通り数(max_examples=300、derandomize=True)",
+   "source": "tools/maker_depth/tests/test_maker_depth_property.py の @settings"
+  },
+  {
+   "value": "16",
+   "what": "テストの通過数",
+   "source": "テスト実走 2026-12-13(tools/maker_depth、16 passed)"
+  },
+  {
+   "value": "38",
+   "what": "区分 (1) の rule の数",
+   "source": "テスト実走 2026-12-13(tools/maker_depth、16 passed) test_写した表_字のままの登録"
+  },
+  {
+   "value": "346",
+   "what": "extract_kyoukaikenpo.py の行の数",
+   "source": "テスト実走 2026-12-13(tools/maker_depth、16 passed) test_写した表_作り手の字ごとの行の数"
+  },
+  {
+   "value": "127",
+   "what": "extract_koyou.py の行の数",
+   "source": "テスト実走 2026-12-13(tools/maker_depth、16 passed) test_写した表_作り手の字ごとの行の数"
+  },
+  {
+   "value": "20",
+   "what": "extract_koyou.py の rule の数",
+   "source": "テスト実走 2026-12-13(tools/maker_depth、16 passed) test_写した表_作り手の字ごとの行の数"
+  },
+  {
+   "value": "53",
+   "what": "extract_nenkin.py の行の数",
+   "source": "テスト実走 2026-12-13(tools/maker_depth、16 passed) test_写した表_作り手の字ごとの行の数"
+  },
+  {
+   "value": "12",
+   "what": "厚生労働省のPDFから手入力 の行の数",
+   "source": "テスト実走 2026-12-13(tools/maker_depth、16 passed) test_写した表_作り手の字ごとの行の数"
+  }
+ ]
+}

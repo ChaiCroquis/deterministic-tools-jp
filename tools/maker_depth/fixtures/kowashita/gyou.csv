@@ -1,0 +1,16 @@
+rule,行の数,作り手の字,出典
+料金表_a,10,make_price.py,合成
+料金表_b,5,make_price.py,合成
+割引表,6,make_price.py,合成
+割引表,3,人の手で写した,合成
+単位表,1,shared.py,合成
+送料表,7,tools/fetch-ship.py,合成
+税率,3,Webページから手入力,合成
+祝日表,4,,合成
+区分表,2,tools/fetch-area.py(注記あり),合成
+旧表,2,old_maker.py,合成
+地域表,3,tools/gone.py,合成
+余り表,1,make_price.py,
+料金表_c,2,make_price.py,合成
+料金表_c,2,make_price.py,合成
+端数表,三,make_price.py,合成

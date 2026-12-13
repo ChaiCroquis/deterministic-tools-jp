@@ -1,0 +1,8 @@
+字,種類,置き場,パス,理由,出典
+extract_kyoukaikenpo.py,ファイル,手元,extract_kyoukaikenpo.py,字がそのまま手元の抽出器のファイル名(私の読み 2026-12-13),README.md 16 行目(自前の抽出器 3 本)
+extract_koyou.py,ファイル,手元,extract_koyou.py,字がそのまま手元の抽出器のファイル名(私の読み 2026-12-13),README.md 16 行目(自前の抽出器 3 本)
+extract_nenkin.py,ファイル,手元,extract_nenkin.py,字がそのまま手元の抽出器のファイル名(私の読み 2026-12-13),README.md 16 行目(自前の抽出器 3 本)
+scripts/extract-minimum-wage.py,ファイル,上流,scripts/extract-minimum-wage.py,字がそのまま上流の clone の中のパス(走らせない。私の読み 2026-12-13),README.md 18 行目(上流 clone、script は実行しない)
+厚生労働省のPDFから手入力,手入力,,,字に手入力と書いてある(私の読み 2026-12-13),freshness.json datasets.employment_insurance.extractor
+国税庁タックスアンサーから手入力,手入力,,,字に手入力と書いてある(私の読み 2026-12-13),freshness.json datasets.consumption_tax.extractor
+scripts/extract-insurance.py(等級は協会けんぽの保険料額表から),ファイル,上流,scripts/extract-insurance.py,括弧の前までを上流の clone の中のパスとして読んだ(私の読み 2026-12-13),freshness.json datasets.pension_grade_table.extractor

@@ -1,0 +1,8 @@
+記録の名前,作り手の字,出典
+ship,tools/fetch-ship.py,合成
+tax,Webページから手入力,合成
+holiday_cal,,合成
+area,tools/fetch-area.py(注記あり),合成
+region,tools/gone.py,合成
+holiday,tools/fetch-holiday.py,合成
+nosrc,tools/nosrc.py,
