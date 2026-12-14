@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1994" height="776" viewBox="0 0 1994 776" font-family="'BIZ UDPGothic', 'Yu Gothic UI', 'Meiryo UI', sans-serif">
+<defs><filter id="shadow" x="-5%" y="-5%" width="110%" height="120%"><feGaussianBlur in="SourceAlpha" stdDeviation="3" result="blur"/><feOffset in="blur" dx="0" dy="2" result="off"/><feFlood flood-color="#1b1f2a" flood-opacity="0.10" result="col"/><feComposite in="col" in2="off" operator="in" result="sh"/><feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.5 L7,4 L0,7.5" fill="none" stroke="#5b6272" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect width="1994" height="776" fill="#f5f6fa"/>
+<text x="36" y="48" font-size="24" font-weight="bold" fill="#1b1f2a">回ごとに、台帳・作り手・文書の 3 つの増えた数と一致の組を並べた表</text>
+<text x="36" y="74" font-size="14" fill="#5b6272">私の記録の実行の台帳 11 回、数表(2026-09-19 生成)1,681 行、作業状況の文書から写した回。回 1 は順の表の行(15 行目)に結んだ登録。藍の淡色 = 一致した組のセル。件数の一致は行の一致ではない</text>
+<text x="405.0" y="118" font-size="16" font-weight="bold" text-anchor="middle" fill="#1b1f2a">① 台帳</text>
+<text x="851.0" y="118" font-size="16" font-weight="bold" text-anchor="middle" fill="#1b1f2a">② 作り手</text>
+<text x="1297.0" y="118" font-size="16" font-weight="bold" text-anchor="middle" fill="#1b1f2a">③ 文書</text>
+<text x="1743.0" y="118" font-size="16" font-weight="bold" text-anchor="middle" fill="#1b1f2a">一致の組と行の単位</text>
+<text x="172" y="207.0" font-size="15" font-weight="bold" text-anchor="end" fill="#1b1f2a">回 1</text>
+<rect x="190" y="132" width="430" height="140" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="212" y="168" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">増えた 1,301</text>
+<circle cx="216" cy="195" r="2.5" fill="#3b5bdb"/>
+<text x="228" y="200" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">見本 0</text>
+<circle cx="216" cy="219" r="2.5" fill="#3b5bdb"/>
+<text x="228" y="224" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">後の回で減った行が在る</text>
+<rect x="636" y="132" width="430" height="140" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="658" y="168" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">1,155</text>
+<circle cx="662" cy="195" r="2.5" fill="#5b6272"/>
+<text x="674" y="200" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">上流由来の字 5 通り</text>
+<circle cx="662" cy="219" r="2.5" fill="#5b6272"/>
+<text x="674" y="224" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">いまの表で数えた</text>
+<rect x="1082" y="132" width="430" height="140" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1104" y="168" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">1,301</text>
+<circle cx="1108" cy="195" r="2.5" fill="#3b5bdb"/>
+<text x="1120" y="200" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">15 行目</text>
+<circle cx="1108" cy="219" r="2.5" fill="#3b5bdb"/>
+<text x="1120" y="224" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">70 行目に結べば 1,155</text>
+<rect x="1528" y="132" width="430" height="140" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1550" y="168" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">(D) 台帳 = 文書</text>
+<circle cx="1554" cy="195" r="2.5" fill="#5b6272"/>
+<text x="1566" y="200" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">70 行目に結べば (C)</text>
+<circle cx="1554" cy="219" r="2.5" fill="#5b6272"/>
+<text x="1566" y="224" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">行の単位 0 / 1,301</text>
+<text x="172" y="363.0" font-size="15" font-weight="bold" text-anchor="end" fill="#1b1f2a">回 8</text>
+<rect x="190" y="288" width="430" height="140" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="212" y="324" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">増えた 341</text>
+<circle cx="216" cy="351" r="2.5" fill="#5b6272"/>
+<text x="228" y="356" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">減った 141 / 替わった 1</text>
+<circle cx="216" cy="375" r="2.5" fill="#5b6272"/>
+<text x="228" y="380" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">見本 6</text>
+<rect x="636" y="288" width="430" height="140" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="658" y="324" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">346</text>
+<circle cx="662" cy="351" r="2.5" fill="#3b5bdb"/>
+<text x="674" y="356" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">協会けんぽの抽出器</text>
+<circle cx="662" cy="375" r="2.5" fill="#3b5bdb"/>
+<text x="674" y="380" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">いまの表で数えた</text>
+<rect x="1082" y="288" width="430" height="140" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1104" y="324" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">346</text>
+<circle cx="1108" cy="351" r="2.5" fill="#3b5bdb"/>
+<text x="1120" y="356" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">64 行目</text>
+<circle cx="1108" cy="375" r="2.5" fill="#3b5bdb"/>
+<text x="1120" y="380" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">読み方は 1 通り</text>
+<rect x="1528" y="288" width="430" height="140" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1550" y="324" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">(C) 作り手 = 文書</text>
+<circle cx="1554" cy="351" r="2.5" fill="#5b6272"/>
+<text x="1566" y="356" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">台帳との差 5</text>
+<circle cx="1554" cy="375" r="2.5" fill="#5b6272"/>
+<text x="1566" y="380" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">行の単位 5 / 341</text>
+<text x="172" y="519.0" font-size="15" font-weight="bold" text-anchor="end" fill="#1b1f2a">回 9</text>
+<rect x="190" y="444" width="430" height="140" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="212" y="480" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">増えた 180</text>
+<circle cx="216" cy="507" r="2.5" fill="#3b5bdb"/>
+<text x="228" y="512" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">減った 0</text>
+<circle cx="216" cy="531" r="2.5" fill="#3b5bdb"/>
+<text x="228" y="536" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">見本 5</text>
+<rect x="636" y="444" width="430" height="140" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="658" y="480" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">180</text>
+<circle cx="662" cy="507" r="2.5" fill="#3b5bdb"/>
+<text x="674" y="512" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">127 + 53</text>
+<circle cx="662" cy="531" r="2.5" fill="#3b5bdb"/>
+<text x="674" y="536" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">抽出器 2 本</text>
+<rect x="1082" y="444" width="430" height="140" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1104" y="480" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">131 / 135 / 147</text>
+<circle cx="1108" cy="507" r="2.5" fill="#5b6272"/>
+<text x="1120" y="512" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">65 行目 78 / 82 / 94</text>
+<circle cx="1108" cy="531" r="2.5" fill="#5b6272"/>
+<text x="1120" y="536" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">+ 66 行目 53</text>
+<rect x="1528" y="444" width="430" height="140" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1550" y="480" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">(B) 台帳 = 作り手</text>
+<circle cx="1554" cy="507" r="2.5" fill="#5b6272"/>
+<text x="1566" y="512" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">どの読み方でも (B)</text>
+<circle cx="1554" cy="531" r="2.5" fill="#5b6272"/>
+<text x="1566" y="536" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">行の単位 5 / 180</text>
+<text x="172" y="675.0" font-size="15" font-weight="bold" text-anchor="end" fill="#1b1f2a">ほかの 8 回</text>
+<rect x="190" y="600" width="430" height="140" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="212" y="636" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">0 か空</text>
+<circle cx="216" cy="663" r="2.5" fill="#5b6272"/>
+<text x="228" y="668" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">増えた 0 が 5 回</text>
+<circle cx="216" cy="687" r="2.5" fill="#5b6272"/>
+<text x="228" y="692" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">失敗 2 回・増えた 1 が 1 回</text>
+<rect x="636" y="600" width="430" height="140" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="658" y="636" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">-</text>
+<circle cx="662" cy="663" r="2.5" fill="#5b6272"/>
+<text x="674" y="668" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">つなぎの登録なし</text>
+<circle cx="662" cy="687" r="2.5" fill="#5b6272"/>
+<text x="674" y="692" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">経路を並べない</text>
+<rect x="1082" y="600" width="430" height="140" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1104" y="636" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">-</text>
+<circle cx="1108" cy="663" r="2.5" fill="#5b6272"/>
+<text x="1120" y="668" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">つなぎの登録なし</text>
+<circle cx="1108" cy="687" r="2.5" fill="#5b6272"/>
+<text x="1120" y="692" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">経路を並べない</text>
+<rect x="1528" y="600" width="430" height="140" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1550" y="636" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">(F) つなぎ未登録</text>
+<circle cx="1554" cy="663" r="2.5" fill="#5b6272"/>
+<text x="1566" y="668" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">回 2〜7・10・11</text>
+<circle cx="1554" cy="687" r="2.5" fill="#5b6272"/>
+<text x="1566" y="692" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">台帳から推さない</text>
+</svg>

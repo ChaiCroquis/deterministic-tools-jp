@@ -1,0 +1,12 @@
+回,状態,増えた数,減った数,中身が替わった数,見本の本数,出典
+1,ok,1301,0,0,0,CHANGELOG.jsonl 1 行目(run_at 2026-09-19T09:55:21+00:00)
+2,ok,0,0,0,0,CHANGELOG.jsonl 2 行目(run_at 2026-09-19T09:55:22+00:00)
+3,failed,,,,,CHANGELOG.jsonl 3 行目(run_at 2026-09-19T09:55:22+00:00)
+4,failed,,,,,CHANGELOG.jsonl 4 行目(run_at 2026-09-19T09:55:23+00:00)
+5,ok,1,0,1,2,CHANGELOG.jsonl 5 行目(run_at 2026-09-19T09:55:24+00:00)
+6,ok,0,1,1,1,CHANGELOG.jsonl 6 行目(run_at 2026-09-19T09:55:42+00:00)
+7,ok,0,0,0,0,CHANGELOG.jsonl 7 行目(run_at 2026-09-19T22:04:22+00:00)
+8,ok,341,141,1,6,CHANGELOG.jsonl 8 行目(run_at 2026-09-19T22:35:16+00:00)
+9,ok,180,0,0,5,CHANGELOG.jsonl 9 行目(run_at 2026-09-19T22:48:48+00:00)
+10,ok,0,0,0,0,CHANGELOG.jsonl 10 行目(run_at 2026-09-19T22:49:52+00:00)
+11,ok,0,0,0,0,CHANGELOG.jsonl 11 行目(run_at 2026-09-19T22:50:45+00:00)

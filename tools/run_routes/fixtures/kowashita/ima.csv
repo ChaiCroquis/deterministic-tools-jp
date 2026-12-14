@@ -1,0 +1,12 @@
+キー,作り手の字,出典
+料金_基本|a,make_a.py,合成
+料金_割増|a,make_a.py,合成
+送料|a,make_b.py,合成
+送料|b,make_b.py,合成
+包装|a,手入力,合成
+送料|c,make_b.py,合成
+送料|d,make_b.py,合成
+保証|a,make_d.py,合成
+保証|b,make_d.py,合成
+保証|d,make_d.py,合成
+地域|a,,合成
