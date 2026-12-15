@@ -101,6 +101,7 @@
 | 2026-12-12 | [同じ事業の種類という言葉でも数表ごとに分け方は別なので、一方の表の行をもう一方の分け方の軸で並べ直す](https://chronicles-of-solo-parenting.blogspot.com/2026/12/blog-post_11.html) | [`tools/class_bridge`](tools/class_bridge) |
 | 2026-12-13 | [AI に渡る値に出典が付いていても誰がその値を表に起こしたかは下の層にしか無いので、作り手の欄を層ごとに降りて並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/12/ai.html) | [`tools/maker_depth`](tools/maker_depth) |
 | 2026-12-14 | [実行の台帳の増えた行数が表の行数と合っても同じ行を数えたとは限らないので、回ごとに台帳と作り手と文書の数を並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/12/blog-post_13.html) | [`tools/run_routes`](tools/run_routes) |
+| 2026-12-15 | [出典の字にファイル名が書いてあっても URL がそのファイルを指すとは限らないので、字の中の名と URL の末尾を行ごとに左右に並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/12/url-url.html) | [`tools/url_tail`](tools/url_tail) |
 <!-- article-links:end -->
 
 ## この repo に入っているもの
