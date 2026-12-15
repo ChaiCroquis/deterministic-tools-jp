@@ -1,0 +1,44 @@
+{
+ "title": "左 = 説明の字の中のファイル名、右 = URL の末尾の名。区分ごとの例と行の数",
+ "subtitle": "私の記録の数表(2026-09-19 生成)1,681 行、拡張子 7 つを登録した回。藍の淡色 = 左右が同じ名の区分。URL は開いていない。件数は拡張子の登録で動き、手元の 1 回の生成物だけで網羅ではない",
+ "x_axis": {"label": "", "cols": ["左 = 字の中の名(例)", "右 = URL の末尾(例)", "行 / 項目 / host", "登録を替えた回の行の数"]},
+ "y_axis": {"label": "", "rows": ["(A) 同じ名", "(B) 別の名", "(C) / で終わる", "(D) URL が空", "(E) URL にだけ名", "(F) どちらも無い"]},
+ "cells": [
+  [
+   {"name": "001728499.pdf", "items": ["雇用保険の給付の", "上限・下限の行"], "tone": "accent"},
+   {"name": "001728499.pdf", "items": ["mhlw.go.jp/content/", "字と同じ名"], "tone": "accent"},
+   {"name": "88 行", "items": ["19 項目", "host 1"], "tone": "accent"},
+   {"name": ".pdf を外すと 0", "items": ["7 つの登録 88", ".html .htm を外しても 88"], "tone": "accent"}
+  ],
+  [
+   {"name": "7_kounen.pdf", "items": ["8_kounen.pdf も", "再評価率の行"], "tone": "muted"},
+   {"name": "20150401-01.html", "items": ["2 年度とも同じ頁", "拡張子が違う印"], "tone": "muted"},
+   {"name": "20 行", "items": ["1 項目", "host 1"], "tone": "muted"},
+   {"name": ".pdf を外すと 0", "items": ["7 つの登録 20", ".html .htm を外しても 20"], "tone": "muted"}
+  ],
+  [
+   {"name": "-", "items": ["字にも名は無い", "地域別最低賃金"], "tone": "muted"},
+   {"name": "(/ で終わる)", "items": ["一覧の頁の書き方", "末尾の名が無い"], "tone": "muted"},
+   {"name": "1,079 行", "items": ["1 項目", "host 1"], "tone": "muted"},
+   {"name": "どの回も 1,079", "items": ["URL の側だけで", "決まる区分"], "tone": "muted"}
+  ],
+  [
+   {"name": "teigaku.pdf", "items": ["mhlw_nenkin_r8_press.pdf", "juzengaku.pdf"], "tone": "muted"},
+   {"name": "(URL なし)", "items": ["URL の欄が空", "説明の字は在る"], "tone": "muted"},
+   {"name": "33 行", "items": ["7 項目", "host なし"], "tone": "muted"},
+   {"name": ".pdf を外すと 0", "items": ["(F) へ移る", "(F) は 3 → 36"], "tone": "muted"}
+  ],
+  [
+   {"name": "-", "items": ["協会けんぽの料率", "労災保険率ほか"], "tone": "muted"},
+   {"name": "r8ippan3.xlsx", "items": ["rousai_hokenritsu_kaitei.html", "ほか"], "tone": "muted"},
+   {"name": "458 行", "items": ["17 項目", "host 5"], "tone": "muted"},
+   {"name": ".pdf を外すと 566", "items": ["(A)(B) から移る", "458 + 88 + 20"], "tone": "muted"}
+  ],
+  [
+   {"name": "-", "items": ["法律の番号の字", "ファイル名は無い"], "tone": "muted"},
+   {"name": "(URL なし)", "items": ["同じ項目の 1 行は", "(E) に在る"], "tone": "muted"},
+   {"name": "3 行", "items": ["1 項目", "host なし"], "tone": "muted"},
+   {"name": ".pdf を外すと 36", "items": ["(D) の 33 が", "ここへ移る"], "tone": "muted"}
+  ]
+ ]
+}

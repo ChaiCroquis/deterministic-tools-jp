@@ -1,0 +1,7 @@
+行の id,項目,説明の字,URL の字,出典
+k01,メニュー,メニュー表 menu.pdf,https://shop.example.jp/menu.pdf,合成(架空の店の資料台帳)
+k02,出典なし,出典の無い行 a.pdf,https://shop.example.jp/a.pdf,
+k03,重複,同じ id の 1 行目,https://shop.example.jp/b.pdf,合成(架空の店の資料台帳)
+k03,重複,同じ id の 2 行目,https://shop.example.jp/c.pdf,合成(架空の店の資料台帳)
+k04,別の scheme,共有の置き場 d.pdf,ftp://files.example.jp/d.pdf,合成(架空の店の資料台帳)
+k05,host なし,host の無い URL e.pdf,https:///e.pdf,合成(架空の店の資料台帳)

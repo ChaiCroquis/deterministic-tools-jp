@@ -1,0 +1,11 @@
+行の id,項目,説明の字,URL の字,出典
+g01,メニュー,メニュー表 menu_2026.pdf,https://shop.example.jp/files/menu_2026.pdf,合成(架空の店の資料台帳)
+g02,メニュー,メニュー表 menu_2026.pdf 改訂前,https://shop.example.jp/files/menu_2026.pdf,合成(架空の店の資料台帳)
+g03,料金,料金表 price.pdf,https://shop.example.jp/news/price.html,合成(架空の店の資料台帳)
+g04,店舗,店舗の一覧,https://shop.example.jp/stores/,合成(架空の店の資料台帳)
+g05,案内,案内 annai.pdf,,合成(架空の店の資料台帳)
+g06,写真,写真の一覧,https://cdn.example.jp/img/photo1.jpg?w=300,合成(架空の店の資料台帳)
+g07,控え,手書きの控え,,合成(架空の店の資料台帳)
+g08,料金,料金表 price.PDF,https://shop.example.jp/files/price.PDF,合成(架空の店の資料台帳)
+g09,パンフレット,パンフレット,https://shop.example.jp/files/%E6%A1%88%E5%86%85.pdf,合成(架空の店の資料台帳)
+g10,規約,規約 terms.html,https://shop.example.jp/terms.html#sec2,合成(架空の店の資料台帳)

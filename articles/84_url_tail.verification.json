@@ -1,0 +1,23 @@
+{"article": "84_url_tail.md",
+ "numbers": [
+  {"value": "01", "what": "URL の末尾の名 20150401-01.html の一部", "source": "rules_unified.json(generated 2026-09-19)の source_url の字。テスト実走 2026-12-15(tests/test_url_tail.py)(test_写した表_例の行)"},
+  {"value": "10", "what": "(B) の各かたまりの行の数(再評価率の 1 年度分)", "source": "テスト実走 2026-12-15(tests/test_url_tail.py)(test_写した表_例の行: ('7_kounen.pdf','20150401-01.html',10))"},
+  {"value": "18", "what": "URL の字の通り数(空を含む)", "source": "テスト実走 2026-12-15(tests/test_url_tail.py)(通り数 URL の字 == 18、道具を通さずに数え直しても 18)"},
+  {"value": "20", "what": "(B) の行の数", "source": "テスト実走 2026-12-15(tests/test_url_tail.py)(区分ごとの行の数 [88,20,1079,33,458,3])"},
+  {"value": "29", "what": "README の 29 行目", "source": "C:/work/sharoushi-rules/README.md 29 行目"},
+  {"value": "33", "what": "(D) の行の数", "source": "テスト実走 2026-12-15(tests/test_url_tail.py)(区分ごとの行の数)"},
+  {"value": "36", "what": "URL が空の行の数 / .pdf を外した回の (F) の行の数(3 + 33)", "source": "テスト実走 2026-12-15(tests/test_url_tail.py)(host × 区分の URL なし 合計 36、.pdf を外した回 [0,0,1079,0,566,36]、数え直し no_url == 36)"},
+  {"value": "37", "what": "作業の状況の文書の 37 行目", "source": "C:/work/sharoushi-rules/STATUS_2026-09-20.md 37 行目"},
+  {"value": "45", "what": "項目(rule)の数", "source": "テスト実走 2026-12-15(tests/test_url_tail.py)(通り数 項目 == 45)"},
+  {"value": "55", "what": "説明の字の通り数", "source": "テスト実走 2026-12-15(tests/test_url_tail.py)(通り数 説明の字 == 55)"},
+  {"value": "85", "what": "合成の末尾の名 %E6%A1%88%E5%86%85.pdf の符号の一部", "source": "fixtures/gousei/gyou.csv の合成の字(test_合成_符号を戻さず大文字を寄せない)"},
+  {"value": "86", "what": "合成の末尾の名 %E6%A1%88%E5%86%85.pdf の符号の一部", "source": "fixtures/gousei/gyou.csv の合成の字(test_合成_符号を戻さず大文字を寄せない)"},
+  {"value": "88", "what": "(A) の行の数", "source": "テスト実走 2026-12-15(tests/test_url_tail.py)(区分ごとの行の数、道具を通さずに数え直しても same == 88)"},
+  {"value": "300", "what": "性質テストの例の数", "source": "tests/test_url_tail_property.py max_examples=300"},
+  {"value": "458", "what": "(E) の行の数", "source": "テスト実走 2026-12-15(tests/test_url_tail.py)(区分ごとの行の数)"},
+  {"value": "566", "what": ".pdf を外した回の (E) の行の数(458 + 88 + 20)", "source": "テスト実走 2026-12-15(tests/test_url_tail.py)(test_写した表_拡張子を外した回)"},
+  {"value": "1079", "what": "(C) の行の数 / / で終わる URL の行の数", "source": "テスト実走 2026-12-15(tests/test_url_tail.py)(区分ごとの行の数、数え直し slash == 1079)"},
+  {"value": "1681", "what": "数表の行の数 / 行の表の行の数", "source": "rules_unified.json(generated 2026-09-19)rows 1,681 行。テスト実走 2026-12-15(tests/test_url_tail.py)(行の表の行の数 == 1681)"},
+  {"value": "001728499", "what": "説明の字と URL の末尾に在るファイル名 001728499.pdf の一部", "source": "rules_unified.json(generated 2026-09-19)の source と source_url の字。テスト実走 2026-12-15(tests/test_url_tail.py)(test_写した表_例の行)"},
+  {"value": "20150401", "what": "URL の末尾の名 20150401-01.html の一部", "source": "rules_unified.json(generated 2026-09-19)の source_url の字。テスト実走 2026-12-15(tests/test_url_tail.py)(test_写した表_例の行)"}
+ ]}

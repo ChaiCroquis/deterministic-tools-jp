@@ -1,0 +1,6 @@
+拡張子,理由,出典
+.pdf,公表資料の PDF,url_tail の拾い方の登録 2026-12-15(rules_unified.json の source の字に現れる拡張子と、表で使われる形式)
+.xlsx,保険料額表の Excel,url_tail の拾い方の登録 2026-12-15(rules_unified.json の source の字に現れる拡張子と、表で使われる形式)
+.xls,旧い形式の Excel,url_tail の拾い方の登録 2026-12-15(rules_unified.json の source の字に現れる拡張子と、表で使われる形式)
+.csv,表の CSV,url_tail の拾い方の登録 2026-12-15(rules_unified.json の source の字に現れる拡張子と、表で使われる形式)
+.json,機械で読む表,url_tail の拾い方の登録 2026-12-15(rules_unified.json の source の字に現れる拡張子と、表で使われる形式)
