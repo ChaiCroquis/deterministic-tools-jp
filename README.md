@@ -102,6 +102,7 @@
 | 2026-12-13 | [AI に渡る値に出典が付いていても誰がその値を表に起こしたかは下の層にしか無いので、作り手の欄を層ごとに降りて並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/12/ai.html) | [`tools/maker_depth`](tools/maker_depth) |
 | 2026-12-14 | [実行の台帳の増えた行数が表の行数と合っても同じ行を数えたとは限らないので、回ごとに台帳と作り手と文書の数を並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/12/blog-post_13.html) | [`tools/run_routes`](tools/run_routes) |
 | 2026-12-15 | [出典の字にファイル名が書いてあっても URL がそのファイルを指すとは限らないので、字の中の名と URL の末尾を行ごとに左右に並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/12/url-url.html) | [`tools/url_tail`](tools/url_tail) |
+| 2026-12-16 | [年齢や勤めた年数の帯で行を引く表でも全部の組み合わせに行が在るとは限らないので、帯の切れ目で升目に割って行の無い升目と端の外を並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/12/blog-post_15.html) | [`tools/sel_cells`](tools/sel_cells) |
 <!-- article-links:end -->
 
 ## この repo に入っているもの
