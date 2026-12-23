@@ -1,0 +1,181 @@
+{
+ "article": "86_stop_use.md",
+ "numbers": [
+  {
+   "value": "81",
+   "what": "7 ファイルの止める文の本数(assert 66 + raise 15)、および tie の入力の行数",
+   "source": "私の記録 sharoushi-rules の 7 ファイルと実行の履歴(公開予定)を 2026-12-17 に stop_use.py scan / tie へ 1 回通した出力"
+  },
+  {
+   "value": "66",
+   "what": "7 ファイルの assert の本数",
+   "source": "私の記録 sharoushi-rules の 7 ファイルと実行の履歴(公開予定)を 2026-12-17 に stop_use.py scan / tie へ 1 回通した出力"
+  },
+  {
+   "value": "15",
+   "what": "7 ファイルの raise の本数、および テストの通過数(15 passed)",
+   "source": "私の記録 sharoushi-rules の 7 ファイルと実行の履歴(公開予定)を 2026-12-17 に stop_use.py scan / tie へ 1 回通した出力 + テスト実走 2026-12-17(python -m pytest tools/stop_use -q -s、15 passed)"
+  },
+  {
+   "value": "11",
+   "what": "実行の履歴の行数(回の数)、extract_koyou.py と formulas.py の assert の本数、合成の回ごとの表の行数",
+   "source": "私の記録 sharoushi-rules の実行の履歴(公開予定) 全 11 行 + 私の記録 sharoushi-rules の作業状況の記録(公開予定) 99 行目 + 私の記録 sharoushi-rules の 7 ファイルと実行の履歴(公開予定)を 2026-12-17 に stop_use.py scan / tie へ 1 回通した出力 + テスト実走 2026-12-17(python -m pytest tools/stop_use -q -s、15 passed)"
+  },
+  {
+   "value": "10",
+   "what": "extract_kyoukaikenpo.py の assert の本数、私が渡した文字列定数の下限の字数、合成の下限の 1 通り",
+   "source": "私の記録 sharoushi-rules の 7 ファイルと実行の履歴(公開予定)を 2026-12-17 に stop_use.py scan / tie へ 1 回通した出力 + テスト実走 2026-12-17(python -m pytest tools/stop_use -q -s、15 passed)"
+  },
+  {
+   "value": "13",
+   "what": "rulematrix_v2.py の assert の本数、合成で区分の付いた文の本数、合成の下限の 1 通り",
+   "source": "私の記録 sharoushi-rules の 7 ファイルと実行の履歴(公開予定)を 2026-12-17 に stop_use.py scan / tie へ 1 回通した出力 + テスト実走 2026-12-17(python -m pytest tools/stop_use -q -s、15 passed)"
+  },
+  {
+   "value": "14",
+   "what": "「unify failed:」と改行を合わせた先頭の字数、合成のソースの止める文の本数、合成の回の台帳の行数",
+   "source": "私の記録 sharoushi-rules の 7 ファイルと実行の履歴(公開予定)を 2026-12-17 に stop_use.py scan / tie へ 1 回通した出力(pipeline.py 104 行目の文字列定数の字数)+ テスト実走 2026-12-17(python -m pytest tools/stop_use -q -s、15 passed)"
+  },
+  {
+   "value": "16",
+   "what": "「自己整合 assert 付き」が書かれた行の行番号",
+   "source": "私の記録 sharoushi-rules の説明の文書(公開予定) 16 行目"
+  },
+  {
+   "value": "12",
+   "what": "pipeline.py の役割が書かれた行の行番号、および 指紋の先頭の桁数",
+   "source": "私の記録 sharoushi-rules の説明の文書(公開予定) 12 行目 + テスト実走 2026-12-17(python -m pytest tools/stop_use -q -s、15 passed)"
+  },
+  {
+   "value": "34",
+   "what": "「検証に落ちれば…前回のまま」が書かれた行の行番号",
+   "source": "私の記録 sharoushi-rules の説明の文書(公開予定) 34 行目"
+  },
+  {
+   "value": "50",
+   "what": "段の並びが書かれた行の行番号",
+   "source": "私の記録 sharoushi-rules の作業状況の記録(公開予定) 50 行目"
+  },
+  {
+   "value": "72",
+   "what": "「47 支部一致を毎回 assert」が書かれた行の行番号",
+   "source": "私の記録 sharoushi-rules の作業状況の記録(公開予定) 72 行目"
+  },
+  {
+   "value": "47",
+   "what": "72 行目の表記「47 支部一致を毎回 assert」",
+   "source": "私の記録 sharoushi-rules の作業状況の記録(公開予定) 72 行目"
+  },
+  {
+   "value": "99",
+   "what": "実行の回数と ok / failed の内訳が書かれた行の行番号",
+   "source": "私の記録 sharoushi-rules の作業状況の記録(公開予定) 99 行目"
+  },
+  {
+   "value": "109",
+   "what": "「実際に validator に止められた」が書かれた行の行番号",
+   "source": "私の記録 sharoushi-rules の作業状況の記録(公開予定) 109 行目"
+  },
+  {
+   "value": "104",
+   "what": "「unify failed:」の文字列を持つ raise の文の、いまの pipeline.py での行番号",
+   "source": "私の記録 sharoushi-rules の 7 ファイルと実行の履歴(公開予定)を 2026-12-17 に stop_use.py scan / tie へ 1 回通した出力"
+  },
+  {
+   "value": "85",
+   "what": "段の名前を埋め込む形の raise の文の、いまの pipeline.py での行番号",
+   "source": "私の記録 sharoushi-rules の 7 ファイルと実行の履歴(公開予定)を 2026-12-17 に stop_use.py scan / tie へ 1 回通した出力(--min-const 8 の回)"
+  },
+  {
+   "value": "95",
+   "what": "「assert bad == 0」で始まる別の文の、いまの extract_kyoukaikenpo.py での行番号",
+   "source": "私の記録 sharoushi-rules の 7 ファイルと実行の履歴(公開予定)を 2026-12-17 に stop_use.py scan / tie へ 1 回通した出力"
+  },
+  {
+   "value": "159",
+   "what": "3 行目の回の記録に残った unify.py の line の数",
+   "source": "私の記録 sharoushi-rules の実行の履歴(公開予定) 3 行目の error + 私の記録 sharoushi-rules の 7 ファイルと実行の履歴(公開予定)を 2026-12-17 に stop_use.py scan / tie へ 1 回通した出力"
+  },
+  {
+   "value": "141",
+   "what": "4 行目の回の記録に残った unify.py の line の数",
+   "source": "私の記録 sharoushi-rules の実行の履歴(公開予定) 4 行目の error + 私の記録 sharoushi-rules の 7 ファイルと実行の履歴(公開予定)を 2026-12-17 に stop_use.py scan / tie へ 1 回通した出力"
+  },
+  {
+   "value": "277",
+   "what": "「assert bad == 0」の文の、いまの unify.py での行番号",
+   "source": "私の記録 sharoushi-rules の 7 ファイルと実行の履歴(公開予定)を 2026-12-17 に stop_use.py scan / tie へ 1 回通した出力"
+  },
+  {
+   "value": "260",
+   "what": "「assert not probs, probs[:3]」の文の、いまの unify.py での行番号",
+   "source": "私の記録 sharoushi-rules の 7 ファイルと実行の履歴(公開予定)を 2026-12-17 に stop_use.py scan / tie へ 1 回通した出力"
+  },
+  {
+   "value": "78",
+   "what": "下限 10 字で、どの回にも当たらなかった文の本数((D))",
+   "source": "私の記録 sharoushi-rules の 7 ファイルと実行の履歴(公開予定)を 2026-12-17 に stop_use.py scan / tie へ 1 回通した出力"
+  },
+  {
+   "value": "77",
+   "what": "下限 8 字で、どの回にも当たらなかった文の本数((D))",
+   "source": "私の記録 sharoushi-rules の 7 ファイルと実行の履歴(公開予定)を 2026-12-17 に stop_use.py scan / tie へ 1 回通した出力(--min-const 8 の回)"
+  },
+  {
+   "value": "17",
+   "what": "段の登録が無い印が付いた文の本数(rulematrix_v2.py の 13 + 4)",
+   "source": "私の記録 sharoushi-rules の 7 ファイルと実行の履歴(公開予定)を 2026-12-17 に stop_use.py scan / tie へ 1 回通した出力"
+  },
+  {
+   "value": "29",
+   "what": "3 行目の回の error を改行で割った行数(末尾の空行を含む)",
+   "source": "私の記録 sharoushi-rules の 7 ファイルと実行の履歴(公開予定)を 2026-12-17 に stop_use.py scan / tie へ 1 回通した出力"
+  },
+  {
+   "value": "25",
+   "what": "4 行目の回の error を改行で割った行数(末尾の空行を含む)",
+   "source": "私の記録 sharoushi-rules の 7 ファイルと実行の履歴(公開予定)を 2026-12-17 に stop_use.py scan / tie へ 1 回通した出力"
+  },
+  {
+   "value": "1350",
+   "what": "3 行目の回の error の字数",
+   "source": "私の記録 sharoushi-rules の実行の履歴(公開予定) 3 行目の error の長さを 2026-12-17 に 1 回数えた値"
+  },
+  {
+   "value": "1091",
+   "what": "4 行目の回の error の字数",
+   "source": "私の記録 sharoushi-rules の実行の履歴(公開予定) 4 行目の error の長さを 2026-12-17 に 1 回数えた値"
+  },
+  {
+   "value": "2000",
+   "what": "pipeline.py 104 行目と 85 行目の文の中の表記「out[-2000:]」",
+   "source": "私の記録 sharoushi-rules の 7 ファイルと実行の履歴(公開予定)を 2026-12-17 に stop_use.py scan / tie へ 1 回通した出力(止める文の表の文の字)"
+  },
+  {
+   "value": "2014",
+   "what": "私が渡した切り詰めの長さ(先頭 14 字 + 末尾 2000 字)",
+   "source": "私の記録 sharoushi-rules の 7 ファイルと実行の履歴(公開予定)を 2026-12-17 に stop_use.py scan / tie へ 1 回通した出力(--cut の引数)"
+  },
+  {
+   "value": "18",
+   "what": "合成の止める文の表の行数",
+   "source": "テスト実走 2026-12-17(python -m pytest tools/stop_use -q -s、15 passed)"
+  },
+  {
+   "value": "100",
+   "what": "合成の試験で行番号をずらした数",
+   "source": "テスト実走 2026-12-17(python -m pytest tools/stop_use -q -s、15 passed)"
+  },
+  {
+   "value": "300",
+   "what": "性質テストの入力の通り数(max_examples=300、乱数固定)",
+   "source": "テスト実走 2026-12-17(python -m pytest tools/stop_use -q -s、15 passed)"
+  },
+  {
+   "value": "8b402803803b",
+   "what": "合成 4 表の出力 kekka.json の sha256 の先頭 12 桁",
+   "source": "テスト実走 2026-12-17(python -m pytest tools/stop_use -q -s、15 passed)"
+  }
+ ],
+ "note": "1 桁の数と年月日は台帳の対象外。合成の測定値は tests/test_stop_use.py の test_measure_* が assert で固定している。私の記録に対する値は 2026-12-17 の 1 回の実走で、試験では固定していない(実在の記録を fixture に入れないため)"
+}

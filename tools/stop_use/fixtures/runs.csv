@@ -1,0 +1,39 @@
+run_id,status,error,source
+R01,ok,,合成の履歴 L1
+R02,failed,"まとめの段で止まった:
+読んだ行: 12
+Traceback (most recent call last):
+  File ""C:\gousei_no_okiba\sagyou\kumitate.py"", line 9, in awaseru
+    assert bad == 0
+AssertionError
+",合成の履歴 L2
+R03,failed,"まとめの段で止まった:
+Traceback (most recent call last):
+  File ""C:\gousei_no_okiba\sagyou\shirabe.py"", line 2, in kensa
+    assert bad == 0, f""不一致が {bad} 件在る""
+AssertionError: 不一致が 3 件在る
+",合成の履歴 L3
+R04,failed,"    assert not probs, probs[:3]
+AssertionError: ['a', 'b']",合成の履歴 L4
+R05,ok,"点検の出力: 次の文を通った
+    assert rc == 0",合成の履歴 L5
+R06,failed,"仕上げ の段で止まった:
+何かが違う",合成の履歴 L6
+R07,failed,"Traceback (most recent call last):
+  File ""C:\gousei_no_okiba\sagyou\kumitate.py"", line 5, in yomu
+AssertionError: 行が無い",合成の履歴 L7
+R08,failed,"Traceback (most recent call last):
+  File ""C:\gousei_no_okiba\sagyou\betsu_no_namae.py"", line 30, in <module>
+    assert Tana
+AssertionError",合成の履歴 L8
+R09,failed,    assert k,合成の履歴 L9
+R09,failed,    assert bad == 0,合成の履歴 L10
+R10,failed,    assert rc == 0,
+R11,failed,"まとめの段で止まった:
+xxxxxxxxxxxxxxxxxxxxxxxxxxxx",合成の履歴 L12
+R12,ok,,合成の履歴 L13
+R13,failed,"Traceback (most recent call last):
+  File ""C:\gousei_no_okiba\sagyou\kumitate.py"", line 6, in yomu
+    print(""読んだ行:"", len(rows)); assert len(rows) < 1000
+AssertionError
+gousei_no_okiba の控え: himitsu",合成の履歴 L14

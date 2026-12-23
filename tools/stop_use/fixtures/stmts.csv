@@ -1,0 +1,21 @@
+file,line,kind,text,consts,func,source
+kumitate.py,5,assert,"assert rows, ""行が無い""","[""行が無い""]",yomu,kumitate.py L5
+kumitate.py,6,assert,assert len(rows) < 1000,[],yomu,kumitate.py L6
+kumitate.py,12,assert,assert bad == 0,[],awaseru,kumitate.py L12
+kumitate.py,17,assert,"assert (
+        keys == sorted(keys)
+    ), ""並びが崩れている""","[""並びが崩れている""]",narabi,kumitate.py L17
+shirabe.py,2,assert,"assert bad == 0, f""不一致が {bad} 件在る""","[""不一致が "", "" 件在る""]",kensa,shirabe.py L2
+shirabe.py,4,raise,"raise ValueError(""名前が空のまま渡された"")","[""名前が空のまま渡された""]",kensa,shirabe.py L4
+shirabe.py,9,assert,"assert not probs, probs[:3]",[],kasanari,shirabe.py L9
+nagashi.py,3,raise,"raise RuntimeError(f""{name} の段で止まった:"" + chr(10) + out)","["" の段で止まった:""]",dan,nagashi.py L3
+nagashi.py,8,raise,"raise RuntimeError(""まとめの段で止まった:\n"" + out)","[""まとめの段で止まった:\n""]",matome,nagashi.py L8
+nagashi.py,9,assert,assert rc == 0,[],matome,nagashi.py L9
+okiba.py,4,raise,"raise KeyError(""鍵が無いまま棚に入れた"")","[""鍵が無いまま棚に入れた""]",ireru,okiba.py L4
+okiba.py,7,assert,assert k,[],naka,okiba.py L7
+okiba.py,12,raise,"raise OSError(""himitsu_no_tana が開かない"")","[""himitsu_no_tana が開かない""]",akeru,okiba.py L12
+okiba.py,15,assert,assert Tana,[],<module>,okiba.py L15
+tegaki.sql,3,assert,CHECK (kensu >= 0),[],<module>,
+tegaki.sql,7,raise,,[],<module>,手書きの表 L2
+tegaki.sql,9,assert,CHECK (gaku > 0),[],<module>,手書きの表 L3
+tegaki.sql,9,assert,CHECK (gaku > 0),[],<module>,手書きの表 L3
