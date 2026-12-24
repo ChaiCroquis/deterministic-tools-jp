@@ -1,0 +1,5 @@
+{"schema": "合成", "rows": [
+ {"rule": "架空料率_甲", "basis": "基準日", "selector": {"地域": "北"}, "valid_from": "2025-04-01", "valid_to": "INF", "known_from": "2025-04-01", "known_to": "INF", "priority": 0, "payload": {"kind": "param", "value": 1}, "meta": {"known_from_quality": "assumed=valid_from (合成)"}},
+ {"rule": "架空単価_乙", "basis": "基準日", "selector": {}, "valid_from": "2025-04-01", "valid_to": "2026-04-01", "known_from": "2026-01-20", "known_to": "INF", "priority": 0, "payload": {"kind": "param", "value": 2}},
+ {"rule": "架空手当_丙", "basis": "基準日", "selector": {"年齢": [60, 65]}, "valid_from": "2025-04-01", "valid_to": "INF", "known_from": "2025-04-01", "known_to": "INF", "priority": 10, "payload": {"kind": "param", "value": 3}}
+]}

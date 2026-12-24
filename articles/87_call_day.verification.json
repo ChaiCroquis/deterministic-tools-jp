@@ -1,0 +1,105 @@
+{
+ "article": "87_call_day.md",
+ "numbers": [
+  {
+   "value": "1681",
+   "what": "行の表の行数、known_to が INF の行の数、split の入力の行の表の行数",
+   "source": "私の記録 sharoushi-rules の行の表(rules_unified.json)と説明の文書の呼び出し 3 本(公開予定)を 2026-12-24 に call_day.py rows / split / verify へ 1 回通した出力"
+  },
+  {
+   "value": "45",
+   "what": "行の表の rule の種類の数",
+   "source": "私の記録 sharoushi-rules の行の表(rules_unified.json)と説明の文書の呼び出し 3 本(公開予定)を 2026-12-24 に call_day.py rows / split / verify へ 1 回通した出力"
+  },
+  {
+   "value": "12",
+   "what": "known_from が valid_from と別の字の行の数、および 指紋の先頭の桁数",
+   "source": "私の記録 sharoushi-rules の行の表(rules_unified.json)と説明の文書の呼び出し 3 本(公開予定)を 2026-12-24 に call_day.py rows / split / verify へ 1 回通した出力 + テスト実走 2026-12-24(python -m pytest tools/call_day -q -s、11 passed)"
+  },
+  {
+   "value": "13",
+   "what": "README の rules_cli.py の役割が書かれた行の行番号",
+   "source": "私の記録 sharoushi-rules の説明の文書 README.md(公開予定) 13 行目"
+  },
+  {
+   "value": "20",
+   "what": "README の見出し「使い方 (AI は推論せず、これを呼ぶ)」の行番号",
+   "source": "私の記録 sharoushi-rules の説明の文書 README.md(公開予定) 20 行目"
+  },
+  {
+   "value": "24",
+   "what": "README の resolve の呼び出し例の行番号",
+   "source": "私の記録 sharoushi-rules の説明の文書 README.md(公開予定) 24 行目"
+  },
+  {
+   "value": "25",
+   "what": "README の compute(被保険者控除額_健保介護)の呼び出し例の行番号",
+   "source": "私の記録 sharoushi-rules の説明の文書 README.md(公開予定) 25 行目"
+  },
+  {
+   "value": "26",
+   "what": "README の compute(雇用保険料_労働者)の呼び出し例の行番号",
+   "source": "私の記録 sharoushi-rules の説明の文書 README.md(公開予定) 26 行目"
+  },
+  {
+   "value": "32",
+   "what": "rules_cli.py の as_of の既定 date.today() が書かれた行の行番号、および formulas.json の健保料率_協会けんぽの rule 参照の行番号",
+   "source": "私の記録 sharoushi-rules の rules_cli.py(公開予定) 32 行目 + 私の記録 sharoushi-rules の計算式の定義 formulas.json(公開予定) 32 行目"
+  },
+  {
+   "value": "33",
+   "what": "STATUS の known_from / known_to の説明の行番号",
+   "source": "私の記録 sharoushi-rules の作業状況の記録 STATUS_2026-09-20.md(公開予定) 33 行目"
+  },
+  {
+   "value": "39",
+   "what": "STATUS の引き方 resolve(rule, case, as_of) の行番号",
+   "source": "私の記録 sharoushi-rules の作業状況の記録 STATUS_2026-09-20.md(公開予定) 39 行目"
+  },
+  {
+   "value": "53",
+   "what": "formulas.json の介護保険料率_協会けんぽの rule 参照の行番号",
+   "source": "私の記録 sharoushi-rules の計算式の定義 formulas.json(公開予定) 53 行目"
+  },
+  {
+   "value": "161",
+   "what": "formulas.json の雇用保険料率_労働者の rule 参照の行番号",
+   "source": "私の記録 sharoushi-rules の計算式の定義 formulas.json(公開予定) 161 行目"
+  },
+  {
+   "value": "300",
+   "what": "性質テストの例の数(max_examples=300、derandomize)",
+   "source": "tools/call_day/tests/test_call_day_property.py + テスト実走 2026-12-24(python -m pytest tools/call_day -q -s、11 passed)"
+  },
+  {
+   "value": "312000",
+   "what": "README 25 行目の呼び出しの報酬月額の字",
+   "source": "私の記録 sharoushi-rules の説明の文書 README.md(公開予定) 25 行目"
+  },
+  {
+   "value": "280000",
+   "what": "README 26 行目の呼び出しの賃金総額の字",
+   "source": "私の記録 sharoushi-rules の説明の文書 README.md(公開予定) 26 行目"
+  },
+  {
+   "value": "15",
+   "what": "合成の行の表の行数と呼び出しの表の行数、および検算の 15 = 15",
+   "source": "テスト実走 2026-12-24(python -m pytest tools/call_day -q -s、11 passed)"
+  },
+  {
+   "value": "21",
+   "what": "合成の呼び出し × 区間の表の行数",
+   "source": "テスト実走 2026-12-24(python -m pytest tools/call_day -q -s、11 passed)"
+  },
+  {
+   "value": "10",
+   "what": "合成で区分の付いた呼び出しの本数(rule × 区分の表の合計)、および 実データの呼び出し × 区間の表の行数",
+   "source": "テスト実走 2026-12-24(python -m pytest tools/call_day -q -s、11 passed) + 私の記録 sharoushi-rules の行の表(rules_unified.json)と説明の文書の呼び出し 3 本(公開予定)を 2026-12-24 に call_day.py rows / split / verify へ 1 回通した出力"
+  },
+  {
+   "value": "11",
+   "what": "テストの通過数(11 passed)",
+   "source": "テスト実走 2026-12-24(python -m pytest tools/call_day -q -s、11 passed)"
+  }
+ ]
+}
