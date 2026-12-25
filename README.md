@@ -105,6 +105,7 @@
 | 2026-12-16 | [年齢や勤めた年数の帯で行を引く表でも全部の組み合わせに行が在るとは限らないので、帯の切れ目で升目に割って行の無い升目と端の外を並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/12/blog-post_15.html) | [`tools/sel_cells`](tools/sel_cells) |
 | 2026-12-23 | [止める文が書いてあっても止めた記録が在るとは限らないので、止める文と実行の記録を文ごとに結んで並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/12/blog-post_22.html) | [`tools/stop_use`](tools/stop_use) |
 | 2026-12-24 | [数表を引く呼び出しが同じ字でも呼んだ日によって答えが同じとは限らないので、知識の日付の切れ目を呼び出しごとに並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/12/blog-post_23.html) | [`tools/call_day`](tools/call_day) |
+| 2026-12-25 | [終了コードの 3 は表の競合と書いてあっても 3 で返る理由が競合だけとは限らないので、例外の投げ場所を終了コードごとに並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/12/3-3.html) | [`tools/exit_route`](tools/exit_route) |
 <!-- article-links:end -->
 
 ## この repo に入っているもの
