@@ -1,0 +1,61 @@
+{
+ "article": "88_exit_route.md",
+ "numbers": [
+  {
+   "value": "11",
+   "what": "4 ファイルの raise の箇所数(出力 1 の行数・出力 2 の合計)",
+   "source": "私の記録 sharoushi-rules の 4 ファイル(rules_cli.py / rulematrix_v2.py / formulas.py / unify.py)を 2026-12-25 に exit_route.py route へ 2 回通した出力(2 回とも同じ sha256)"
+  },
+  {
+   "value": "12",
+   "what": "docstring で終了コードが書かれた行の行番号",
+   "source": "私の記録 sharoushi-rules の rules_cli.py(公開予定) 12 行目"
+  },
+  {
+   "value": "26",
+   "what": "等級表の帯に入らない LookupError を投げる行の行番号",
+   "source": "私の記録 sharoushi-rules の 4 ファイル(rules_cli.py / rulematrix_v2.py / formulas.py / unify.py)を 2026-12-25 に exit_route.py route へ 2 回通した出力(2 回とも同じ sha256)(formulas.py 26 行目)"
+  },
+  {
+   "value": "29",
+   "what": "終了コードが書かれた行の行番号",
+   "source": "私の記録 sharoushi-rules の説明の文書(公開予定) 29 行目"
+  },
+  {
+   "value": "35",
+   "what": "--as-of の日付の字を date.fromisoformat で読む行の行番号",
+   "source": "私の記録 sharoushi-rules の rules_cli.py(公開予定) 35 行目(目で読んだ)"
+  },
+  {
+   "value": "40",
+   "what": "出力 1 に載せる文言の先頭の字数",
+   "source": "私の記録 sharoushi-rules の 4 ファイル(rules_cli.py / rulematrix_v2.py / formulas.py / unify.py)を 2026-12-25 に exit_route.py route へ 2 回通した出力(2 回とも同じ sha256)(道具の仕様: 文言の先頭 40 字)"
+  },
+  {
+   "value": "58",
+   "what": "本体で parse_case を呼ぶ行の行番号(try は 61 行目)",
+   "source": "私の記録 sharoushi-rules の rules_cli.py(公開予定) 58 行目(目で読んだ)"
+  },
+  {
+   "value": "113",
+   "what": "基準日の欄の欠けで KeyError を投げる行の行番号",
+   "source": "私の記録 sharoushi-rules の 4 ファイル(rules_cli.py / rulematrix_v2.py / formulas.py / unify.py)を 2026-12-25 に exit_route.py route へ 2 回通した出力(2 回とも同じ sha256)(rulematrix_v2.py 113 行目)"
+  },
+  {
+   "value": "120",
+   "what": "「該当行なし」で LookupError を投げる行の行番号",
+   "source": "私の記録 sharoushi-rules の 4 ファイル(rules_cli.py / rulematrix_v2.py / formulas.py / unify.py)を 2026-12-25 に exit_route.py route へ 2 回通した出力(2 回とも同じ sha256)(rulematrix_v2.py 120 行目)"
+  },
+  {
+   "value": "124",
+   "what": "同順位の競合で ValueError を投げる行の行番号",
+   "source": "私の記録 sharoushi-rules の 4 ファイル(rules_cli.py / rulematrix_v2.py / formulas.py / unify.py)を 2026-12-25 に exit_route.py route へ 2 回通した出力(2 回とも同じ sha256)(rulematrix_v2.py 124 行目)"
+  },
+  {
+   "value": "300",
+   "what": "性質テストの通り数(max_examples=300)",
+   "source": "tools/exit_route/tests/test_exit_route_property.py の settings + テスト実走 2026-12-25(python -m pytest tools/exit_route -q -s、8 passed)"
+  }
+ ],
+ "note": "区分の数(3 に落ちる 3 か所中 1 か所が (A) など 1 桁の値)も同じ実走の出力。合成の値はテストの assert で固定。routes.csv sha256 6256a05cfedc2af5561745bcfb22dba888e376e7a02e7c355f39d79912dd7d35 / routes.json sha256 bb920d1aba83484eb87c339d378dd020ae8d7db4485bf131f93ecffc6888b9ac"
+}

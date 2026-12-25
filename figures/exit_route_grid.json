@@ -1,0 +1,29 @@
+{
+ "title": "終了コードの番号ごとに、文書の字と、そこへ落ちる投げ場所を並べた表",
+ "subtitle": "2026-12-25 時点の 4 ファイルを 1 回読んだ値。届くかどうかは辿っていない。例外の階層は人が Python の文書から写した登録表。番号なしの 2 か所は自己試験の関数の中の SystemExit",
+ "x_axis": {"label": "", "cols": ["文書の字", "文書の語が文言に出ない投げ場所", "文書の語が文言に出る投げ場所"]},
+ "y_axis": {"label": "", "rows": ["0", "1", "2", "3"]},
+ "cells": [
+  [
+   {"name": "成功", "items": ["README 29 行目", "docstring 12 行目も同じ字"], "tone": "default"},
+   {"name": "0 か所", "items": ["例外では 0 に落ちない"], "tone": "default"},
+   {"name": "0 か所", "items": ["—"], "tone": "default"}
+  ],
+  [
+   {"name": "README には字が無い", "items": ["docstring 12 行目は「その他」", "受け止めの外は Python が 1"], "tone": "default"},
+   {"name": "1 か所", "items": ["rules_cli L45 TypeError"], "tone": "accent"},
+   {"name": "0 か所", "items": ["—"], "tone": "default"}
+  ],
+  [
+   {"name": "該当なし・入力不足", "items": ["README 29 行目", "code の字 not_found_or_missing_input"], "tone": "default"},
+   {"name": "5 か所", "items": ["formulas L26 / L49 / L57 LookupError", "rulematrix_v2 L113 KeyError", "rulematrix_v2 L120 LookupError"], "tone": "accent"},
+   {"name": "0 か所", "items": ["「該当行なし」は字が「該当なし」と違う"], "tone": "default"}
+  ],
+  [
+   {"name": "表の不備 (競合)", "items": ["README 29 行目", "code の字 table_conflict"], "tone": "default"},
+   {"name": "2 か所", "items": ["formulas L70 ValueError(許可されないノード)", "formulas L72 ValueError(許可されない関数呼び出し)"], "tone": "accent"},
+   {"name": "1 か所", "items": ["rulematrix_v2 L124 ValueError(同順位の競合)"], "tone": "muted"}
+  ]
+ ],
+ "legend": [["文書の語が文言に出ない投げ場所", "accent"], ["文書の語が文言に出る投げ場所", "muted"]]
+}
