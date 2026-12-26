@@ -106,6 +106,7 @@
 | 2026-12-23 | [止める文が書いてあっても止めた記録が在るとは限らないので、止める文と実行の記録を文ごとに結んで並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/12/blog-post_22.html) | [`tools/stop_use`](tools/stop_use) |
 | 2026-12-24 | [数表を引く呼び出しが同じ字でも呼んだ日によって答えが同じとは限らないので、知識の日付の切れ目を呼び出しごとに並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/12/blog-post_23.html) | [`tools/call_day`](tools/call_day) |
 | 2026-12-25 | [終了コードの 3 は表の競合と書いてあっても 3 で返る理由が競合だけとは限らないので、例外の投げ場所を終了コードごとに並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/12/3-3.html) | [`tools/exit_route`](tools/exit_route) |
+| 2026-12-26 | [出力の指紋が前の回と違っても新しい中身とは限らないので、指紋ごとに初めて出た回と戻ってきた回を時系列に並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/12/blog-post_26.html) | [`tools/hash_return`](tools/hash_return) |
 <!-- article-links:end -->
 
 ## この repo に入っているもの
