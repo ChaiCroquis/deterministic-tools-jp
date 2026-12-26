@@ -1,0 +1,10 @@
+{"article": "89_hash_return.md",
+ "numbers": [
+  {"value": "10", "what": "回の番号 10(指紋 151d31f0 の初出の回)", "source": "CHANGELOG.jsonl 10 行目。テスト実走 2026-12-26(test_手元の記録_年表: ('151d31f0', 10, 11, 2, 0, [10, 11]))"},
+  {"value": "11", "what": "実行の記録の回の数 / 回の番号 11(151d31f0 の最後の回)", "source": "CHANGELOG.jsonl 11 行。テスト実走 2026-12-26(回の数 == 11)"},
+  {"value": "12", "what": "合成の記録の回の数(架空のバックアップ)", "source": "fixtures/make_fixtures.py の 12 行。テスト実走 2026-12-26(test_合成: 回の数 == 12)"},
+  {"value": "16", "what": "「64 桁の小文字 16 進」の 16(基数)", "source": "道具の印の定義(hash_return.py MARKS)。sha256 の 16 進表記"},
+  {"value": "64", "what": "sha256 の 16 進表記の桁数(印の定義)", "source": "道具の印の定義(hash_return.py HEX64 = [0-9a-f]{64})"},
+  {"value": "151", "what": "指紋の先頭 8 字 151d31f0 の一部(数ではない)", "source": "CHANGELOG.jsonl 10・11 行目 sha256 の先頭"},
+  {"value": "300", "what": "性質テストの例の数", "source": "tests/test_hash_return_property.py max_examples=300"}
+ ]}

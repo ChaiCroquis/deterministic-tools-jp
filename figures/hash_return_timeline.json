@@ -1,0 +1,39 @@
+{
+ "title": "指紋ごとの出現の年表と、直前比較だけで読んだときの数え",
+ "subtitle": "私の実行の記録 11 回を 1 回読んだ値。指紋は先頭 8 字。戻りの原因は推していない",
+ "x_axis": {"label": "", "cols": ["出た回と区分", "年表の数", "直前比較だけで読むと"]},
+ "y_axis": {"label": "", "rows": ["4c9940e7", "eeb87884", "a5d40eaa", "ba9150b8", "151d31f0", "指紋なし"]},
+ "cells": [
+  [
+   {"name": "回 1・2・6・7", "items": ["回 1 初出 / 回 2・7 直前と同じ", "回 6 戻り(回 2 の字へ)"], "tone": "accent"},
+   {"name": "初出 1 / 最後 7", "items": ["出現 4 回", "戻り 1 回"], "tone": "accent"},
+   {"name": "回 6 も「変わった」", "items": ["新しい中身と数えられる"], "tone": "muted"}
+  ],
+  [
+   {"name": "回 5", "items": ["初出", "直前の回 4 は指紋なし"], "tone": "default"},
+   {"name": "初出 5 / 最後 5", "items": ["出現 1 回", "戻り 0 回"], "tone": "default"},
+   {"name": "回 5 は「変わった」", "items": ["比べる相手は回 2"], "tone": "default"}
+  ],
+  [
+   {"name": "回 8", "items": ["初出"], "tone": "default"},
+   {"name": "初出 8 / 最後 8", "items": ["出現 1 回", "戻り 0 回"], "tone": "default"},
+   {"name": "回 8 は「変わった」", "items": ["—"], "tone": "default"}
+  ],
+  [
+   {"name": "回 9", "items": ["初出"], "tone": "default"},
+   {"name": "初出 9 / 最後 9", "items": ["出現 1 回", "戻り 0 回"], "tone": "default"},
+   {"name": "回 9 は「変わった」", "items": ["—"], "tone": "default"}
+  ],
+  [
+   {"name": "回 10・11", "items": ["回 10 初出 / 回 11 直前と同じ"], "tone": "default"},
+   {"name": "初出 10 / 最後 11", "items": ["出現 2 回", "戻り 0 回"], "tone": "default"},
+   {"name": "回 10 は「変わった」", "items": ["—"], "tone": "default"}
+  ],
+  [
+   {"name": "回 3・4", "items": ["状態は failed", "回 3 は時刻の字が回 2 と同じ"], "tone": "default"},
+   {"name": "比べる相手にしない", "items": ["同じとも違うとも数えない"], "tone": "default"},
+   {"name": "数えない", "items": ["変わった回は合計 5", "うち戻りが 1"], "tone": "muted"}
+  ]
+ ],
+ "legend": [["戻りの在る指紋", "accent"], ["直前比較だけだと新しい中身に見える所", "muted"]]
+}
