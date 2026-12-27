@@ -1,0 +1,184 @@
+{
+ "写した元": "合成(make_fixtures.py)",
+ "rows": [
+  {
+   "rule": "配送料",
+   "valid_from": "2029-04-01",
+   "valid_to": "2030-04-01",
+   "selector": {
+    "地域": "本州"
+   },
+   "出典": "合成(make_fixtures.py)"
+  },
+  {
+   "rule": "配送料",
+   "valid_from": "2029-04-01",
+   "valid_to": "INF",
+   "selector": {
+    "地域": "離島"
+   },
+   "出典": "合成(make_fixtures.py)"
+  },
+  {
+   "rule": "配送料",
+   "valid_from": "2030-04-01",
+   "valid_to": "INF",
+   "selector": {
+    "地域": "本州東"
+   },
+   "出典": "合成(make_fixtures.py)"
+  },
+  {
+   "rule": "配送料",
+   "valid_from": "2030-04-01",
+   "valid_to": "INF",
+   "selector": {
+    "地域": "本州西"
+   },
+   "出典": "合成(make_fixtures.py)"
+  },
+  {
+   "rule": "会員割引",
+   "valid_from": "2029-04-01",
+   "valid_to": "2030-04-01",
+   "selector": {
+    "会員": "金"
+   },
+   "出典": "合成(make_fixtures.py)"
+  },
+  {
+   "rule": "会員割引",
+   "valid_from": "2029-04-01",
+   "valid_to": "2030-04-01",
+   "selector": {
+    "会員": "銀"
+   },
+   "出典": "合成(make_fixtures.py)"
+  },
+  {
+   "rule": "会員割引",
+   "valid_from": "2030-04-01",
+   "valid_to": "2031-04-01",
+   "selector": {
+    "会員": "金"
+   },
+   "出典": "合成(make_fixtures.py)"
+  },
+  {
+   "rule": "会員割引",
+   "valid_from": "2030-04-01",
+   "valid_to": "2031-04-01",
+   "selector": {
+    "会員": "銀"
+   },
+   "出典": "合成(make_fixtures.py)"
+  },
+  {
+   "rule": "手当の等級",
+   "valid_from": "2029-10-01",
+   "valid_to": "2030-10-01",
+   "selector": {
+    "等級": "1"
+   },
+   "出典": "合成(make_fixtures.py)"
+  },
+  {
+   "rule": "手当の等級",
+   "valid_from": "2029-10-01",
+   "valid_to": "2030-10-01",
+   "selector": {
+    "等級": "2"
+   },
+   "出典": "合成(make_fixtures.py)"
+  },
+  {
+   "rule": "手当の等級",
+   "valid_from": "2030-10-01",
+   "valid_to": "INF",
+   "selector": {
+    "職群": "A",
+    "等級": "1"
+   },
+   "出典": "合成(make_fixtures.py)"
+  },
+  {
+   "rule": "手当の等級",
+   "valid_from": "2030-10-01",
+   "valid_to": "INF",
+   "selector": {
+    "職群": "B",
+    "等級": "1"
+   },
+   "出典": "合成(make_fixtures.py)"
+  },
+  {
+   "rule": "送料無料の下限",
+   "valid_from": "2029-04-01",
+   "valid_to": "2030-04-01",
+   "selector": {},
+   "出典": "合成(make_fixtures.py)"
+  },
+  {
+   "rule": "送料無料の下限",
+   "valid_from": "2030-04-01",
+   "valid_to": "2031-04-01",
+   "selector": {},
+   "出典": "合成(make_fixtures.py)"
+  },
+  {
+   "rule": "送料無料の下限",
+   "valid_from": "2031-04-01",
+   "valid_to": "INF",
+   "selector": {},
+   "出典": "合成(make_fixtures.py)"
+  },
+  {
+   "rule": "梱包料",
+   "valid_from": "2029-07-01",
+   "valid_to": "2030-07-01",
+   "selector": {
+    "重さ": [
+     0,
+     5
+    ]
+   },
+   "出典": "合成(make_fixtures.py)"
+  },
+  {
+   "rule": "梱包料",
+   "valid_from": "2029-07-01",
+   "valid_to": "INF",
+   "selector": {
+    "重さ": [
+     5,
+     30
+    ]
+   },
+   "出典": "合成(make_fixtures.py)"
+  },
+  {
+   "rule": "梱包料",
+   "valid_from": "2030-07-01",
+   "valid_to": "INF",
+   "selector": {
+    "重さ": [
+     0,
+     3
+    ]
+   },
+   "出典": "合成(make_fixtures.py)"
+  },
+  {
+   "rule": "梱包料",
+   "valid_from": "2030-07-01",
+   "valid_to": "INF",
+   "selector": {
+    "重さ": [
+     3,
+     5
+    ]
+   },
+   "出典": "合成(make_fixtures.py)"
+  }
+ ]
+}

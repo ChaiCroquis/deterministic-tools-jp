@@ -1,0 +1,102 @@
+{
+ "写した元": "合成(make_fixtures.py)",
+ "rows": [
+  {
+   "rule": "配送料",
+   "valid_from": "2029-04-01",
+   "valid_to": "2030-04-01",
+   "selector": {
+    "地域": "本州"
+   },
+   "出典": "合成(make_fixtures.py)"
+  },
+  {
+   "rule": "配送料",
+   "valid_from": "2029-04-01",
+   "valid_to": "INF",
+   "selector": {
+    "地域": "離島"
+   },
+   "出典": "合成(make_fixtures.py)"
+  },
+  {
+   "rule": "配送料",
+   "valid_from": "2030-04-01",
+   "valid_to": "INF",
+   "selector": {
+    "地域": "本州東"
+   },
+   "出典": "合成(make_fixtures.py)"
+  },
+  {
+   "rule": "配送料",
+   "valid_from": "2030-04-01",
+   "valid_to": "INF",
+   "selector": {
+    "地域": "本州西"
+   },
+   "出典": "合成(make_fixtures.py)"
+  },
+  {
+   "rule": "配送料",
+   "valid_from": "2029-04-01",
+   "selector": {}
+  },
+  {
+   "rule": "",
+   "valid_from": "2029-04-01",
+   "valid_to": "INF",
+   "selector": {
+    "地域": "本州"
+   },
+   "出典": "合成(make_fixtures.py)"
+  },
+  {
+   "rule": "配送料",
+   "valid_from": "2029/04/01",
+   "valid_to": "INF",
+   "selector": {
+    "地域": "本州"
+   },
+   "出典": "合成(make_fixtures.py)"
+  },
+  {
+   "rule": "配送料",
+   "valid_from": "2030-04-01",
+   "valid_to": "inf",
+   "selector": {
+    "地域": "本州"
+   },
+   "出典": "合成(make_fixtures.py)"
+  },
+  {
+   "rule": "配送料",
+   "valid_from": "2030-04-01",
+   "valid_to": "2030-04-01",
+   "selector": {
+    "地域": "沖縄"
+   },
+   "出典": "合成(make_fixtures.py)"
+  },
+  {
+   "rule": "配送料",
+   "valid_from": "2031-04-01",
+   "valid_to": "2030-04-01",
+   "selector": {
+    "地域": "沖縄"
+   },
+   "出典": "合成(make_fixtures.py)"
+  },
+  {
+   "rule": "配送料",
+   "valid_from": "2029-04-01",
+   "valid_to": "INF",
+   "selector": [
+    "地域",
+    "本州"
+   ],
+   "出典": "合成(make_fixtures.py)"
+  },
+  "行でない字"
+ ]
+}
