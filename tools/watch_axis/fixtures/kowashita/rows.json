@@ -1,0 +1,73 @@
+{
+ "写した元": "合成(make_fixtures.py)",
+ "rows": [
+  {
+   "rule": "仕入れ値",
+   "meta": {
+    "watch_url": "https://example.com/price/list.xlsx"
+   },
+   "source_url": "https://example.com/price/list_2029.xlsx",
+   "出典": "合成(make_fixtures.py)"
+  },
+  {
+   "rule": "仕入れ値",
+   "meta": {
+    "watch_url": "https://example.com/price/list.xlsx"
+   },
+   "source_url": "https://example.com/price/list_2029.xlsx",
+   "出典": "合成(make_fixtures.py)"
+  },
+  {
+   "rule": "仕入れ値",
+   "meta": {
+    "watch_url": "https://example.com/price/list.xlsx"
+   },
+   "source_url": "https://example.com/price/list.xlsx",
+   "出典": "合成(make_fixtures.py)"
+  },
+  "行でない字",
+  {
+   "meta": {
+    "watch_url": "https://example.com/price/list.xlsx"
+   },
+   "source_url": "https://example.com/price/list.xlsx"
+  },
+  {
+   "rule": "",
+   "meta": {
+    "watch_url": "https://example.com/price/list.xlsx"
+   },
+   "source_url": "https://example.com/price/list.xlsx",
+   "出典": "合成(make_fixtures.py)"
+  },
+  {
+   "rule": 7,
+   "meta": {},
+   "source_url": null
+  },
+  {
+   "rule": "仕入れ値",
+   "meta": [
+    "watch_url",
+    "https://example.com/price/list.xlsx"
+   ],
+   "source_url": "https://example.com/price/list.xlsx"
+  },
+  {
+   "rule": "仕入れ値",
+   "meta": {
+    "watch_url": 1
+   },
+   "source_url": "https://example.com/price/list.xlsx"
+  },
+  {
+   "rule": "仕入れ値",
+   "meta": {
+    "watch_url": "https://example.com/price/list.xlsx"
+   },
+   "source_url": [
+    "https://example.com/price/list.xlsx"
+   ]
+  }
+ ]
+}

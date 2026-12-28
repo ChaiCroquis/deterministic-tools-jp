@@ -1,0 +1,145 @@
+{
+ "article": "91_watch_axis.md",
+ "numbers": [
+  {
+   "value": "10",
+   "what": "見張る先なしの rule の数 / 協会けんぽの xlsx の束に乗る rule の数 / 崩した表の行の数",
+   "source": "テスト実走 2026-12-28(tools/watch_axis/tests/test_watch_axis.py)(rule の区分 無し 10、URL ごと (KK,10,...)、崩した表 行 10)"
+  },
+  {
+   "value": "15",
+   "what": "合成の表の行の数",
+   "source": "テスト実走 2026-12-28(tools/watch_axis/tests/test_watch_axis.py)(test_合成_束と区分と印: 行 15)"
+  },
+  {
+   "value": "17",
+   "what": "README の 17 行目",
+   "source": "C:/work/sharoushi-rules/README.md 17 行目"
+  },
+  {
+   "value": "20",
+   "what": "年金の再評価率の行の数 / 雇用保険の束で原本と同じ行の無い rule の数",
+   "source": "テスト実走 2026-12-28(tools/watch_axis/tests/test_watch_axis.py)(見張る先の無い rule に ('再評価率', 20)、同じ == 0 の rule 20)"
+  },
+  {
+   "value": "21",
+   "what": "老齢厚生年金の定額部分の乗率の行の数",
+   "source": "テスト実走 2026-12-28(tools/watch_axis/tests/test_watch_axis.py)(見張る先の無い rule に ('老齢厚生年金_定額部分_乗率', 21))"
+  },
+  {
+   "value": "22",
+   "what": "雇用保険の頁の束に乗る rule の数",
+   "source": "テスト実走 2026-12-28(tools/watch_axis/tests/test_watch_axis.py)(URL ごと (KY,22,139,6,133,0,9))"
+  },
+  {
+   "value": "35",
+   "what": "見張る先が 1 つの rule の数",
+   "source": "テスト実走 2026-12-28(tools/watch_axis/tests/test_watch_axis.py)(rule の区分 1 つ 35)"
+  },
+  {
+   "value": "36",
+   "what": "見張る先なしの束で原本の URL が空の行の数",
+   "source": "テスト実走 2026-12-28(tools/watch_axis/tests/test_watch_axis.py)(原本の URL ごと (空) 36)"
+  },
+  {
+   "value": "37",
+   "what": "作業の状況の文書の 37 行目",
+   "source": "C:/work/sharoushi-rules/STATUS_2026-09-20.md 37 行目"
+  },
+  {
+   "value": "39",
+   "what": "ハローワークの頁から写した行の数(所定給付日数)",
+   "source": "テスト実走 2026-12-28(tools/watch_axis/tests/test_watch_axis.py)(test_写した表_雇用保険の束: insurance_benefitdays.html 39、所定給付日数 (39,0,39))"
+  },
+  {
+   "value": "45",
+   "what": "rule の数",
+   "source": "テスト実走 2026-12-28(tools/watch_axis/tests/test_watch_axis.py)(rule == 45)"
+  },
+  {
+   "value": "47",
+   "what": "子ども・子育て支援金率の行の数",
+   "source": "テスト実走 2026-12-28(tools/watch_axis/tests/test_watch_axis.py)(子ども子育て支援金率 (47,47,0))"
+  },
+  {
+   "value": "55",
+   "what": "労災保険率の行の数",
+   "source": "テスト実走 2026-12-28(tools/watch_axis/tests/test_watch_axis.py)(見張る先の無い rule に ('労災保険率', 55))"
+  },
+  {
+   "value": "94",
+   "what": "雇用保険の束で PDF 7 通りから写した行の数",
+   "source": "テスト実走 2026-12-28(tools/watch_axis/tests/test_watch_axis.py)(PDF の行の合計 94)"
+  },
+  {
+   "value": "99",
+   "what": "令和 7 年度の xlsx から写した行の数",
+   "source": "テスト実走 2026-12-28(tools/watch_axis/tests/test_watch_axis.py)(原本の URL ごと r7ippan3.xlsx 99)"
+  },
+  {
+   "value": "100",
+   "what": "令和 6 年度の xlsx から写した行の数",
+   "source": "テスト実走 2026-12-28(tools/watch_axis/tests/test_watch_axis.py)(原本の URL ごと r6ippan3.xlsx 100)"
+  },
+  {
+   "value": "112",
+   "what": "見張る先なしの行の数(watch_url が null)",
+   "source": "テスト実走 2026-12-28(tools/watch_axis/tests/test_watch_axis.py)(見張る先なしの内訳 null 112、数え直しても 112)"
+  },
+  {
+   "value": "133",
+   "what": "雇用保険の束で原本と違う行の数",
+   "source": "テスト実走 2026-12-28(tools/watch_axis/tests/test_watch_axis.py)(URL ごと (KY,22,139,6,133,0,9))"
+  },
+  {
+   "value": "141",
+   "what": "健康保険の料率・介護保険料率の行の数",
+   "source": "テスト実走 2026-12-28(tools/watch_axis/tests/test_watch_axis.py)(健保料率_協会けんぽ (141,47,94)、介護保険料率_協会けんぽ (141,47,94))"
+  },
+  {
+   "value": "147",
+   "what": "協会けんぽの束で原本と同じ行の数",
+   "source": "テスト実走 2026-12-28(tools/watch_axis/tests/test_watch_axis.py)(URL ごと (KK,10,346,147,199,0,3))"
+  },
+  {
+   "value": "199",
+   "what": "協会けんぽの束で原本と違う行の数",
+   "source": "テスト実走 2026-12-28(tools/watch_axis/tests/test_watch_axis.py)(URL ごと (KK,10,346,147,199,0,3))"
+  },
+  {
+   "value": "300",
+   "what": "性質テストの例の数",
+   "source": "tools/watch_axis/tests/test_watch_axis_property.py max_examples=300"
+  },
+  {
+   "value": "332",
+   "what": "原本の URL と見張る先が違う行の数",
+   "source": "テスト実走 2026-12-28(tools/watch_axis/tests/test_watch_axis.py)(印 [10,0,0,332,0]、数え直しても 332)"
+  },
+  {
+   "value": "1079",
+   "what": "最低賃金の一覧の束の行の数",
+   "source": "テスト実走 2026-12-28(tools/watch_axis/tests/test_watch_axis.py)(URL ごと (MW,1,1079,1079,0,0,1))"
+  },
+  {
+   "value": "1237",
+   "what": "原本の URL と見張る先が同じ行の数",
+   "source": "テスト実走 2026-12-28(tools/watch_axis/tests/test_watch_axis.py)(同じの合計 1237、数え直しても 1237)"
+  },
+  {
+   "value": "1569",
+   "what": "見張る先の URL 4 通りの下の行の数",
+   "source": "テスト実走 2026-12-28(tools/watch_axis/tests/test_watch_axis.py)(URL 4 つの行の合計 1569)"
+  },
+  {
+   "value": "1681",
+   "what": "数表の行の数",
+   "source": "rules_unified.json(generated 2026-09-19)rows 1,681 行。テスト実走 2026-12-28(tools/watch_axis/tests/test_watch_axis.py)(行 == 1681)"
+  },
+  {
+   "value": "0000108634",
+   "what": "雇用保険の頁の URL 0000108634.html の一部",
+   "source": "rules_unified.json(generated 2026-09-19)の meta.watch_url の字。テスト実走 2026-12-28(tools/watch_axis/tests/test_watch_axis.py)(KY の URL)"
+  }
+ ]
+}

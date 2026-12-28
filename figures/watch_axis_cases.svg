@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1548" height="968" viewBox="0 0 1548 968" font-family="'BIZ UDPGothic', 'Yu Gothic UI', 'Meiryo UI', sans-serif">
+<defs><filter id="shadow" x="-5%" y="-5%" width="110%" height="120%"><feGaussianBlur in="SourceAlpha" stdDeviation="3" result="blur"/><feOffset in="blur" dx="0" dy="2" result="off"/><feFlood flood-color="#1b1f2a" flood-opacity="0.10" result="col"/><feComposite in="col" in2="off" operator="in" result="sh"/><feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.5 L7,4 L0,7.5" fill="none" stroke="#5b6272" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect width="1548" height="968" fill="#f5f6fa"/>
+<text x="36" y="48" font-size="24" font-weight="bold" fill="#1b1f2a">rule の軸で読んだ見え方と、見張る先の URL の軸で並べ直した見え方</text>
+<text x="36" y="74" font-size="14" fill="#5b6272">私の記録の数表(2026-09-19 生成、1,681 行・45 rule)。太字は rule の数 · 行の数 · 原本の URL と違う行の数。違う理由は道具も図も言わない</text>
+<text x="405.0" y="118" font-size="16" font-weight="bold" text-anchor="middle" fill="#1b1f2a">rule の軸で読むと</text>
+<text x="851.0" y="118" font-size="16" font-weight="bold" text-anchor="middle" fill="#1b1f2a">URL の軸で束ねると</text>
+<text x="1297.0" y="118" font-size="16" font-weight="bold" text-anchor="middle" fill="#1b1f2a">原本の URL と比べると</text>
+<text x="172" y="207.0" font-size="15" font-weight="bold" text-anchor="end" fill="#1b1f2a">協会けんぽの xlsx</text>
+<rect x="190" y="132" width="430" height="140" rx="14" fill="#ffffff" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="212" y="168" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">rule ごとに 1 つ</text>
+<circle cx="216" cy="195" r="2.5" fill="#3b5bdb"/>
+<text x="228" y="200" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">健保料率・介護保険料率など</text>
+<circle cx="216" cy="219" r="2.5" fill="#3b5bdb"/>
+<text x="228" y="224" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">どれも見張る先は 1 つに見える</text>
+<rect x="636" y="132" width="430" height="140" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="658" y="168" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">10 · 346 · 199</text>
+<circle cx="662" cy="195" r="2.5" fill="#3b5bdb"/>
+<text x="674" y="200" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">1 つの xlsx に 10 rule が乗る</text>
+<circle cx="662" cy="219" r="2.5" fill="#3b5bdb"/>
+<text x="674" y="224" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">替わると一緒に動く束</text>
+<rect x="1082" y="132" width="430" height="140" rx="14" fill="#fff1e8" stroke="#f5c9ae" stroke-width="1" filter="url(#shadow)"/>
+<text x="1104" y="168" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">同じ 147 · 違う 199</text>
+<circle cx="1108" cy="195" r="2.5" fill="#c2410c"/>
+<text x="1120" y="200" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">r6 の xlsx から 100 行</text>
+<circle cx="1108" cy="219" r="2.5" fill="#c2410c"/>
+<text x="1120" y="224" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">r7 の xlsx から 99 行</text>
+<text x="172" y="363.0" font-size="15" font-weight="bold" text-anchor="end" fill="#1b1f2a">雇用保険の頁</text>
+<rect x="190" y="288" width="430" height="140" rx="14" fill="#ffffff" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="212" y="324" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">rule ごとに 1 つ</text>
+<circle cx="216" cy="351" r="2.5" fill="#3b5bdb"/>
+<text x="228" y="356" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">給付の上限・下限・日数など</text>
+<circle cx="216" cy="375" r="2.5" fill="#3b5bdb"/>
+<text x="228" y="380" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">どれも見張る先は 1 つに見える</text>
+<rect x="636" y="288" width="430" height="140" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="658" y="324" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">22 · 139 · 133</text>
+<circle cx="662" cy="351" r="2.5" fill="#3b5bdb"/>
+<text x="674" y="356" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">1 つの頁に 22 rule が乗る</text>
+<circle cx="662" cy="375" r="2.5" fill="#3b5bdb"/>
+<text x="674" y="380" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">いちばん大きい rule の束</text>
+<rect x="1082" y="288" width="430" height="140" rx="14" fill="#fff1e8" stroke="#f5c9ae" stroke-width="1" filter="url(#shadow)"/>
+<text x="1104" y="324" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">同じ 6 · 違う 133</text>
+<circle cx="1108" cy="351" r="2.5" fill="#c2410c"/>
+<text x="1120" y="356" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">PDF 7 通りから 94 行</text>
+<circle cx="1108" cy="375" r="2.5" fill="#c2410c"/>
+<text x="1120" y="380" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">別の host の頁から 39 行</text>
+<text x="172" y="519.0" font-size="15" font-weight="bold" text-anchor="end" fill="#1b1f2a">最低賃金の一覧</text>
+<rect x="190" y="444" width="430" height="140" rx="14" fill="#ffffff" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="212" y="480" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">rule は 1 つ</text>
+<circle cx="216" cy="507" r="2.5" fill="#3b5bdb"/>
+<text x="228" y="512" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">地域別最低賃金</text>
+<circle cx="216" cy="531" r="2.5" fill="#3b5bdb"/>
+<text x="228" y="536" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">行は 1,079</text>
+<rect x="636" y="444" width="430" height="140" rx="14" fill="#ffffff" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="658" y="480" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">1 · 1079 · 0</text>
+<circle cx="662" cy="507" r="2.5" fill="#3b5bdb"/>
+<text x="674" y="512" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">1 つの一覧に 1 rule</text>
+<circle cx="662" cy="531" r="2.5" fill="#3b5bdb"/>
+<text x="674" y="536" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">行がいちばん多い束</text>
+<rect x="1082" y="444" width="430" height="140" rx="14" fill="#ffffff" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1104" y="480" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">同じ 1079</text>
+<circle cx="1108" cy="507" r="2.5" fill="#3b5bdb"/>
+<text x="1120" y="512" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">原本と見張る先が同じ字</text>
+<circle cx="1108" cy="531" r="2.5" fill="#3b5bdb"/>
+<text x="1120" y="536" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">違う行は無い</text>
+<text x="172" y="675.0" font-size="15" font-weight="bold" text-anchor="end" fill="#1b1f2a">消費税の頁</text>
+<rect x="190" y="600" width="430" height="140" rx="14" fill="#ffffff" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="212" y="636" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">rule ごとに 1 つ</text>
+<circle cx="216" cy="663" r="2.5" fill="#3b5bdb"/>
+<text x="228" y="668" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">消費税率の標準と軽減</text>
+<circle cx="216" cy="687" r="2.5" fill="#3b5bdb"/>
+<text x="228" y="692" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">どちらも見張る先は 1 つ</text>
+<rect x="636" y="600" width="430" height="140" rx="14" fill="#ffffff" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="658" y="636" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">2 · 5 · 0</text>
+<circle cx="662" cy="663" r="2.5" fill="#3b5bdb"/>
+<text x="674" y="668" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">1 つの頁に 2 rule</text>
+<circle cx="662" cy="687" r="2.5" fill="#3b5bdb"/>
+<text x="674" y="692" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">行は 5</text>
+<rect x="1082" y="600" width="430" height="140" rx="14" fill="#ffffff" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1104" y="636" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">同じ 5</text>
+<circle cx="1108" cy="663" r="2.5" fill="#3b5bdb"/>
+<text x="1120" y="668" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">原本と見張る先が同じ字</text>
+<circle cx="1108" cy="687" r="2.5" fill="#3b5bdb"/>
+<text x="1120" y="692" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">違う行は無い</text>
+<text x="172" y="831.0" font-size="15" font-weight="bold" text-anchor="end" fill="#1b1f2a">見張る先なし</text>
+<rect x="190" y="756" width="430" height="140" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="212" y="792" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">区分は 無し</text>
+<circle cx="216" cy="819" r="2.5" fill="#5b6272"/>
+<text x="228" y="824" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">労災保険率・再評価率など</text>
+<circle cx="216" cy="843" r="2.5" fill="#5b6272"/>
+<text x="228" y="848" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">rule ごとに見ると散らばる</text>
+<rect x="636" y="756" width="430" height="140" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="658" y="792" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">10 · 112 · -</text>
+<circle cx="662" cy="819" r="2.5" fill="#5b6272"/>
+<text x="674" y="824" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">watch_url が null の 112 行</text>
+<circle cx="662" cy="843" r="2.5" fill="#5b6272"/>
+<text x="674" y="848" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">10 rule が 1 つの束に集まる</text>
+<rect x="1082" y="756" width="430" height="140" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1104" y="792" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">比べる先が無い</text>
+<circle cx="1108" cy="819" r="2.5" fill="#5b6272"/>
+<text x="1120" y="824" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">原本の URL が空の行は 36</text>
+<circle cx="1108" cy="843" r="2.5" fill="#5b6272"/>
+<text x="1120" y="848" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">見張る先の側では数えない</text>
+<rect x="190" y="922" width="18" height="14" rx="4" fill="#e7ecfb" stroke="#c4d0f6"/>
+<text x="216" y="934" font-size="13" font-weight="normal" text-anchor="start" fill="#5b6272">1 つの URL に rule が束で乗る</text>
+<rect x="538" y="922" width="18" height="14" rx="4" fill="#fff1e8" stroke="#f5c9ae"/>
+<text x="564" y="934" font-size="13" font-weight="normal" text-anchor="start" fill="#5b6272">原本の URL と見張る先が違う行がある</text>
+<rect x="872" y="922" width="18" height="14" rx="4" fill="#eef0f5" stroke="#d9dce6"/>
+<text x="898" y="934" font-size="13" font-weight="normal" text-anchor="start" fill="#5b6272">見張る先なし</text>
+</svg>

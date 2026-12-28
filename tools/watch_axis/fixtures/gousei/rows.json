@@ -1,0 +1,123 @@
+{
+ "写した元": "合成(make_fixtures.py)",
+ "rows": [
+  {
+   "rule": "仕入れ値",
+   "meta": {
+    "watch_url": "https://example.com/price/list.xlsx"
+   },
+   "source_url": "https://example.com/price/list_2029.xlsx",
+   "出典": "合成(make_fixtures.py)"
+  },
+  {
+   "rule": "仕入れ値",
+   "meta": {
+    "watch_url": "https://example.com/price/list.xlsx"
+   },
+   "source_url": "https://example.com/price/list_2029.xlsx",
+   "出典": "合成(make_fixtures.py)"
+  },
+  {
+   "rule": "仕入れ値",
+   "meta": {
+    "watch_url": "https://example.com/price/list.xlsx"
+   },
+   "source_url": "https://example.com/price/list.xlsx",
+   "出典": "合成(make_fixtures.py)"
+  },
+  {
+   "rule": "送料",
+   "meta": {
+    "watch_url": "https://example.com/price/list.xlsx"
+   },
+   "source_url": "https://example.com/price/list.xlsx",
+   "出典": "合成(make_fixtures.py)"
+  },
+  {
+   "rule": "送料",
+   "meta": {
+    "watch_url": "https://example.com/price/list.xlsx"
+   },
+   "source_url": null,
+   "出典": "合成(make_fixtures.py)"
+  },
+  {
+   "rule": "割引率",
+   "meta": {
+    "watch_url": "https://example.com/price/list.xlsx"
+   },
+   "source_url": "https://example.com/price/list.xlsx",
+   "出典": "合成(make_fixtures.py)"
+  },
+  {
+   "rule": "割引率",
+   "meta": {
+    "watch_url": "https://example.org/notice.html"
+   },
+   "source_url": "https://example.org/notice.html",
+   "出典": "合成(make_fixtures.py)"
+  },
+  {
+   "rule": "手数料",
+   "meta": {
+    "watch_url": "https://example.com/price/"
+   },
+   "source_url": "https://example.com/price/",
+   "出典": "合成(make_fixtures.py)"
+  },
+  {
+   "rule": "手数料",
+   "meta": {
+    "watch_url": "https://example.com/price"
+   },
+   "source_url": "https://example.com/price/",
+   "出典": "合成(make_fixtures.py)"
+  },
+  {
+   "rule": "梱包料",
+   "meta": {},
+   "source_url": null,
+   "出典": "合成(make_fixtures.py)"
+  },
+  {
+   "rule": "梱包料",
+   "meta": {
+    "watch_url": null
+   },
+   "source_url": "https://example.org/notice.html",
+   "出典": "合成(make_fixtures.py)"
+  },
+  {
+   "rule": "梱包料",
+   "meta": {
+    "watch_url": ""
+   },
+   "source_url": null,
+   "出典": "合成(make_fixtures.py)"
+  },
+  {
+   "rule": "税率",
+   "meta": {
+    "watch_url": "https://example.org/notice.html"
+   },
+   "source_url": "https://example.org/notice.html",
+   "出典": "合成(make_fixtures.py)"
+  },
+  {
+   "rule": "税率",
+   "meta": {
+    "watch_url": null
+   },
+   "source_url": "https://example.org/notice.html",
+   "出典": "合成(make_fixtures.py)"
+  },
+  {
+   "rule": "会員価格",
+   "meta": {
+    "watch_url": "https://EXAMPLE.com/price/list.xlsx"
+   },
+   "source_url": "https://example.com/price/list.xlsx",
+   "出典": "合成(make_fixtures.py)"
+  }
+ ]
+}
