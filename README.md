@@ -108,6 +108,7 @@
 | 2026-12-25 | [終了コードの 3 は表の競合と書いてあっても 3 で返る理由が競合だけとは限らないので、例外の投げ場所を終了コードごとに並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/12/3-3.html) | [`tools/exit_route`](tools/exit_route) |
 | 2026-12-26 | [出力の指紋が前の回と違っても新しい中身とは限らないので、指紋ごとに初めて出た回と戻ってきた回を時系列に並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/12/blog-post_26.html) | [`tools/hash_return`](tools/hash_return) |
 | 2026-12-27 | [数表の区分の分け方が全部の期間で同じとは限らないので、切り替わりの日ごとにその日に効いている区分を並べて現れた区分と消えた区分を出す](https://chronicles-of-solo-parenting.blogspot.com/2026/12/blog-post_826.html) | [`tools/sel_epochs`](tools/sel_epochs) |
+| 2026-12-28 | [数表の行に見張る先の URL が書いてあっても rule ごとに別の場所を見張っているとは限らないので、行を見張る先の軸で並べ直す](https://chronicles-of-solo-parenting.blogspot.com/2026/12/url-rule.html) | [`tools/watch_axis`](tools/watch_axis) |
 <!-- article-links:end -->
 
 ## この repo に入っているもの
