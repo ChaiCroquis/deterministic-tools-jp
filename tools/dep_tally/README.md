@@ -1,5 +1,9 @@
 # dep_tally — 式の一覧から辿った rule と、compute の出力の depends を呼び出しごとに横に並べる
 
+<!-- article-links:begin (publish/readme_links.py が台帳から生成。手で直さない) -->
+解説記事: [式の計算を呼んだ出力に使った行の一覧が付いていても式の一覧から辿った rule と同じ数とは限らないので、二つを呼び出しごとに横に並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/12/rule.html)(2026-12-29 公開)
+<!-- article-links:end -->
+
 数表を引く CLI の compute が出力に付ける「使った行の一覧(depends)」を、式の一覧(formulas.json)を下まで辿って出る rule の集合と、呼び出しごとに件数と rule の名で突き合わせる。
 
 - 経路 1: 式の inputs を書かれた順に辿る。`{"rule": ...}` は rule の名を 1 回数え、`{"formula": ...}` はその式へ降りる。値は計算しない
