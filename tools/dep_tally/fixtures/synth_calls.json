@@ -1,0 +1,10 @@
+[
+ {"id": "c01", "formula": "基本額", "args": ["数量=3"]},
+ {"id": "c02", "formula": "割増額", "args": ["数量=3", "夜間=true"]},
+ {"id": "c03", "formula": "割増額", "args": ["数量=3", "夜間=false"]},
+ {"id": "c04", "formula": "合計額", "args": ["数量=3", "夜間=true"]},
+ {"id": "c05", "formula": "合計額", "args": ["数量=3", "夜間=false"]},
+ {"id": "c06", "formula": "手数料込み", "args": ["数量=3", "夜間=true"]},
+ {"id": "c07", "formula": "合計額", "args": ["数量=3", "夜間=true", "fail=true"]},
+ {"id": "c08", "formula": "輪A", "args": ["数量=3"]}
+]

@@ -1,0 +1,9 @@
+{
+ "基本額": {"inputs": {"表": {"rule": "単価表"}, "数量": {"case": "数量"}}, "expr": "band(表, 数量)", "source": "合成の規程 1 条"},
+ "割増額": {"inputs": {"基": {"formula": "基本額"}, "率": {"rule": "割増率"}, "夜間": {"case": "夜間"}}, "expr": "基 * 率 if 夜間 else Decimal(0)", "source": "合成の規程 2 条"},
+ "合計額": {"inputs": {"基": {"formula": "基本額"}, "割": {"formula": "割増額"}}, "expr": "丸め(基 + 割)", "source": "端数規則 行 (合成の規程 注記)"},
+ "手数料込み": {"inputs": {"合": {"formula": "合計額"}}, "expr": "合 + 手数料", "source": "合成の規程 3 条"},
+ "輪A": {"inputs": {"x": {"formula": "輪B"}}, "expr": "x", "source": "合成の輪"},
+ "輪B": {"inputs": {"y": {"formula": "輪A"}, "表": {"rule": "単価表"}}, "expr": "y + 表", "source": "合成の輪"},
+ "孤立": {"inputs": {"z": {"formula": "無い式"}}, "expr": "z", "source": "合成の欠け"}
+}

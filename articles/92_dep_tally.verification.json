@@ -1,0 +1,150 @@
+{
+ "article": "92_dep_tally.md",
+ "numbers": [
+  {
+   "value": "14",
+   "what": "私の記録の式の一覧の式の数",
+   "source": "手元の実走 2026-12-29(dep_tally tally / verify を私の記録の formulas.json と rules_cli.py に 1 回当てた) / dep_tally trace の出力 14 行"
+  },
+  {
+   "value": "19",
+   "what": "9 件で辿った rule の延べ",
+   "source": "手元の実走 2026-12-29(dep_tally tally / verify を私の記録の formulas.json と rules_cli.py に 1 回当てた)"
+  },
+  {
+   "value": "16",
+   "what": "9 件の depends の延べ",
+   "source": "手元の実走 2026-12-29(dep_tally tally / verify を私の記録の formulas.json と rules_cli.py に 1 回当てた)"
+  },
+  {
+   "value": "29",
+   "what": "説明の文書の終了コードと depends の行の行番号",
+   "source": "私の記録の README(非公開)"
+  },
+  {
+   "value": "125",
+   "what": "compute の定義の行番号",
+   "source": "私の記録の数式のファイル(非公開)"
+  },
+  {
+   "value": "132",
+   "what": "rule を跡に足す行の行番号",
+   "source": "私の記録の数式のファイル(非公開)"
+  },
+  {
+   "value": "136",
+   "what": "formula で自分を呼び直す行の行番号",
+   "source": "私の記録の数式のファイル(非公開)"
+  },
+  {
+   "value": "57",
+   "what": "1 回の compute の標準出力の行数",
+   "source": "手元の実走 2026-12-29(dep_tally tally / verify を私の記録の formulas.json と rules_cli.py に 1 回当てた) / 雇用保険料の呼び出しを wc -l で数えた"
+  },
+  {
+   "value": "312000",
+   "what": "合成の呼び出し引数の報酬月額",
+   "source": "手元の実走 2026-12-29(dep_tally tally / verify を私の記録の formulas.json と rules_cli.py に 1 回当てた) / calls.json"
+  },
+  {
+   "value": "2026",
+   "what": "呼び出し引数と基準日の年(日付の一部)",
+   "source": "手元の実走 2026-12-29(dep_tally tally / verify を私の記録の formulas.json と rules_cli.py に 1 回当てた) / calls.json"
+  },
+  {
+   "value": "40",
+   "what": "合成の呼び出し引数の離職時年齢",
+   "source": "手元の実走 2026-12-29(dep_tally tally / verify を私の記録の formulas.json と rules_cli.py に 1 回当てた) / calls.json"
+  },
+  {
+   "value": "100",
+   "what": "合成の呼び出し引数の賃金日額(下限未満)",
+   "source": "手元の実走 2026-12-29(dep_tally tally / verify を私の記録の formulas.json と rules_cli.py に 1 回当てた) / calls.json"
+  },
+  {
+   "value": "50",
+   "what": "関数名 round50 の一部",
+   "source": "私の記録の数式のファイル(非公開) / formulas.json の expr"
+  },
+  {
+   "value": "01",
+   "what": "呼び出しの id r01 の一部",
+   "source": "手元の実走 2026-12-29(dep_tally tally / verify を私の記録の formulas.json と rules_cli.py に 1 回当てた)"
+  },
+  {
+   "value": "07",
+   "what": "呼び出しの id r07 の一部",
+   "source": "手元の実走 2026-12-29(dep_tally tally / verify を私の記録の formulas.json と rules_cli.py に 1 回当てた)"
+  },
+  {
+   "value": "02",
+   "what": "呼び出しの id r02 の一部",
+   "source": "手元の実走 2026-12-29(dep_tally tally / verify を私の記録の formulas.json と rules_cli.py に 1 回当てた)"
+  },
+  {
+   "value": "09",
+   "what": "呼び出しの id r09 の一部",
+   "source": "手元の実走 2026-12-29(dep_tally tally / verify を私の記録の formulas.json と rules_cli.py に 1 回当てた)"
+  },
+  {
+   "value": "aa1c593d339f",
+   "what": "私の記録に当てた summary.csv の sha256 の先頭",
+   "source": "手元の実走 2026-12-29(dep_tally tally / verify を私の記録の formulas.json と rules_cli.py に 1 回当てた)"
+  },
+  {
+   "value": "374530471df4",
+   "what": "私の記録に当てた rules.csv の sha256 の先頭",
+   "source": "手元の実走 2026-12-29(dep_tally tally / verify を私の記録の formulas.json と rules_cli.py に 1 回当てた)"
+  },
+  {
+   "value": "11",
+   "what": "合成の式 7 本で辿った rule の延べ",
+   "source": "テスト実走 2026-12-29(tools/dep_tally、pytest 6 passed)"
+  },
+  {
+   "value": "18",
+   "what": "合成の呼び出し 8 件で辿った延べ",
+   "source": "テスト実走 2026-12-29(tools/dep_tally、pytest 6 passed)"
+  },
+  {
+   "value": "13",
+   "what": "合成の呼び出し 8 件の depends の延べ",
+   "source": "テスト実走 2026-12-29(tools/dep_tally、pytest 6 passed)"
+  },
+  {
+   "value": "97bf700561f7",
+   "what": "合成の summary の指紋の先頭",
+   "source": "テスト実走 2026-12-29(tools/dep_tally、pytest 6 passed)"
+  },
+  {
+   "value": "300",
+   "what": "性質テストの例の数(max_examples=300、derandomize)",
+   "source": "tools/dep_tally/tests/test_dep_tally_property.py"
+  },
+  {
+   "value": "032",
+   "what": "前の回の記事の番号 post_032",
+   "source": "07_記事化商品化計画/articles/32_input_chain.md"
+  },
+  {
+   "value": "088",
+   "what": "前の回の記事の番号 post_088",
+   "source": "07_記事化商品化計画/articles/88_exit_route.md"
+  },
+  {
+   "value": "06",
+   "what": "呼び出し引数の日付 2026-06-01 の月",
+   "source": "手元の実走 2026-12-29(dep_tally tally / verify を私の記録の formulas.json と rules_cli.py に 1 回当てた) / calls.json"
+  },
+  {
+   "value": "12",
+   "what": "基準日 2026-12-29 の月",
+   "source": "手元の実走 2026-12-29(dep_tally tally / verify を私の記録の formulas.json と rules_cli.py に 1 回当てた) / calls.json"
+  },
+  {
+   "value": "30",
+   "what": "呼び出し引数の日付 2026-09-30 の日",
+   "source": "手元の実走 2026-12-29(dep_tally tally / verify を私の記録の formulas.json と rules_cli.py に 1 回当てた) / calls.json"
+  }
+ ]
+}
