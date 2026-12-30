@@ -1,0 +1,12 @@
+{
+ "前の式なし": {"inputs": {}, "expr": "0", "source": "同上"},
+ "基本給": {"inputs": {"額": {"case": "基本給"}}, "expr": "額", "source": "賃金規程法 3条"},
+ "時間単価": {"inputs": {"給": {"formula": "基本給"}}, "expr": "給 / 160", "source": "同上"},
+ "残業代": {"inputs": {"単価": {"formula": "時間単価"}, "率": {"rule": "割増率表"}}, "expr": "単価 * 率", "source": "同上"},
+ "通勤手当": {"inputs": {"表": {"rule": "通勤単価表"}}, "expr": "表", "source": "通勤単価表"},
+ "合計": {"inputs": {"a": {"formula": "残業代"}, "b": {"formula": "通勤手当"}, "r": {"rule": "端数表"}}, "expr": "round1(a + b)", "source": "残業代 + 通勤手当 + 端数表"},
+ "輪A": {"inputs": {}, "expr": "0", "source": "輪B を見よ"},
+ "輪B": {"inputs": {}, "expr": "0", "source": "輪A に同じ"},
+ "メモ": {"inputs": {}, "expr": "0", "source": "暫定。あとで確認"},
+ "混在": {"inputs": {"率": {"rule": "割増率表"}}, "expr": "率", "source": "賃金規程法 附則 (割増率表 を参照)"}
+}

@@ -1,0 +1,90 @@
+{
+ "article": "93_src_depth.md",
+ "numbers": [
+  {
+   "value": "14",
+   "what": "私の記録の式の一覧の式の数",
+   "source": "手元の実走 2026-12-30(src_depth table / verify を私の記録の formulas.json と rules_unified.json に 1 回当てた)"
+  },
+  {
+   "value": "17",
+   "what": "私の記録で枝の数",
+   "source": "手元の実走 2026-12-30(src_depth table / verify を私の記録の formulas.json と rules_unified.json に 1 回当てた)"
+  },
+  {
+   "value": "13",
+   "what": "私の記録で手元の外(法令の名)で止まった枝の数",
+   "source": "手元の実走 2026-12-30(src_depth table / verify を私の記録の formulas.json と rules_unified.json に 1 回当てた)"
+  },
+  {
+   "value": "10",
+   "what": "私の記録で法令の名だけで止まった式の数 / 合成の式の一覧の式の数",
+   "source": "手元の実走 2026-12-30(src_depth table / verify を私の記録の formulas.json と rules_unified.json に 1 回当てた) / テスト実走 2026-12-30(python -m pytest tools/src_depth -q -s、6 passed。test_src_depth.py で assert 固定)"
+  },
+  {
+   "value": "1681",
+   "what": "私の記録の数表の行の数(1,681)",
+   "source": "手元の実走 2026-12-30(src_depth table / verify を私の記録の formulas.json と rules_unified.json に 1 回当てた) / rules_unified.json の rows を数えた"
+  },
+  {
+   "value": "45",
+   "what": "私の記録の数表の rule の名の数",
+   "source": "手元の実走 2026-12-30(src_depth table / verify を私の記録の formulas.json と rules_unified.json に 1 回当てた) / rules_unified.json の rows[].rule の異なり"
+  },
+  {
+   "value": "15",
+   "what": "被保険者控除額_健保介護の出典の残りの字の数",
+   "source": "手元の実走 2026-12-30(src_depth table / verify を私の記録の formulas.json と rules_unified.json に 1 回当てた) / depth.csv の rest_chars"
+  },
+  {
+   "value": "12",
+   "what": "再評価率_該当の出典の残りの字の数",
+   "source": "手元の実走 2026-12-30(src_depth table / verify を私の記録の formulas.json と rules_unified.json に 1 回当てた) / depth.csv の rest_chars"
+  },
+  {
+   "value": "43",
+   "what": "定額部分の式の出典の残りの字の数",
+   "source": "手元の実走 2026-12-30(src_depth table / verify を私の記録の formulas.json と rules_unified.json に 1 回当てた) / depth.csv の rest_chars"
+  },
+  {
+   "value": "39",
+   "what": "所定給付日数の行の数",
+   "source": "手元の実走 2026-12-30(src_depth table / verify を私の記録の formulas.json と rules_unified.json に 1 回当てた) / depth.csv の rule_rows"
+  },
+  {
+   "value": "20",
+   "what": "再評価率の行の数",
+   "source": "手元の実走 2026-12-30(src_depth table / verify を私の記録の formulas.json と rules_unified.json に 1 回当てた) / depth.csv の rule_rows"
+  },
+  {
+   "value": "16",
+   "what": "出典の字に出る法令の条の番号(雇用保険法 16条)",
+   "source": "私の記録の formulas.json の source の字(非公開)"
+  },
+  {
+   "value": "40",
+   "what": "出典の字に出る法令の条の番号(健康保険法 40条)",
+   "source": "私の記録の formulas.json の source の字(非公開)"
+  },
+  {
+   "value": "43",
+   "what": "出典の字に出る法令の条の番号(厚生年金保険法 43条)",
+   "source": "私の記録の formulas.json の source の字(非公開)"
+  },
+  {
+   "value": "13",
+   "what": "合成の式の一覧の枝の数",
+   "source": "テスト実走 2026-12-30(python -m pytest tools/src_depth -q -s、6 passed。test_src_depth.py で assert 固定)"
+  },
+  {
+   "value": "300",
+   "what": "性質テストの固定の例の数",
+   "source": "テスト実走 2026-12-30(python -m pytest tools/src_depth -q -s、6 passed。test_src_depth.py で assert 固定) / test_src_depth_property.py の max_examples"
+  },
+  {
+   "value": "2026",
+   "what": "日付の年",
+   "source": "手元の実走 2026-12-30(src_depth table / verify を私の記録の formulas.json と rules_unified.json に 1 回当てた)"
+  }
+ ]
+}

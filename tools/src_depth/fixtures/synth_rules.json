@@ -1,0 +1,10 @@
+{"schema": "合成", "rows": [
+ {"rule": "通勤単価表", "valid_from": "2025-04-01", "valid_to": "2026-04-01", "source": "架空の単価表 第1版", "payload": {"value": 10}},
+ {"rule": "通勤単価表", "valid_from": "2025-04-01", "valid_to": "2026-04-01", "source": "架空の単価表 第1版", "payload": {"value": 20}},
+ {"rule": "通勤単価表", "valid_from": "2026-04-01", "valid_to": "INF", "source": "架空の単価表 第2版", "payload": {"value": 12}},
+ {"rule": "通勤単価表", "valid_from": "2026-04-01", "valid_to": "INF", "source": "架空の単価表 第2版 追補", "payload": {"value": 22}},
+ {"rule": "端数表", "valid_from": "2025-04-01", "valid_to": "INF", "source": "架空の端数の注記", "payload": {"value": 1}},
+ {"rule": "割増率表", "valid_from": "2025-04-01", "valid_to": "INF", "source": "架空の割増率表", "payload": {"value": 1.25}},
+ {"rule": "割増率表", "valid_from": "2025-04-01", "valid_to": "INF", "source": "架空の割増率表", "payload": {"value": 1.35}},
+ {"rule": "割増率表", "valid_from": "2025-04-01", "valid_to": "INF", "source": "架空の割増率表 深夜", "payload": {"value": 1.5}}
+]}
