@@ -111,6 +111,7 @@
 | 2026-12-28 | [数表の行に見張る先の URL が書いてあっても rule ごとに別の場所を見張っているとは限らないので、行を見張る先の軸で並べ直す](https://chronicles-of-solo-parenting.blogspot.com/2026/12/url-rule.html) | [`tools/watch_axis`](tools/watch_axis) |
 | 2026-12-29 | [式の計算を呼んだ出力に使った行の一覧が付いていても式の一覧から辿った rule と同じ数とは限らないので、二つを呼び出しごとに横に並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/12/rule.html) | [`tools/dep_tally`](tools/dep_tally) |
 | 2026-12-30 | [式の一覧の出典の欄に字が書いてあっても辿れる先が在るとは限らないので、出典の字を指す先の種類ごとに下の層へ降りて並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/12/blog-post_29.html) | [`tools/src_depth`](tools/src_depth) |
+| 2026-12-31 | [ファイルの台帳に種類が書いてあっても中身がその種類で始まるとは限らないので、台帳の種類と拡張子と先頭のバイトを行ごとに並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/12/blog-post_30.html) | [`tools/kind_head`](tools/kind_head) |
 <!-- article-links:end -->
 
 ## この repo に入っているもの
