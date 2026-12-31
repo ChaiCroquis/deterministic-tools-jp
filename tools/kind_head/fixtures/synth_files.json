@@ -1,0 +1,18 @@
+{
+ "_comment": "合成のファイル 13 件。bytes は latin-1 の字で 1 字 = 1 バイト。exists が false の行はファイルを作らない(読めない行)。実データは使っていない",
+ "files": [
+  {"path": "a.pdf",  "kind": "pdf",  "bytes": "%PDF-1.7\n%\u00e2\u00e3\n1 0 obj", "exists": true},
+  {"path": "b.xlsx", "kind": "xlsx", "bytes": "PK\u0003\u0004\u0014\u0000\u0006\u0000", "exists": true},
+  {"path": "c.html", "kind": "html", "bytes": "\r\n\r\n<!--\r\n<?xml version=\"1.0\"?>\r\n-->\r\n<!DOCTYPE html>\r\n<html>", "exists": true},
+  {"path": "d.html", "kind": "html", "bytes": "\u00ef\u00bb\u00bf<html lang=\"ja\">", "exists": true},
+  {"path": "e.csv",  "kind": "csv",  "bytes": "PK\u0003\u0004\u0014\u0000", "exists": true},
+  {"path": "f.pdf",  "kind": "pdf",  "bytes": "<!DOCTYPE html><title>not found</title>", "exists": true},
+  {"path": "g.xlsx", "kind": "",     "bytes": "PK\u0003\u0004\u0014\u0000", "exists": true},
+  {"path": "h.json", "kind": "",     "bytes": "{\r\n \"a\": 1\r\n}", "exists": true},
+  {"path": "i.html", "kind": "html", "bytes": "<!doctype html>\n<html>", "exists": true},
+  {"path": "j.htm",  "kind": "html", "bytes": "<HTML><BODY>", "exists": true},
+  {"path": "k.html", "kind": "html", "bytes": "<!-- never closed ... <html>", "exists": true},
+  {"path": "m.pdf",  "kind": "pdf",  "bytes": "", "exists": false},
+  {"path": "n",      "kind": "pdf",  "bytes": "%PDF-1.4\n", "exists": true}
+ ]
+}

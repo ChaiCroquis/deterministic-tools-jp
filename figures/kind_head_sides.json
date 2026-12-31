@@ -1,0 +1,44 @@
+{
+ "title": "台帳の種類・拡張子・先頭の印を、一致の区分ごとに並べた対応表",
+ "subtitle": "私の記録の取得ファイル 27 件。藍の淡色は 3 つ揃う区分。印と前置きの登録は私が決めた分で、先頭の 1,024 バイトより奥は見ていない。2026-12-31 時点の 1 回の読み",
+ "x_axis": {"label": "", "cols": ["台帳の種類の例", "拡張子の例", "先頭の印の例", "印の位置の例", "行の数"]},
+ "y_axis": {"label": "", "rows": ["3 つ揃う", "印が奥にある", "台帳に種類なし", "印に当たらない", "ずれる"]},
+ "cells": [
+  [
+   {"name": "pdf / html", "items": ["台帳の entries の kind"], "tone": "accent"},
+   {"name": "pdf / html", "items": ["表で同じ種類に引ける"], "tone": "accent"},
+   {"name": "%PDF- / <!DOCTYPE", "items": ["字のまま一致"], "tone": "accent"},
+   {"name": "0 バイト目", "items": ["前置きなし"], "tone": "accent"},
+   {"name": "9 行", "items": ["PDF 6 · html 3"], "tone": "accent"}
+  ],
+  [
+   {"name": "html", "items": ["台帳の entries の kind"], "tone": "muted"},
+   {"name": "html", "items": ["表で同じ種類に引ける"], "tone": "muted"},
+   {"name": "<!DOCTYPE", "items": ["注釈の中に <?xml"], "tone": "muted"},
+   {"name": "107 / 111 バイト目", "items": ["注釈・空白", "空白・注釈・空白"], "tone": "muted"},
+   {"name": "3 行", "items": ["同じ出し手の年度違い"], "tone": "muted"}
+  ],
+  [
+   {"name": "(空)", "items": ["entries に名が無い", "URL の型だけの台帳"], "tone": "muted"},
+   {"name": "pdf / xlsx / html", "items": ["拡張子と印は揃う"], "tone": "muted"},
+   {"name": "%PDF- / PK と 2 バイト", "items": ["<!DOCTYPE も"], "tone": "muted"},
+   {"name": "0 バイト目", "items": ["前置きなし"], "tone": "muted"},
+   {"name": "12 行", "items": ["PDF 7 · xlsx 3 · html 2"], "tone": "muted"}
+  ],
+  [
+   {"name": "(空)", "items": ["抽出した側の出力"], "tone": "muted"},
+   {"name": "json", "items": ["表に無い字"], "tone": "muted"},
+   {"name": "(なし)", "items": ["{ の 1 字は登録しない"], "tone": "muted"},
+   {"name": "—", "items": ["前置きなし"], "tone": "muted"},
+   {"name": "3 行", "items": ["抽出の json"], "tone": "muted"}
+  ],
+  [
+   {"name": "csv / pdf", "items": ["合成でだけ出した形"], "tone": "muted"},
+   {"name": "csv / pdf / 空", "items": ["表に無い字 · 空"], "tone": "muted"},
+   {"name": "PK と 2 バイト / <!DOCTYPE", "items": ["中身は別の種類"], "tone": "muted"},
+   {"name": "0 バイト目", "items": ["前置きなし"], "tone": "muted"},
+   {"name": "0 行", "items": ["合成の 13 件では 3 件"], "tone": "muted"}
+  ]
+ ],
+ "legend": [["3 つ揃う", "accent"], ["ほかの区分", "muted"]]
+}

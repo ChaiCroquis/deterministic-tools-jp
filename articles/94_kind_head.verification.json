@@ -1,0 +1,95 @@
+{
+ "article": "94_kind_head.md",
+ "numbers": [
+  {
+   "value": "27",
+   "what": "私の記録で sources 以下の取得ファイルの数",
+   "source": "手元の実走 2026-12-31(kind_head list / table / verify を私の記録の sources_manifest.json と sources 以下に当てた出力。私の記録(非公開))"
+  },
+  {
+   "value": "12",
+   "what": "台帳に種類の字が在るファイルの数 / 台帳に種類なしの区分の行の数",
+   "source": "手元の実走 2026-12-31(kind_head list / table の標準エラー)"
+  },
+  {
+   "value": "9",
+   "what": "3 つ揃う区分の行の数",
+   "source": "手元の実走 2026-12-31(kind_head table の標準エラー)"
+  },
+  {
+   "value": "24",
+   "what": "印が見つかったファイルの数(27 − 印に当たらない 3)",
+   "source": "手元の実走 2026-12-31(kind_head table の出力 kind_head.csv)"
+  },
+  {
+   "value": "107",
+   "what": "kihonteate_r6.html で印が見つかったバイト位置",
+   "source": "手元の実走 2026-12-31(kind_head table の出力 kind_head.csv)"
+  },
+  {
+   "value": "111",
+   "what": "kihonteate_r7.html / r8.html で印が見つかったバイト位置",
+   "source": "手元の実走 2026-12-31(kind_head table の出力 kind_head.csv)"
+  },
+  {
+   "value": "100",
+   "what": "印が奥にある html の印の位置の目安(107 と 111 はどちらも 100 バイトより奥)",
+   "source": "手元の実走 2026-12-31(kind_head table の出力 kind_head.csv)"
+  },
+  {
+   "value": "1024",
+   "what": "先頭から読む決まったバイト数(1,024)",
+   "source": "tools/kind_head/kind_head.py の HEAD_BYTES"
+  },
+  {
+   "value": "13",
+   "what": "合成のファイルの数",
+   "source": "テスト実走 2026-12-31(python -m pytest tools/kind_head -q -s、7 passed)"
+  },
+  {
+   "value": "38",
+   "what": "合成の html(空行と注釈が前に在る)で印が見つかったバイト位置",
+   "source": "テスト実走 2026-12-31(tests/test_kind_head.py の assert)"
+  },
+  {
+   "value": "300",
+   "what": "性質テストの固定の例の数",
+   "source": "テスト実走 2026-12-31(tests/test_kind_head_property.py の max_examples)"
+  },
+  {
+   "value": "2026",
+   "what": "日付の年",
+   "source": "手元の実走 2026-12-31"
+  },
+  {
+   "value": "03",
+   "what": "zip の印の PK の後ろの 2 バイトの値(16 進。03 04 / 05 06 / 07 08)",
+   "source": "tools/kind_head/kind_head.py の MARKS(zip の形の先頭の印として登録した値)"
+  },
+  {
+   "value": "04",
+   "what": "zip の印の PK の後ろの 2 バイトの値(16 進。03 04 / 05 06 / 07 08)",
+   "source": "tools/kind_head/kind_head.py の MARKS(zip の形の先頭の印として登録した値)"
+  },
+  {
+   "value": "05",
+   "what": "zip の印の PK の後ろの 2 バイトの値(16 進。03 04 / 05 06 / 07 08)",
+   "source": "tools/kind_head/kind_head.py の MARKS(zip の形の先頭の印として登録した値)"
+  },
+  {
+   "value": "06",
+   "what": "zip の印の PK の後ろの 2 バイトの値(16 進。03 04 / 05 06 / 07 08)",
+   "source": "tools/kind_head/kind_head.py の MARKS(zip の形の先頭の印として登録した値)"
+  },
+  {
+   "value": "07",
+   "what": "zip の印の PK の後ろの 2 バイトの値(16 進。03 04 / 05 06 / 07 08)",
+   "source": "tools/kind_head/kind_head.py の MARKS(zip の形の先頭の印として登録した値)"
+  },
+  {
+   "value": "08",
+   "what": "zip の印の PK の後ろの 2 バイトの値(16 進。03 04 / 05 06 / 07 08)",
+   "source": "tools/kind_head/kind_head.py の MARKS(zip の形の先頭の印として登録した値)"
+  }
+ ]
+}

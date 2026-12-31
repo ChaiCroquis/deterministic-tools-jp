@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2440" height="968" viewBox="0 0 2440 968" font-family="'BIZ UDPGothic', 'Yu Gothic UI', 'Meiryo UI', sans-serif">
+<defs><filter id="shadow" x="-5%" y="-5%" width="110%" height="120%"><feGaussianBlur in="SourceAlpha" stdDeviation="3" result="blur"/><feOffset in="blur" dx="0" dy="2" result="off"/><feFlood flood-color="#1b1f2a" flood-opacity="0.10" result="col"/><feComposite in="col" in2="off" operator="in" result="sh"/><feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.5 L7,4 L0,7.5" fill="none" stroke="#5b6272" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect width="2440" height="968" fill="#f5f6fa"/>
+<text x="36" y="48" font-size="24" font-weight="bold" fill="#1b1f2a">台帳の種類・拡張子・先頭の印を、一致の区分ごとに並べた対応表</text>
+<text x="36" y="74" font-size="14" fill="#5b6272">私の記録の取得ファイル 27 件。藍の淡色は 3 つ揃う区分。印と前置きの登録は私が決めた分で、先頭の 1,024 バイトより奥は見ていない。2026-12-31 時点の 1 回の読み</text>
+<text x="405.0" y="118" font-size="16" font-weight="bold" text-anchor="middle" fill="#1b1f2a">台帳の種類の例</text>
+<text x="851.0" y="118" font-size="16" font-weight="bold" text-anchor="middle" fill="#1b1f2a">拡張子の例</text>
+<text x="1297.0" y="118" font-size="16" font-weight="bold" text-anchor="middle" fill="#1b1f2a">先頭の印の例</text>
+<text x="1743.0" y="118" font-size="16" font-weight="bold" text-anchor="middle" fill="#1b1f2a">印の位置の例</text>
+<text x="2189.0" y="118" font-size="16" font-weight="bold" text-anchor="middle" fill="#1b1f2a">行の数</text>
+<text x="172" y="207.0" font-size="15" font-weight="bold" text-anchor="end" fill="#1b1f2a">3 つ揃う</text>
+<rect x="190" y="132" width="430" height="140" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="212" y="168" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">pdf / html</text>
+<circle cx="216" cy="195" r="2.5" fill="#3b5bdb"/>
+<text x="228" y="200" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">台帳の entries の kind</text>
+<rect x="636" y="132" width="430" height="140" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="658" y="168" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">pdf / html</text>
+<circle cx="662" cy="195" r="2.5" fill="#3b5bdb"/>
+<text x="674" y="200" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">表で同じ種類に引ける</text>
+<rect x="1082" y="132" width="430" height="140" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1104" y="168" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">%PDF- / &lt;!DOCTYPE</text>
+<circle cx="1108" cy="195" r="2.5" fill="#3b5bdb"/>
+<text x="1120" y="200" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">字のまま一致</text>
+<rect x="1528" y="132" width="430" height="140" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1550" y="168" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">0 バイト目</text>
+<circle cx="1554" cy="195" r="2.5" fill="#3b5bdb"/>
+<text x="1566" y="200" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">前置きなし</text>
+<rect x="1974" y="132" width="430" height="140" rx="14" fill="#e7ecfb" stroke="#c4d0f6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1996" y="168" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">9 行</text>
+<circle cx="2000" cy="195" r="2.5" fill="#3b5bdb"/>
+<text x="2012" y="200" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">PDF 6 · html 3</text>
+<text x="172" y="363.0" font-size="15" font-weight="bold" text-anchor="end" fill="#1b1f2a">印が奥にある</text>
+<rect x="190" y="288" width="430" height="140" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="212" y="324" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">html</text>
+<circle cx="216" cy="351" r="2.5" fill="#5b6272"/>
+<text x="228" y="356" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">台帳の entries の kind</text>
+<rect x="636" y="288" width="430" height="140" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="658" y="324" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">html</text>
+<circle cx="662" cy="351" r="2.5" fill="#5b6272"/>
+<text x="674" y="356" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">表で同じ種類に引ける</text>
+<rect x="1082" y="288" width="430" height="140" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1104" y="324" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">&lt;!DOCTYPE</text>
+<circle cx="1108" cy="351" r="2.5" fill="#5b6272"/>
+<text x="1120" y="356" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">注釈の中に &lt;?xml</text>
+<rect x="1528" y="288" width="430" height="140" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1550" y="324" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">107 / 111 バイト目</text>
+<circle cx="1554" cy="351" r="2.5" fill="#5b6272"/>
+<text x="1566" y="356" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">注釈・空白</text>
+<circle cx="1554" cy="375" r="2.5" fill="#5b6272"/>
+<text x="1566" y="380" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">空白・注釈・空白</text>
+<rect x="1974" y="288" width="430" height="140" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1996" y="324" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">3 行</text>
+<circle cx="2000" cy="351" r="2.5" fill="#5b6272"/>
+<text x="2012" y="356" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">同じ出し手の年度違い</text>
+<text x="172" y="519.0" font-size="15" font-weight="bold" text-anchor="end" fill="#1b1f2a">台帳に種類なし</text>
+<rect x="190" y="444" width="430" height="140" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="212" y="480" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">(空)</text>
+<circle cx="216" cy="507" r="2.5" fill="#5b6272"/>
+<text x="228" y="512" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">entries に名が無い</text>
+<circle cx="216" cy="531" r="2.5" fill="#5b6272"/>
+<text x="228" y="536" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">URL の型だけの台帳</text>
+<rect x="636" y="444" width="430" height="140" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="658" y="480" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">pdf / xlsx / html</text>
+<circle cx="662" cy="507" r="2.5" fill="#5b6272"/>
+<text x="674" y="512" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">拡張子と印は揃う</text>
+<rect x="1082" y="444" width="430" height="140" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1104" y="480" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">%PDF- / PK と 2 バイト</text>
+<circle cx="1108" cy="507" r="2.5" fill="#5b6272"/>
+<text x="1120" y="512" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">&lt;!DOCTYPE も</text>
+<rect x="1528" y="444" width="430" height="140" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1550" y="480" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">0 バイト目</text>
+<circle cx="1554" cy="507" r="2.5" fill="#5b6272"/>
+<text x="1566" y="512" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">前置きなし</text>
+<rect x="1974" y="444" width="430" height="140" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1996" y="480" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">12 行</text>
+<circle cx="2000" cy="507" r="2.5" fill="#5b6272"/>
+<text x="2012" y="512" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">PDF 7 · xlsx 3 · html 2</text>
+<text x="172" y="675.0" font-size="15" font-weight="bold" text-anchor="end" fill="#1b1f2a">印に当たらない</text>
+<rect x="190" y="600" width="430" height="140" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="212" y="636" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">(空)</text>
+<circle cx="216" cy="663" r="2.5" fill="#5b6272"/>
+<text x="228" y="668" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">抽出した側の出力</text>
+<rect x="636" y="600" width="430" height="140" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="658" y="636" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">json</text>
+<circle cx="662" cy="663" r="2.5" fill="#5b6272"/>
+<text x="674" y="668" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">表に無い字</text>
+<rect x="1082" y="600" width="430" height="140" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1104" y="636" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">(なし)</text>
+<circle cx="1108" cy="663" r="2.5" fill="#5b6272"/>
+<text x="1120" y="668" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">{ の 1 字は登録しない</text>
+<rect x="1528" y="600" width="430" height="140" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1550" y="636" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">—</text>
+<circle cx="1554" cy="663" r="2.5" fill="#5b6272"/>
+<text x="1566" y="668" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">前置きなし</text>
+<rect x="1974" y="600" width="430" height="140" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1996" y="636" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">3 行</text>
+<circle cx="2000" cy="663" r="2.5" fill="#5b6272"/>
+<text x="2012" y="668" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">抽出の json</text>
+<text x="172" y="831.0" font-size="15" font-weight="bold" text-anchor="end" fill="#1b1f2a">ずれる</text>
+<rect x="190" y="756" width="430" height="140" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="212" y="792" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">csv / pdf</text>
+<circle cx="216" cy="819" r="2.5" fill="#5b6272"/>
+<text x="228" y="824" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">合成でだけ出した形</text>
+<rect x="636" y="756" width="430" height="140" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="658" y="792" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">csv / pdf / 空</text>
+<circle cx="662" cy="819" r="2.5" fill="#5b6272"/>
+<text x="674" y="824" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">表に無い字 · 空</text>
+<rect x="1082" y="756" width="430" height="140" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1104" y="792" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">PK と 2 バイト / &lt;!DOCTYPE</text>
+<circle cx="1108" cy="819" r="2.5" fill="#5b6272"/>
+<text x="1120" y="824" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">中身は別の種類</text>
+<rect x="1528" y="756" width="430" height="140" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1550" y="792" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">0 バイト目</text>
+<circle cx="1554" cy="819" r="2.5" fill="#5b6272"/>
+<text x="1566" y="824" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">前置きなし</text>
+<rect x="1974" y="756" width="430" height="140" rx="14" fill="#eef0f5" stroke="#d9dce6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1996" y="792" font-size="17" font-weight="bold" text-anchor="start" fill="#1b1f2a">0 行</text>
+<circle cx="2000" cy="819" r="2.5" fill="#5b6272"/>
+<text x="2012" y="824" font-size="14" font-weight="normal" text-anchor="start" fill="#1b1f2a">合成の 13 件では 3 件</text>
+<rect x="190" y="922" width="18" height="14" rx="4" fill="#e7ecfb" stroke="#c4d0f6"/>
+<text x="216" y="934" font-size="13" font-weight="normal" text-anchor="start" fill="#5b6272">3 つ揃う</text>
+<rect x="314" y="922" width="18" height="14" rx="4" fill="#eef0f5" stroke="#d9dce6"/>
+<text x="340" y="934" font-size="13" font-weight="normal" text-anchor="start" fill="#5b6272">ほかの区分</text>
+</svg>
