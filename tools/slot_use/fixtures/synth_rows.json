@@ -1,0 +1,136 @@
+{
+ "note": "合成の行 12 本。0 と \"0\"、形に無い値、崩れた日付、欄の無い行を入れてある",
+ "rows": [
+  {
+   "rule": "合成_A",
+   "priority": 0,
+   "valid_status": "確定",
+   "known_to": "INF",
+   "payload": {
+    "kind": "param",
+    "value": 1
+   },
+   "basis": "対象月初日"
+  },
+  {
+   "rule": "合成_A",
+   "priority": 0,
+   "valid_status": "確定",
+   "known_to": "INF",
+   "payload": {
+    "kind": "param",
+    "value": 1
+   },
+   "basis": "対象月初日"
+  },
+  {
+   "rule": "合成_A",
+   "priority": 10,
+   "valid_status": "確定",
+   "known_to": "2026-03-31",
+   "payload": {
+    "kind": "param",
+    "value": 1
+   },
+   "basis": "対象月初日"
+  },
+  {
+   "rule": "合成_B",
+   "priority": 0,
+   "valid_status": "確定",
+   "known_to": "INF",
+   "payload": {
+    "kind": "table",
+    "value": 1
+   },
+   "basis": "請求日"
+  },
+  {
+   "rule": "合成_B",
+   "priority": 0,
+   "valid_status": "政令待ち",
+   "known_to": "INF",
+   "payload": {
+    "kind": "param",
+    "value": 1
+   },
+   "basis": "請求日"
+  },
+  {
+   "rule": "合成_C",
+   "priority": 0,
+   "valid_status": "確定",
+   "known_to": "INF",
+   "payload": {
+    "kind": "formula",
+    "value": 1
+   },
+   "basis": "離職日"
+  },
+  {
+   "rule": "合成_C",
+   "priority": "0",
+   "valid_status": "確定",
+   "known_to": "INF",
+   "payload": {
+    "kind": "param",
+    "value": 1
+   },
+   "basis": "離職日"
+  },
+  {
+   "rule": "合成_D",
+   "priority": 0,
+   "valid_status": "未定",
+   "known_to": "INF",
+   "payload": {
+    "kind": "param",
+    "value": 1
+   },
+   "basis": "取引日"
+  },
+  {
+   "rule": "合成_D",
+   "priority": 0,
+   "valid_status": "確定",
+   "known_to": "INF",
+   "payload": {
+    "kind": "list",
+    "value": 1
+   },
+   "basis": "取引日"
+  },
+  {
+   "rule": "合成_E",
+   "priority": 0,
+   "valid_status": "確定",
+   "known_to": "2026-3-31",
+   "payload": {
+    "kind": "param",
+    "value": 1
+   },
+   "basis": "対象月初日"
+  },
+  {
+   "rule": "合成_E",
+   "priority": 0,
+   "valid_status": "確定",
+   "known_to": "INF",
+   "payload": {
+    "kind": "param",
+    "value": 1
+   }
+  },
+  {
+   "rule": "合成_F",
+   "priority": 0,
+   "valid_status": "確定",
+   "known_to": "INF",
+   "payload": {
+    "kind": "param",
+    "value": 1
+   },
+   "basis": "賃金締切日"
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "article": "95_slot_use.md",
+ "numbers": [
+  {
+   "value": "1681",
+   "what": "統一行の行の数 / 順位 0・確定・INF の行の数",
+   "source": "手元の実走 2027-01-01(slot_use table / verify を、私が形の字から写した持てる値の一覧と私の記録の統一行 rules_unified.json に当てた出力。私の記録(非公開))"
+  },
+  {
+   "value": "45",
+   "what": "統一行の rule の数",
+   "source": "手元の実走 2027-01-01(slot_use table / verify を、私が形の字から写した持てる値の一覧と私の記録の統一行 rules_unified.json に当てた出力。私の記録(非公開))"
+  },
+  {
+   "value": "21",
+   "what": "5 つの欄の持てる値の数の和(3+2+2+4+10)",
+   "source": "私の棚卸し記録(非公開)の行の形の定義から写した持てる値の一覧 / 手元の実走 2027-01-01(slot_use table / verify を、私が形の字から写した持てる値の一覧と私の記録の統一行 rules_unified.json に当てた出力。私の記録(非公開))"
+  },
+  {
+   "value": "13",
+   "what": "使われている値の数(私の記録)/ 合成でも使われている値の数",
+   "source": "手元の実走 2027-01-01(slot_use table / verify を、私が形の字から写した持てる値の一覧と私の記録の統一行 rules_unified.json に当てた出力。私の記録(非公開)) / テスト実走 2027-01-01(python -m pytest tools/slot_use -q -s、8 passed)"
+  },
+  {
+   "value": "10",
+   "what": "基準日の種類の持てる値の数(形の既定 7 + 後から足した分 3)/ 順位の値 10(経過措置)",
+   "source": "私の棚卸し記録(非公開)の行の形の定義と統一行を作る側の登録の字"
+  },
+  {
+   "value": "20",
+   "what": "順位の値 20(特例・通達)",
+   "source": "私の棚卸し記録(非公開)の行の形の定義の字"
+  },
+  {
+   "value": "1638",
+   "what": "中身の種類が param の行の数",
+   "source": "手元の実走 2027-01-01(slot_use table / verify を、私が形の字から写した持てる値の一覧と私の記録の統一行 rules_unified.json に当てた出力。私の記録(非公開))"
+  },
+  {
+   "value": "40",
+   "what": "中身の種類が table の行の数",
+   "source": "手元の実走 2027-01-01(slot_use table / verify を、私が形の字から写した持てる値の一覧と私の記録の統一行 rules_unified.json に当てた出力。私の記録(非公開))"
+  },
+  {
+   "value": "1079",
+   "what": "基準日の種類が労働日の行の数",
+   "source": "手元の実走 2027-01-01(slot_use table / verify を、私が形の字から写した持てる値の一覧と私の記録の統一行 rules_unified.json に当てた出力。私の記録(非公開))"
+  },
+  {
+   "value": "376",
+   "what": "基準日の種類が対象月初日の行の数",
+   "source": "手元の実走 2027-01-01(slot_use table / verify を、私が形の字から写した持てる値の一覧と私の記録の統一行 rules_unified.json に当てた出力。私の記録(非公開))"
+  },
+  {
+   "value": "67",
+   "what": "基準日の種類が賃金締切日の行の数",
+   "source": "手元の実走 2027-01-01(slot_use table / verify を、私が形の字から写した持てる値の一覧と私の記録の統一行 rules_unified.json に当てた出力。私の記録(非公開))"
+  },
+  {
+   "value": "49",
+   "what": "基準日の種類が請求日の行の数",
+   "source": "手元の実走 2027-01-01(slot_use table / verify を、私が形の字から写した持てる値の一覧と私の記録の統一行 rules_unified.json に当てた出力。私の記録(非公開))"
+  },
+  {
+   "value": "78",
+   "what": "基準日の種類が離職日の行の数",
+   "source": "手元の実走 2027-01-01(slot_use table / verify を、私が形の字から写した持てる値の一覧と私の記録の統一行 rules_unified.json に当てた出力。私の記録(非公開))"
+  },
+  {
+   "value": "27",
+   "what": "基準日の種類が休業開始日の行の数",
+   "source": "手元の実走 2027-01-01(slot_use table / verify を、私が形の字から写した持てる値の一覧と私の記録の統一行 rules_unified.json に当てた出力。私の記録(非公開))"
+  },
+  {
+   "value": "39",
+   "what": "param の行を持つ rule の数",
+   "source": "手元の実走 2027-01-01(slot_use table / verify を、私が形の字から写した持てる値の一覧と私の記録の統一行 rules_unified.json に当てた出力。私の記録(非公開))"
+  },
+  {
+   "value": "19",
+   "what": "対象月初日の行を持つ rule の数",
+   "source": "手元の実走 2027-01-01(slot_use table / verify を、私が形の字から写した持てる値の一覧と私の記録の統一行 rules_unified.json に当てた出力。私の記録(非公開))"
+  },
+  {
+   "value": "12",
+   "what": "合成の行の数",
+   "source": "テスト実走 2027-01-01(python -m pytest tools/slot_use -q -s、8 passed)(tests/test_slot_use.py の assert)"
+  },
+  {
+   "value": "15",
+   "what": "合成の持てる値の数",
+   "source": "テスト実走 2027-01-01(python -m pytest tools/slot_use -q -s、8 passed)(tests/test_slot_use.py の assert)"
+  },
+  {
+   "value": "11",
+   "what": "合成で順位 0(数の 0 と字の \"0\")を持つ行の数",
+   "source": "テスト実走 2027-01-01(python -m pytest tools/slot_use -q -s、8 passed)(tests/test_slot_use.py の assert)"
+  },
+  {
+   "value": "31",
+   "what": "合成の崩れた日付 2026-3-31 の日の字(測定値ではない)",
+   "source": "tools/slot_use/fixtures/synth_rows.json"
+  },
+  {
+   "value": "300",
+   "what": "性質テストの固定の例の数",
+   "source": "テスト実走 2027-01-01(python -m pytest tools/slot_use -q -s、8 passed)(tests/test_slot_use_property.py の max_examples)"
+  },
+  {
+   "value": "151",
+   "what": "統一行のファイルの sha256 の先頭の字 151d31f0(道具を当てる前後で同じ)",
+   "source": "手元の実走 2027-01-01(sha256sum を道具を当てる前と後に実行)"
+  },
+  {
+   "value": "8e64207c76ed9229826f3a2db2da043b48aec3068121728ba15c3974acc3106d",
+   "what": "私の記録に当てた slot_use.csv の sha256",
+   "source": "手元の実走 2027-01-01(slot_use table / verify を、私が形の字から写した持てる値の一覧と私の記録の統一行 rules_unified.json に当てた出力。私の記録(非公開))"
+  }
+ ]
+}

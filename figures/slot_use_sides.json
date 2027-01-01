@@ -1,0 +1,44 @@
+{
+ "title": "行の形が持てる値と統一行が使う値を、欄ごとに並べた対応表",
+ "subtitle": "統一行 1,681 行。藍の淡色は使われている値、淡い灰は 0 行の値。持てる値の一覧は私が形の字から写した分で、2027-01-01 時点の 1 回の読み",
+ "x_axis": {"label": "", "cols": ["持てる値の数", "行が使う値の数", "使われている値", "0 行の値", "行の総数"]},
+ "y_axis": {"label": "", "rows": ["順位", "施行日の状態", "知識の終わり", "中身の種類", "基準日の種類"]},
+ "cells": [
+  [
+   {"name": "3", "items": ["0 · 10 · 20"], "tone": "muted"},
+   {"name": "1", "items": ["形に無い値 0"], "tone": "accent"},
+   {"name": "0(本則)", "items": ["1,681 行"], "tone": "accent"},
+   {"name": "10 · 20", "items": ["経過措置 · 特例"], "tone": "muted"},
+   {"name": "1,681 行", "items": ["45 rule"], "tone": "muted"}
+  ],
+  [
+   {"name": "2", "items": ["確定 · 政令待ち"], "tone": "muted"},
+   {"name": "1", "items": ["形に無い値 0"], "tone": "accent"},
+   {"name": "確定", "items": ["1,681 行"], "tone": "accent"},
+   {"name": "政令待ち", "items": ["施行日が未確定の行"], "tone": "muted"},
+   {"name": "1,681 行", "items": ["45 rule"], "tone": "muted"}
+  ],
+  [
+   {"name": "2", "items": ["INF · 有限の日付"], "tone": "muted"},
+   {"name": "1", "items": ["形に無い値 0"], "tone": "accent"},
+   {"name": "INF", "items": ["1,681 行"], "tone": "accent"},
+   {"name": "有限の日付", "items": ["知識が終わった行"], "tone": "muted"},
+   {"name": "1,681 行", "items": ["45 rule"], "tone": "muted"}
+  ],
+  [
+   {"name": "4", "items": ["param · formula", "table · rule_ref"], "tone": "muted"},
+   {"name": "3", "items": ["形に無い値 0"], "tone": "accent"},
+   {"name": "param · table · formula", "items": ["1,638 · 40 · 3 行"], "tone": "accent"},
+   {"name": "rule_ref", "items": ["別 rule の流用"], "tone": "muted"},
+   {"name": "1,681 行", "items": ["45 rule"], "tone": "muted"}
+  ],
+  [
+   {"name": "10", "items": ["形の既定 7", "後から足した分 3"], "tone": "muted"},
+   {"name": "7", "items": ["形に無い値 0"], "tone": "accent"},
+   {"name": "労働日ほか 7 つ", "items": ["労働日 1,079 行"], "tone": "accent"},
+   {"name": "3 つ", "items": ["被保険者期間月初日", "生年月日 · 資格取得日"], "tone": "muted"},
+   {"name": "1,681 行", "items": ["45 rule"], "tone": "muted"}
+  ]
+ ],
+ "legend": [["使われている値", "accent"], ["0 行の値・数の列", "muted"]]
+}

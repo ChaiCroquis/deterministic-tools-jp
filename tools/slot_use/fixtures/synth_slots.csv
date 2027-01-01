@@ -1,0 +1,16 @@
+slot,value,origin
+priority,0,形の既定
+priority,10,形の既定
+priority,20,形の既定
+valid_status,確定,形の既定
+valid_status,政令待ち,形の既定
+known_to,INF,形の既定
+known_to,(日付),形の既定
+payload.kind,param,形の既定
+payload.kind,formula,形の既定
+payload.kind,table,形の既定
+payload.kind,rule_ref,形の既定
+basis,対象月初日,形の既定
+basis,請求日,形の既定
+basis,離職日,形の既定
+basis,取引日,後から足した分
