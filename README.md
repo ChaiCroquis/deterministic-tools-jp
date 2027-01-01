@@ -112,6 +112,7 @@
 | 2026-12-29 | [式の計算を呼んだ出力に使った行の一覧が付いていても式の一覧から辿った rule と同じ数とは限らないので、二つを呼び出しごとに横に並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/12/rule.html) | [`tools/dep_tally`](tools/dep_tally) |
 | 2026-12-30 | [式の一覧の出典の欄に字が書いてあっても辿れる先が在るとは限らないので、出典の字を指す先の種類ごとに下の層へ降りて並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/12/blog-post_29.html) | [`tools/src_depth`](tools/src_depth) |
 | 2026-12-31 | [ファイルの台帳に種類が書いてあっても中身がその種類で始まるとは限らないので、台帳の種類と拡張子と先頭のバイトを行ごとに並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/12/blog-post_30.html) | [`tools/kind_head`](tools/kind_head) |
+| 2027-01-01 | [数表の行の形に順位や未確定の欄が用意してあっても行がその値を使っているとは限らないので、欄ごとに持てる値と行が持つ値を並べる](https://chronicles-of-solo-parenting.blogspot.com/2026/12/blog-post_31.html) | [`tools/slot_use`](tools/slot_use) |
 <!-- article-links:end -->
 
 ## この repo に入っているもの
