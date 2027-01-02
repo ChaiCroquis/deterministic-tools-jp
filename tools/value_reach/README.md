@@ -1,5 +1,9 @@
 # value_reach — 表の行ごとに、値の軸の端と帯の間の切れ目を並べ、外の値をどの帯が受けるかを並べる
 
+<!-- article-links:begin (publish/readme_links.py が台帳から生成。手で直さない) -->
+解説記事: [式に渡す値がどれでも表のどこかの帯に入るとは限らないので、表ごとに値の軸の端と帯の間の切れ目を並べる](https://chronicles-of-solo-parenting.blogspot.com/2027/01/blog-post.html)(2027-01-02 公開)
+<!-- article-links:end -->
+
 帯の比べ方の表(手書きの CSV)と、行の集まり(JSON)を受け取り、`payload.kind` が `table` の行を 1 回読んで、行ごとに(rule・有効期間・selector・比べ方・帯の数・下限と上限が空の帯の数・空の帯より後ろの帯の数・下の端・上の端・切れ目の数・重なりの数・作った値と受ける帯・区分)を並べる。
 
 - 端と切れ目は、下限と上限の両方が空の帯を除いた「字の帯」の和で見る
