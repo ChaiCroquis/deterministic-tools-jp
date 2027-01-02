@@ -1,0 +1,4 @@
+kind,lo,hi,lo_incl,hi_incl,type,lo_empty,hi_empty
+band,下限,上限,含む,含まない,number,開き,開き
+piecewise,w_from,w_to,欄:w_from_inclusive,欄:w_to_inclusive,number,比べられない,開き
+band_period,期間_from,期間_to,含む,含まない,date,開き,開き

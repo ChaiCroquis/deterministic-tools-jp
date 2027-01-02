@@ -1,0 +1,260 @@
+{
+ "rows": [
+  {
+   "rule": "帯_両端開き",
+   "valid_from": "2026-01-01",
+   "valid_to": "INF",
+   "selector": {},
+   "payload": {
+    "kind": "table",
+    "cells": [
+     {
+      "段": 1,
+      "下限": null,
+      "上限": 100
+     },
+     {
+      "段": 2,
+      "下限": 100,
+      "上限": 200
+     },
+     {
+      "段": 3,
+      "下限": 200,
+      "上限": null
+     }
+    ]
+   }
+  },
+  {
+   "rule": "帯_両端有限",
+   "valid_from": "2026-01-01",
+   "valid_to": "INF",
+   "selector": {},
+   "payload": {
+    "kind": "table",
+    "cells": [
+     {
+      "段": 1,
+      "下限": 50,
+      "上限": 100
+     },
+     {
+      "段": 2,
+      "下限": 100,
+      "上限": 200
+     },
+     {
+      "段": 3,
+      "下限": 200,
+      "上限": 300
+     }
+    ]
+   }
+  },
+  {
+   "rule": "帯_空の帯あり",
+   "valid_from": "2026-01-01",
+   "valid_to": "INF",
+   "selector": {},
+   "payload": {
+    "kind": "table",
+    "cells": [
+     {
+      "段": 1,
+      "下限": 50,
+      "上限": 100
+     },
+     {
+      "段": 2,
+      "下限": 100,
+      "上限": 200
+     },
+     {
+      "段": 3,
+      "下限": null,
+      "上限": null
+     },
+     {
+      "段": 4,
+      "下限": null,
+      "上限": null
+     }
+    ]
+   }
+  },
+  {
+   "rule": "帯_切れ目と重なり",
+   "valid_from": "2026-01-01",
+   "valid_to": "INF",
+   "selector": {},
+   "payload": {
+    "kind": "table",
+    "cells": [
+     {
+      "段": 1,
+      "下限": null,
+      "上限": 100
+     },
+     {
+      "段": 2,
+      "下限": 120,
+      "上限": 200
+     },
+     {
+      "段": 3,
+      "下限": 180,
+      "上限": null
+     }
+    ]
+   }
+  },
+  {
+   "rule": "区分_下だけ有限",
+   "valid_from": "2026-01-01",
+   "valid_to": "INF",
+   "selector": {
+    "年齢": [
+     0,
+     30
+    ]
+   },
+   "payload": {
+    "kind": "table",
+    "cells": [
+     {
+      "w_from": 10,
+      "w_from_inclusive": true,
+      "w_to": 20,
+      "w_to_inclusive": false
+     },
+     {
+      "w_from": 20,
+      "w_from_inclusive": true,
+      "w_to": 30,
+      "w_to_inclusive": true
+     },
+     {
+      "w_from": 30,
+      "w_from_inclusive": false,
+      "w_to": null,
+      "w_to_inclusive": null
+     }
+    ]
+   }
+  },
+  {
+   "rule": "区分_1点の切れ目",
+   "valid_from": "2026-01-01",
+   "valid_to": "INF",
+   "selector": {},
+   "payload": {
+    "kind": "table",
+    "cells": [
+     {
+      "w_from": 10,
+      "w_from_inclusive": true,
+      "w_to": 20,
+      "w_to_inclusive": false
+     },
+     {
+      "w_from": 20,
+      "w_from_inclusive": false,
+      "w_to": null,
+      "w_to_inclusive": null
+     }
+    ]
+   }
+  },
+  {
+   "rule": "区分_下が空",
+   "valid_from": "2026-01-01",
+   "valid_to": "INF",
+   "selector": {},
+   "payload": {
+    "kind": "table",
+    "cells": [
+     {
+      "w_from": null,
+      "w_from_inclusive": true,
+      "w_to": 20,
+      "w_to_inclusive": false
+     },
+     {
+      "w_from": 20,
+      "w_from_inclusive": true,
+      "w_to": null,
+      "w_to_inclusive": null
+     }
+    ]
+   }
+  },
+  {
+   "rule": "期間_両端有限",
+   "valid_from": "2026-04-01",
+   "valid_to": "INF",
+   "selector": {},
+   "payload": {
+    "kind": "table",
+    "cells": [
+     {
+      "期間_from": "2000-04-01",
+      "期間_to": "2001-04-01",
+      "率": 1.1
+     },
+     {
+      "期間_from": "2001-04-01",
+      "期間_to": "2002-04-01",
+      "率": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "rule": "期間_切れ目",
+   "valid_from": "2026-04-01",
+   "valid_to": "INF",
+   "selector": {},
+   "payload": {
+    "kind": "table",
+    "cells": [
+     {
+      "期間_from": null,
+      "期間_to": "2001-04-01",
+      "率": 1.2
+     },
+     {
+      "期間_from": "2003-04-01",
+      "期間_to": "2004-04-01",
+      "率": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "rule": "形が違う表",
+   "valid_from": "2026-01-01",
+   "valid_to": "INF",
+   "selector": {},
+   "payload": {
+    "kind": "table",
+    "cells": [
+     {
+      "from": 1,
+      "to": 2
+     }
+    ]
+   }
+  },
+  {
+   "rule": "値1つ",
+   "valid_from": "2026-01-01",
+   "valid_to": "INF",
+   "selector": {},
+   "payload": {
+    "kind": "param",
+    "value": 0.1
+   }
+  }
+ ]
+}

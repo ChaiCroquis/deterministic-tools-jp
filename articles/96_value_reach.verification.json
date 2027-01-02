@@ -1,0 +1,110 @@
+{
+ "article": "96_value_reach.md",
+ "numbers": [
+  {
+   "value": "1681",
+   "what": "統一行の行の数",
+   "source": "手元の実走 2027-01-02(value_reach table / verify を、私が formulas.py の字から写した比べ方の表と私の記録の統一行 rules_unified.json に当てた出力。私の記録(非公開))"
+  },
+  {
+   "value": "40",
+   "what": "統一行のうち payload.kind が table の行の数",
+   "source": "手元の実走 2027-01-02(value_reach table / verify を、私が formulas.py の字から写した比べ方の表と私の記録の統一行 rules_unified.json に当てた出力。私の記録(非公開))"
+  },
+  {
+   "value": "33",
+   "what": "外が止まる区分の表の行の数 / 厚年の等級表 2027 年 9 月からの行で空の帯になっている等級(帯 33)/ 2027 年 9 月からの行の帯の数",
+   "source": "手元の実走 2027-01-02(value_reach table / verify を、私が formulas.py の字から写した比べ方の表と私の記録の統一行 rules_unified.json に当てた出力。私の記録(非公開))"
+  },
+  {
+   "value": "50",
+   "what": "健保の等級表の帯の数(等級の数)、上限が空の等級",
+   "source": "私の記録の統一行 rules_unified.json の表の行の帯の字(非公開)/ 手元の実走 2027-01-02(value_reach table / verify を、私が formulas.py の字から写した比べ方の表と私の記録の統一行 rules_unified.json に当てた出力。私の記録(非公開))"
+  },
+  {
+   "value": "32",
+   "what": "厚年の等級表 2020 年 9 月からの行の帯の数(上限 665000 の等級)",
+   "source": "私の記録の統一行 rules_unified.json の表の行の帯の字(非公開)/ 手元の実走 2027-01-02(value_reach table / verify を、私が formulas.py の字から写した比べ方の表と私の記録の統一行 rules_unified.json に当てた出力。私の記録(非公開))"
+  },
+  {
+   "value": "34",
+   "what": "厚年の等級表 2028 年 9 月からの行の帯の数 / 届かない等級",
+   "source": "私の記録の統一行 rules_unified.json の表の行の帯の字(非公開)/ 手元の実走 2027-01-02(value_reach table / verify を、私が formulas.py の字から写した比べ方の表と私の記録の統一行 rules_unified.json に当てた出力。私の記録(非公開))"
+  },
+  {
+   "value": "35",
+   "what": "厚年の等級表 2029 年 9 月からの行の帯の数 / 届かない等級",
+   "source": "私の記録の統一行 rules_unified.json の表の行の帯の字(非公開)/ 手元の実走 2027-01-02(value_reach table / verify を、私が formulas.py の字から写した比べ方の表と私の記録の統一行 rules_unified.json に当てた出力。私の記録(非公開))"
+  },
+  {
+   "value": "83000",
+   "what": "厚年の等級表の字の帯の下の端(1 等級の下限)",
+   "source": "私の記録の統一行 rules_unified.json の表の行の帯の字(非公開)/ 手元の実走 2027-01-02(value_reach table / verify を、私が formulas.py の字から写した比べ方の表と私の記録の統一行 rules_unified.json に当てた出力。私の記録(非公開))"
+  },
+  {
+   "value": "665000",
+   "what": "厚年の等級表の字の帯の上の端(32 等級の上限)/ 上の外に作った値",
+   "source": "私の記録の統一行 rules_unified.json の表の行の帯の字(非公開)/ 手元の実走 2027-01-02(value_reach table / verify を、私が formulas.py の字から写した比べ方の表と私の記録の統一行 rules_unified.json に当てた出力。私の記録(非公開))"
+  },
+  {
+   "value": "82999",
+   "what": "下の外に作った値(83000 の 1 つ下)",
+   "source": "手元の実走 2027-01-02(value_reach table / verify を、私が formulas.py の字から写した比べ方の表と私の記録の統一行 rules_unified.json に当てた出力。私の記録(非公開))"
+  },
+  {
+   "value": "2869",
+   "what": "基本手当日額の計算式 2024-08-01 の版の下の端",
+   "source": "私の記録の統一行 rules_unified.json の表の行の帯の字(非公開)/ 手元の実走 2027-01-02(value_reach table / verify を、私が formulas.py の字から写した比べ方の表と私の記録の統一行 rules_unified.json に当てた出力。私の記録(非公開))"
+  },
+  {
+   "value": "3014",
+   "what": "基本手当日額の計算式 2025-08-01 の版の下の端",
+   "source": "私の記録の統一行 rules_unified.json の表の行の帯の字(非公開)/ 手元の実走 2027-01-02(value_reach table / verify を、私が formulas.py の字から写した比べ方の表と私の記録の統一行 rules_unified.json に当てた出力。私の記録(非公開))"
+  },
+  {
+   "value": "3203",
+   "what": "基本手当日額の計算式 2026-08-01 の版の下の端",
+   "source": "私の記録の統一行 rules_unified.json の表の行の帯の字(非公開)/ 手元の実走 2027-01-02(value_reach table / verify を、私が formulas.py の字から写した比べ方の表と私の記録の統一行 rules_unified.json に当てた出力。私の記録(非公開))"
+  },
+  {
+   "value": "12",
+   "what": "基本手当日額の計算式の表の行の数(3 版 × 年齢 4 区分)",
+   "source": "手元の実走 2027-01-02(value_reach table / verify を、私が formulas.py の字から写した比べ方の表と私の記録の統一行 rules_unified.json に当てた出力。私の記録(非公開))"
+  },
+  {
+   "value": "20",
+   "what": "再評価率の表の行の数(2 版 × 生年月日 10 区分)",
+   "source": "手元の実走 2027-01-02(value_reach table / verify を、私が formulas.py の字から写した比べ方の表と私の記録の統一行 rules_unified.json に当てた出力。私の記録(非公開))"
+  },
+  {
+   "value": "62",
+   "what": "再評価率 2025-04-01 の版の帯の数",
+   "source": "私の記録の統一行 rules_unified.json の表の行の帯の字(非公開)/ 手元の実走 2027-01-02(value_reach table / verify を、私が formulas.py の字から写した比べ方の表と私の記録の統一行 rules_unified.json に当てた出力。私の記録(非公開))"
+  },
+  {
+   "value": "63",
+   "what": "再評価率 2026-04-01 の版の帯の数",
+   "source": "私の記録の統一行 rules_unified.json の表の行の帯の字(非公開)/ 手元の実走 2027-01-02(value_reach table / verify を、私が formulas.py の字から写した比べ方の表と私の記録の統一行 rules_unified.json に当てた出力。私の記録(非公開))"
+  },
+  {
+   "value": "11",
+   "what": "合成の行の数",
+   "source": "テスト実走 2027-01-02(python -m pytest tools/value_reach -q -s、9 passed)"
+  },
+  {
+   "value": "10",
+   "what": "合成の行のうち表の行の数",
+   "source": "テスト実走 2027-01-02(python -m pytest tools/value_reach -q -s、9 passed)"
+  },
+  {
+   "value": "19",
+   "what": "合成の下が空の piecewise で作った値(上の値 20 の 1 つ下)",
+   "source": "テスト実走 2027-01-02(python -m pytest tools/value_reach -q -s、9 passed)"
+  },
+  {
+   "value": "300",
+   "what": "性質テストの乱数の通り数(max_examples=300、derandomize=True)",
+   "source": "tools/value_reach/tests/test_value_reach_property.py / テスト実走 2027-01-02(python -m pytest tools/value_reach -q -s、9 passed)"
+  }
+ ]
+}
